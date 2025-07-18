@@ -7,42 +7,42 @@
 ### 🏗️ 설치 및 설정
 - [[PyDoll MCP Server란 무엇인가요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#pydoll-mcp-server%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94-what-is-pydoll-mcp
 )](#what-is-pydoll-mcp)
-- [어떻게 설치하나요?](#how-to-install)
-- [Claude Desktop과 어떻게 연동하나요?](#claude-integration)
-- [설치 후 자동 설정이 작동하지 않아요](#auto-setup-issues)
-- [수동으로 설정하려면 어떻게 해야 하나요?](#manual-setup)
+- [[어떻게 설치하나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%84%A4%EC%B9%98%ED%95%98%EB%82%98%EC%9A%94-how-to-install)](#how-to-install)
+- [[Claude Desktop과 어떻게 연동하나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#claude-desktop%EA%B3%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%97%B0%EB%8F%99%ED%95%98%EB%82%98%EC%9A%94-claude-integration)](#claude-integration)
+- [[설치 후 자동 설정이 작동하지 않아요](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EC%84%A4%EC%B9%98-%ED%9B%84-%EC%9E%90%EB%8F%99-%EC%84%A4%EC%A0%95%EC%9D%B4-%EC%9E%91%EB%8F%99%ED%95%98%EC%A7%80-%EC%95%8A%EC%95%84%EC%9A%94-auto-setup-issues)](#auto-setup-issues)
+- [[수동으로 설정하려면 어떻게 해야 하나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EC%88%98%EB%8F%99%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%A0%95%ED%95%98%EB%A0%A4%EB%A9%B4-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%B4%EC%95%BC-%ED%95%98%EB%82%98%EC%9A%94-manual-setup)](#manual-setup)
 
 ### 🚨 문제 해결
-- [JSON 파싱 에러가 발생해요](#json-parsing-error)
-- [한국어 Windows에서 인코딩 오류가 발생해요](#korean-encoding-error)
-- [브라우저가 시작되지 않아요](#browser-not-starting)
-- [captcha 우회가 작동하지 않아요](#captcha-bypass-not-working)
-- [네트워크 연결 오류가 발생해요](#network-connection-error)
+- [[JSON 파싱 에러가 발생해요](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#json-%ED%8C%8C%EC%8B%B1-%EC%97%90%EB%9F%AC%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%B4%EC%9A%94-json-parsing-error)](#json-parsing-error)
+- [[한국어 Windows에서 인코딩 오류가 발생해요](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%ED%95%9C%EA%B5%AD%EC%96%B4-windows%EC%97%90%EC%84%9C-%EC%9D%B8%EC%BD%94%EB%94%A9-%EC%98%A4%EB%A5%98%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%B4%EC%9A%94-korean-encoding-error)](#korean-encoding-error)
+- [[브라우저가 시작되지 않아요](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EA%B0%80-%EC%8B%9C%EC%9E%91%EB%90%98%EC%A7%80-%EC%95%8A%EC%95%84%EC%9A%94-browser-not-starting)](#browser-not-starting)
+- [[captcha 우회가 작동하지 않아요](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#captcha-%EC%9A%B0%ED%9A%8C%EA%B0%80-%EC%9E%91%EB%8F%99%ED%95%98%EC%A7%80-%EC%95%8A%EC%95%84%EC%9A%94-captcha-bypass-not-working)](#captcha-bypass-not-working)
+- [[네트워크 연결 오류가 발생해요](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%97%B0%EA%B2%B0-%EC%98%A4%EB%A5%98%EA%B0%80-%EB%B0%9C%EC%83%9D%ED%95%B4%EC%9A%94-network-connection-error)](#network-connection-error)
 
 ### 🔧 기능 및 사용법
-- [어떤 브라우저를 지원하나요?](#supported-browsers)
-- [headless 모드와 일반 모드의 차이점은?](#headless-vs-normal)
-- [어떤 종류의 captcha를 우회할 수 있나요?](#captcha-types)
-- [네트워크 모니터링은 어떻게 작동하나요?](#network-monitoring)
-- [파일 업로드/다운로드는 어떻게 하나요?](#file-operations)
+- [[어떤 브라우저를 지원하나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EC%96%B4%EB%96%A4-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EB%A5%BC-%EC%A7%80%EC%9B%90%ED%95%98%EB%82%98%EC%9A%94-supported-browsers)](#supported-browsers)
+- [[headless 모드와 일반 모드의 차이점은?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#headless-%EB%AA%A8%EB%93%9C%EC%99%80-%EC%9D%BC%EB%B0%98-%EB%AA%A8%EB%93%9C%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90%EC%9D%80-headless-vs-normal)](#headless-vs-normal)
+- [[어떤 종류의 captcha를 우회할 수 있나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EC%96%B4%EB%96%A4-%EC%A2%85%EB%A5%98%EC%9D%98-captcha%EB%A5%BC-%EC%9A%B0%ED%9A%8C%ED%95%A0-%EC%88%98-%EC%9E%88%EB%82%98%EC%9A%94-captcha-types)](#captcha-types)
+- [[네트워크 모니터링은 어떻게 작동하나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%9E%91%EB%8F%99%ED%95%98%EB%82%98%EC%9A%94-network-monitoring)](#network-monitoring)
+- [[파일 업로드/다운로드는 어떻게 하나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%ED%8C%8C%EC%9D%BC-%EC%97%85%EB%A1%9C%EB%93%9C%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%98%EB%82%98%EC%9A%94-file-operations)](#file-operations)
 
 ### ⚡ 성능 및 최적화
-- [메모리 사용량을 줄이려면 어떻게 해야 하나요?](#reduce-memory-usage)
-- [속도를 높이려면 어떻게 해야 하나요?](#improve-speed)
-- [동시에 여러 브라우저를 실행할 수 있나요?](#multiple-browsers)
-- [안정성을 높이려면 어떻게 해야 하나요?](#improve-stability)
+- [[메모리 사용량을 줄이려면 어떻게 해야 하나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%82%AC%EC%9A%A9%EB%9F%89%EC%9D%84-%EC%A4%84%EC%9D%B4%EB%A0%A4%EB%A9%B4-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%B4%EC%95%BC-%ED%95%98%EB%82%98%EC%9A%94-reduce-memory-usage)](#reduce-memory-usage)
+- [[속도를 높이려면 어떻게 해야 하나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EC%86%8D%EB%8F%84%EB%A5%BC-%EB%86%92%EC%9D%B4%EB%A0%A4%EB%A9%B4-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%B4%EC%95%BC-%ED%95%98%EB%82%98%EC%9A%94-improve-speed)](#improve-speed)
+- [[동시에 여러 브라우저를 실행할 수 있나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EB%8F%99%EC%8B%9C%EC%97%90-%EC%97%AC%EB%9F%AC-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EB%A5%BC-%EC%8B%A4%ED%96%89%ED%95%A0-%EC%88%98-%EC%9E%88%EB%82%98%EC%9A%94-multiple-browsers)](#multiple-browsers)
+- [[안정성을 높이려면 어떻게 해야 하나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EC%95%88%EC%A0%95%EC%84%B1%EC%9D%84-%EB%86%92%EC%9D%B4%EB%A0%A4%EB%A9%B4-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%B4%EC%95%BC-%ED%95%98%EB%82%98%EC%9A%94-improve-stability)](#improve-stability)
 
 ### 🛡️ 보안 및 우회
-- [스텔스 모드란 무엇인가요?](#stealth-mode)
-- [봇 탐지를 어떻게 우회하나요?](#bot-detection-bypass)
-- [프록시를 사용할 수 있나요?](#proxy-support)
-- [사용자 에이전트를 바꿀 수 있나요?](#user-agent-rotation)
+- [[스텔스 모드란 무엇인가요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EC%8A%A4%ED%85%94%EC%8A%A4-%EB%AA%A8%EB%93%9C%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94-stealth-mode)](#stealth-mode)
+- [[봇 탐지를 어떻게 우회하나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EB%B4%87-%ED%83%90%EC%A7%80%EB%A5%BC-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%9A%B0%ED%9A%8C%ED%95%98%EB%82%98%EC%9A%94-bot-detection-bypass)](#bot-detection-bypass)
+- [[프록시를 사용할 수 있나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%ED%94%84%EB%A1%9D%EC%8B%9C%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%A0-%EC%88%98-%EC%9E%88%EB%82%98%EC%9A%94-proxy-support)](#proxy-support)
+- [[사용자 에이전트를 바꿀 수 있나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A5%BC-%EB%B0%94%EA%BF%80-%EC%88%98-%EC%9E%88%EB%82%98%EC%9A%94-user-agent-rotation)](#user-agent-rotation)
 
 ### 🔄 업데이트 및 호환성
-- [v1.1.3의 주요 변경사항은 무엇인가요?](#v113-changes)
-- [이전 버전에서 업그레이드하려면?](#upgrade-guide)
-- [다른 MCP 클라이언트와 호환되나요?](#mcp-compatibility)
-- [Python 버전 요구사항은?](#python-requirements)
+- [[v1.1.3의 주요 변경사항은 무엇인가요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EB%B0%8F-%ED%98%B8%ED%99%98%EC%84%B1-1)](#v113-changes)
+- [[이전 버전에서 업그레이드하려면?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EC%9D%B4%EC%A0%84-%EB%B2%84%EC%A0%84%EC%97%90%EC%84%9C-%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C%ED%95%98%EB%A0%A4%EB%A9%B4-upgrade-guide)](#upgrade-guide)
+- [[다른 MCP 클라이언트와 호환되나요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#%EB%8B%A4%EB%A5%B8-mcp-%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8%EC%99%80-%ED%98%B8%ED%99%98%EB%90%98%EB%82%98%EC%9A%94-mcp-compatibility)](#mcp-compatibility)
+- [[Python 버전 요구사항은?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#python-%EB%B2%84%EC%A0%84-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EC%9D%80-python-requirements)](#python-requirements)
 
 ---
 
