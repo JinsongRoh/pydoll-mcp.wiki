@@ -5,8 +5,8 @@
 ## 📋 목차
 
 ### 🏗️ 설치 및 설정
-- [[PyDoll MCP Server란 무엇인가요?(https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#pydoll-mcp-server%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94-what-is-pydoll-mcp
-)]](#what-is-pydoll-mcp)
+- [[PyDoll MCP Server란 무엇인가요?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#pydoll-mcp-server%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94-what-is-pydoll-mcp
+)](#what-is-pydoll-mcp)
 - [어떻게 설치하나요?](#how-to-install)
 - [Claude Desktop과 어떻게 연동하나요?](#claude-integration)
 - [설치 후 자동 설정이 작동하지 않아요](#auto-setup-issues)
