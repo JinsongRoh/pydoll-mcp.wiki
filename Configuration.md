@@ -1,20 +1,20 @@
-# 🔧 설정 - Claude Desktop 연동 설정
+# 🔧 Configuration - Claude Desktop Integration Setup
 
-PyDoll MCP Server를 Claude Desktop과 연동하여 AI 어시스턴트가 브라우저 자동화 기능을 사용할 수 있도록 설정하는 방법을 안내합니다.
+This guide explains how to configure PyDoll MCP Server integration with Claude Desktop so that AI assistants can use browser automation features.
 
-## 🚀 자동 설정 (권장)
+## 🚀 Automatic Setup (Recommended)
 
-### v1.1.0 이후 버전 - 원클릭 자동 설정
+### v1.1.0+ - One-Click Auto Setup
 
-PyDoll MCP Server v1.1.0부터는 설치 후 자동으로 Claude Desktop 설정을 제공합니다.
+Starting from PyDoll MCP Server v1.1.0, automatic Claude Desktop configuration is provided after installation.
 
 ```bash
-# pip 설치 후 자동 설정 실행
+# Run auto setup after pip installation
 pip install pydoll-mcp
 python -m pydoll_mcp.cli auto-setup
 ```
 
-설치 후 다음과 같은 옵션이 제공됩니다:
+After installation, the following options are provided:
 
 ```
 🤖 Setting up PyDoll MCP Server...
@@ -31,19 +31,19 @@ python -m pydoll_mcp.cli auto-setup
 🎯 Choose an option (1-4): 1
 ```
 
-### 자동 설정이 수행하는 작업
+### What Auto Setup Does
 
-- ✅ 설치 테스트
-- ✅ Claude Desktop 설정 파일 위치 자동 탐지
-- ✅ 기존 설정 파일 백업
-- ✅ PyDoll MCP Server 설정 추가
-- ✅ 모든 작업 검증
+- ✅ Test installation
+- ✅ Auto-detect Claude Desktop configuration file location
+- ✅ Backup existing configuration file
+- ✅ Add PyDoll MCP Server configuration
+- ✅ Verify all operations
 
-## 🛠️ 수동 설정 방법
+## 🛠️ Manual Configuration Method
 
-### 1. 설정 파일 위치 확인
+### 1. Verify Configuration File Location
 
-각 운영체제별 Claude Desktop 설정 파일 위치:
+Claude Desktop configuration file locations by operating system:
 
 #### Windows
 ```
@@ -60,9 +60,9 @@ python -m pydoll_mcp.cli auto-setup
 ~/.config/Claude/claude_desktop_config.json
 ```
 
-### 2. 기본 설정 추가
+### 2. Add Basic Configuration
 
-Claude Desktop 설정 파일(`claude_desktop_config.json`)에 다음 내용을 추가:
+Add the following content to your Claude Desktop configuration file (`claude_desktop_config.json`):
 
 ```json
 {
@@ -78,9 +78,9 @@ Claude Desktop 설정 파일(`claude_desktop_config.json`)에 다음 내용을 �
 }
 ```
 
-### 3. 고급 설정 옵션
+### 3. Advanced Configuration Options
 
-#### 디버그 모드 활성화
+#### Enable Debug Mode
 ```json
 {
   "mcpServers": {
@@ -96,7 +96,7 @@ Claude Desktop 설정 파일(`claude_desktop_config.json`)에 다음 내용을 �
 }
 ```
 
-#### 한국어 Windows 시스템용 인코딩 설정
+#### Encoding Configuration for Korean Windows Systems
 ```json
 {
   "mcpServers": {
@@ -112,163 +112,163 @@ Claude Desktop 설정 파일(`claude_desktop_config.json`)에 다음 내용을 �
 }
 ```
 
-## 🔧 자동화 스크립트를 통한 설정
+## 🔧 Configuration via Automation Scripts
 
-### Windows 자동 설정 스크립트
+### Windows Auto Setup Script
 
 ```batch
-# 설정 스크립트 다운로드 및 실행
+# Download and run setup script
 curl -o setup_claude.bat https://raw.githubusercontent.com/JinsongRoh/pydoll-mcp/main/setup/setup_claude_windows.bat
 setup_claude.bat
 ```
 
-### Linux/macOS 자동 설정 스크립트
+### Linux/macOS Auto Setup Script
 
 ```bash
-# 설정 스크립트 다운로드 및 실행
+# Download and run setup script
 curl -o setup_claude.sh https://raw.githubusercontent.com/JinsongRoh/pydoll-mcp/main/setup/setup_claude_unix.sh
 chmod +x setup_claude.sh
 ./setup_claude.sh
 ```
 
-## 📋 설정 파일 생성 도구
+## 📋 Configuration File Generation Tools
 
-### CLI를 통한 설정 파일 생성
+### Configuration File Generation via CLI
 
 ```bash
-# 기본 설정 파일 생성
+# Generate basic configuration file
 python -m pydoll_mcp.cli generate-config
 
-# 자동 설정과 함께 생성
+# Generate with auto setup
 python -m pydoll_mcp.cli generate-config --auto-setup
 
-# 다양한 형식으로 생성
+# Generate in various formats
 python -m pydoll_mcp.cli generate-config --format yaml
 python -m pydoll_mcp.cli generate-config --format env
 ```
 
-### 대화형 빠른 시작 가이드
+### Interactive Quick Start Guide
 
 ```bash
-# 대화형 설정 가이드 실행
+# Run interactive setup guide
 python -m pydoll_mcp.cli quick-start
 ```
 
-## 🧪 설정 검증 및 테스트
+## 🧪 Configuration Verification and Testing
 
-### 설치 상태 확인
+### Check Installation Status
 
 ```bash
-# 설치 테스트 (상세 정보 포함)
+# Installation test (with detailed information)
 python -m pydoll_mcp.cli test-installation --verbose
 
-# 브라우저 자동화 테스트
+# Browser automation test
 python -m pydoll_mcp.cli test-browser --browser chrome --headless
 
-# 서버 상태 및 로그 확인
+# Check server status and logs
 python -m pydoll_mcp.cli status --logs --stats
 ```
 
-### MCP 서버 연결 테스트
+### MCP Server Connection Test
 
 ```bash
-# MCP 서버 연결 테스트
+# MCP server connection test
 python -m pydoll_mcp.server --test
 
-# 서버 상태 확인
+# Check server status
 python -m pydoll_mcp.cli status
 ```
 
-## 🐛 문제 해결
+## 🐛 Troubleshooting
 
-### 일반적인 문제와 해결방법
+### Common Issues and Solutions
 
-#### 1. 설치 문제
+#### 1. Installation Issues
 ```bash
-# Python 버전 확인 (3.8+ 필요)
+# Check Python version (3.8+ required)
 python --version
 
-# pip 업그레이드
+# Upgrade pip
 python -m pip install --upgrade pip
 
-# 상세 출력과 함께 설치
+# Install with verbose output
 pip install pydoll-mcp -v
 ```
 
-#### 2. 브라우저 문제
+#### 2. Browser Issues
 ```bash
-# 브라우저 설치 확인
+# Check browser installation
 python -c "from pydoll.browser import Chrome; print('Browser check passed')"
 
-# 기본 기능 테스트
+# Test basic functionality
 python -m pydoll_mcp.cli test-browser
 
-# Linux에서 브라우저 권한 확인
+# Check browser permissions on Linux
 ls -la /usr/bin/google-chrome
 ```
 
-#### 3. 연결 문제
+#### 3. Connection Issues
 ```bash
-# MCP 서버 연결 테스트
+# MCP server connection test
 python -m pydoll_mcp.server --test
 
-# 로그 확인
+# Check logs
 python -m pydoll_mcp.cli status --logs
 
-# Claude Desktop 설정 검증
+# Verify Claude Desktop configuration
 python -m pydoll_mcp.cli generate-config
 ```
 
-#### 4. JSON 파싱 오류 (v1.1.3에서 수정됨)
+#### 4. JSON Parsing Errors (Fixed in v1.1.3)
 ```bash
-# v1.1.3으로 업그레이드
+# Upgrade to v1.1.3
 pip install --upgrade pydoll-mcp
 
-# 수정 확인
+# Verify fixes
 python -m pydoll_mcp.server --test
 
-# 서버 출력 확인 (깨끗한 JSON이어야 함)
+# Check server output (should be clean JSON)
 python -m pydoll_mcp.cli status
 ```
 
-#### 5. 한국어 Windows 인코딩 문제
+#### 5. Korean Windows Encoding Issues
 ```bash
-# 임시 해결책
+# Temporary solution
 set PYTHONIOENCODING=utf-8
 python -m pydoll_mcp.server
 
-# UTF-8 명령 프롬프트 사용
+# Use UTF-8 command prompt
 chcp 65001
 python -m pydoll_mcp.server
 ```
 
-### 설정 재설정
+### Configuration Reset
 
 ```bash
-# 강제 재설정
+# Force reset
 python -m pydoll_mcp.cli auto-setup --force
 
-# 설정 상태 확인
+# Check configuration status
 python -m pydoll_mcp.cli status
 
-# 수동 설정 파일 생성
+# Generate manual configuration file
 python -m pydoll_mcp.cli generate-config --auto-setup
 ```
 
-### 디버그 모드
+### Debug Mode
 
 ```bash
-# 디버그 로깅 활성화
+# Enable debug logging
 export PYDOLL_DEBUG=1
 export PYDOLL_LOG_LEVEL=DEBUG
 
-# 상세 출력으로 실행
+# Run with verbose output
 python -m pydoll_mcp.server --debug
 ```
 
-## 🔧 고급 설정
+## 🔧 Advanced Configuration
 
-### 성능 최적화 설정
+### Performance Optimization Settings
 
 ```json
 {
@@ -287,7 +287,7 @@ python -m pydoll_mcp.server --debug
 }
 ```
 
-### 스텔스 모드 설정
+### Stealth Mode Configuration
 
 ```json
 {
@@ -306,7 +306,7 @@ python -m pydoll_mcp.server --debug
 }
 ```
 
-### 캡차 우회 설정
+### CAPTCHA Bypass Configuration
 
 ```json
 {
@@ -325,23 +325,23 @@ python -m pydoll_mcp.server --debug
 }
 ```
 
-## 🚀 Claude Desktop 재시작
+## 🚀 Restart Claude Desktop
 
-설정 완료 후 Claude Desktop을 재시작하여 변경사항을 적용합니다:
+After completing configuration, restart Claude Desktop to apply changes:
 
-1. Claude Desktop 완전 종료
-2. 설정 파일 저장 확인
-3. Claude Desktop 재시작
-4. 새로운 대화에서 PyDoll MCP Server 기능 테스트
+1. Completely close Claude Desktop
+2. Verify configuration file is saved
+3. Restart Claude Desktop
+4. Test PyDoll MCP Server functionality in a new conversation
 
-## ✅ 설정 완료 확인
+## ✅ Verify Configuration Completion
 
-Claude Desktop에서 다음과 같은 명령어로 PyDoll MCP Server가 제대로 연동되었는지 확인할 수 있습니다:
+You can verify that PyDoll MCP Server is properly integrated with Claude Desktop using commands like:
 
 ```
-"브라우저를 시작하고 example.com으로 이동해주세요"
-"현재 페이지의 스크린샷을 찍어주세요"
-"PyDoll MCP Server 상태를 확인해주세요"
+"Start a browser and navigate to example.com"
+"Take a screenshot of the current page"
+"Check PyDoll MCP Server status"
 ```
 
-설정이 완료되면 Claude를 통해 강력한 브라우저 자동화 기능을 사용할 수 있습니다! 🎉
+Once configuration is complete, you can use powerful browser automation features through Claude! 🎉
