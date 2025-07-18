@@ -5,149 +5,147 @@
 </p>
 
 <p align="center">
-  <strong>최고의 브라우저 자동화 MCP 서버</strong><br>
-  혁신적인 제로 웹드라이버 자동화와 지능형 캡차 우회
+  <strong>The Ultimate Browser Automation MCP Server</strong><br>
+  Revolutionary Zero-WebDriver Automation with Intelligent CAPTCHA Bypass
 </p>
 
-## 📖 Wiki 목차
+## 📖 Wiki Table of Contents
 
-### 🚀 시작하기
-- [📋 **홈페이지**](Home) - 프로젝트 소개 및 개요
-- [⚡ **빠른 시작**](Quick-Start) - 5분만에 시작하기
-- [📥 **설치 가이드**](Installation-Guide) - 상세한 설치 방법
-- [🔧 **설정**](Configuration) - Claude Desktop 연동 설정
+### 🚀 Getting Started
+- [📋 **Homepage**](Home) - Project Introduction and Overview
+- [⚡ **Quick Start**](Quick-Start) - Get Started in 5 Minutes
+- [📥 **Installation Guide**](Installation-Guide) - Detailed Installation Instructions
+- [🔧 **Configuration**](Configuration) - Claude Desktop Integration Setup
 
-### 📚 사용자 가이드
-- [🎯 **기본 사용법**](Basic-Usage) - 기본 명령어와 예제
-- [🛠️ **도구 참조**](Tools-Reference) - 모든 도구 상세 설명
-- [🌐 **브라우저 관리**](Browser-Management) - 브라우저 제어 방법
-- [🛡️ **보안 우회**](Security-Bypass) - 캡차 및 보안 우회 기능
-- [📊 **데이터 추출**](Data-Extraction) - 웹 데이터 추출 방법
-- [🌐 **네트워크 제어**](Network-Control) - 네트워크 모니터링 및 제어
+### 📚 User Guide
+- [🎯 **Basic Usage**](Basic-Usage) - Basic Commands and Examples
+- [🛠️ **Tools Reference**](Tools-Reference) - Detailed Description of All Tools
+- [🌐 **Browser Management**](Browser-Management) - Browser Control Methods
+- [🛡️ **Security Bypass**](Security-Bypass) - CAPTCHA and Security Bypass Features
+- [📊 **Data Extraction**](Data-Extraction) - Web Data Extraction Methods
+- [🌐 **Network Control**](Network-Control) - Network Monitoring and Control
 
-### 🔧 고급 기능
-- [⚙️ **고급 설정**](Advanced-Configuration) - 성능 최적화 및 스텔스 설정
-- [🎨 **사용자 지정**](Customization) - 사용자 정의 설정
-- [🧩 **API 참조**](API-Reference) - 개발자용 API 문서
-- [📜 **스크립트 예제**](Script-Examples) - 실제 사용 예제들
+### 🔧 Advanced Features
+- [⚙️ **Advanced Configuration**](Advanced-Configuration) - Performance Optimization and Stealth Settings
+- [🎨 **Customization**](Customization) - Custom Settings
+- [🧩 **API Reference**](API-Reference) - Developer API Documentation
+- [📜 **Script Examples**](Script-Examples) - Real-world Usage Examples
 
-### 🐛 문제 해결
-- [🔍 **문제 해결**](Troubleshooting) - 일반적인 문제와 해결책
-- [❓ **FAQ**](FAQ) - 자주 묻는 질문
-- [🚨 **알려진 문제**](Known-Issues) - 현재 알려진 문제들
-- [📞 **지원**](Support) - 도움받는 방법
+### 🐛 Troubleshooting
+- [🔍 **Troubleshooting**](Troubleshooting) - Common Issues and Solutions
+- [❓ **FAQ**](FAQ) - Frequently Asked Questions
+- [🚨 **Known Issues**](Known-Issues) - Currently Known Issues
+- [📞 **Support**](Support) - How to Get Help
 
-### 🔄 업데이트 및 개발
-- [📝 **변경 로그**](Changelog) - 버전별 변경 사항
-- [🗺️ **로드맵**](Roadmap) - 향후 개발 계획
-- [🤝 **기여하기**](Contributing) - 프로젝트 기여 방법
-- [📄 **릴리즈 노트**](Release-Notes) - 릴리즈 노트
+### 🔄 Updates and Development
+- [📝 **Changelog**](Changelog) - Version Changes
+- [🗺️ **Roadmap**](Roadmap) - Future Development Plans
+- [🤝 **Contributing**](Contributing) - How to Contribute to the Project
+- [📄 **Release Notes**](Release-Notes) - Release Notes
 
+---
 
+# 📋 PyDoll MCP Server - Project Introduction and Overview
 
+## 🚀 Project Basic Information
 
-# 📋 PyDoll MCP Server - 프로젝트 소개 및 개요
+### Overview
+**PyDoll MCP Server (pydoll-mcp) v1.1.3** is a Model Context Protocol (MCP) server built on the PyDoll library. It enables AI assistants like Claude, OpenAI, and Gemini to naturally control web browsers and perform complex web automation tasks.
 
-## 🚀 프로젝트 기본 정보
+### Core Features & Revolutionary Technology
+- **🚫 Zero WebDriver**: Direct browser communication through Chrome DevTools Protocol
+- **🧠 AI-powered CAPTCHA Bypass**: Automatic resolution of Cloudflare Turnstile and reCAPTCHA v3
+- **👤 Human Behavior Simulation**: Undetectable interactions that bypass sophisticated anti-bot systems
+- **⚡ Native Async Architecture**: Ultra-fast concurrent automation
+- **🕵️ Advanced Stealth Mode**: Anti-detection technology that makes automation undetectable
 
-### 개요
-**PyDoll MCP Server(pydoll-mcp) v1.1.3**은 PyDoll 라이브러리를 기반으로 구축된 Model Context Protocol (MCP) 서버입니다. Claude, OpenAI, Gemini 등의 AI 어시스턴트가 웹 브라우저를 자연스럽게 제어하고 복잡한 웹 자동화 작업을 수행할 수 있도록 지원합니다.
+### User-Friendly
+- **🔧 One-Click Setup**: Automatic Claude Desktop configuration
+- **🌍 Universal Compatibility**: Works on all systems including Korean Windows
+- **🐛 MCP Protocol Compliance**: Resolved JSON parsing issues for stable communication
+- **📚 Rich Documentation**: Complete user guide and API reference
 
-### 핵심 특징 혁신적인 기술
-- **🚫 제로 웹드라이버**: Chrome DevTools Protocol을 통한 직접적인 브라우저 통신
-- **🧠 AI 기반 캡차 우회**: Cloudflare Turnstile 및 reCAPTCHA v3 자동 해결
-- **👤 인간 행동 시뮬레이션**: 정교한 안티봇 시스템을 우회하는 탐지 불가능한 상호작용
-- **⚡ 네이티브 비동기 아키텍처**: 초고속 동시 자동화
-- **🕵️ 고급 스텔스 모드**: 자동화를 감지할 수 없게 만드는 안티 탐지 기술
+## 🔧 Technical Details
 
-### 사용자 친화적
-- **🔧 원클릭 설정**: Claude Desktop 자동 설정
-- **🌍 범용 호환성**: 한국어 Windows를 포함한 모든 시스템에서 작동
-- **🐛 MCP 프로토콜 준수**: 안정적인 통신을 위한 JSON 파싱 문제 해결
-- **📚 풍부한 문서**: 완전한 사용자 가이드와 API 참조
+### Foundation Technology
+- Based on **Python 3.8+**
+- Utilizes **PyDoll 2.2.1** (2025.06.17) library
+- Supports **Model Context Protocol (MCP)**
+- Browser control based on **Chrome DevTools Protocol**
 
-## 🔧 기술적 상세사항
+### Major Feature Categories
 
-### 기반 기술
-- **Python 3.8+** 기반
-- **PyDoll 2.2.1** (2025.06.17) 라이브러리 활용
-- **Model Context Protocol (MCP)** 지원
-- **Chrome DevTools Protocol** 기반 브라우저 제어
+#### [🌐 Browser Management](https://claude.ai/chat/Browser-Management) (8 tools)
+- Browser start/stop, tab management, status monitoring, etc.
 
+#### 🧭 Navigation and Page Control (10 tools)
+- URL navigation, page refresh, back/forward navigation, page load waiting, etc.
 
-### 주요 기능 분류
+#### 🎯 Element Finding and Interaction (15 tools)
+- Element search, clicking, text input, keyboard input, drag and drop, etc.
 
-#### 🌐 브라우저 관리 (8개 도구)
-- 브라우저 시작/종료, 탭 관리, 상태 모니터링 등
+#### 📸 Screenshots and Media (6 tools)
+- Page/element screenshots, PDF generation, video capture, etc.
 
-#### 🧭 네비게이션 및 페이지 제어 (10개 도구)
-- URL 탐색, 페이지 새로고침, 뒤로/앞으로 이동, 페이지 로드 대기 등
+#### ⚡ JavaScript and Advanced Scripting (8 tools)
+- JavaScript execution, script injection, console log monitoring, etc.
 
-#### 🎯 요소 찾기 및 상호작용 (15개 도구)
-- 요소 검색, 클릭, 텍스트 입력, 키보드 입력, 드래그 앤 드롭 등
+#### 🛡️ Protection Bypass and Stealth (12 tools)
+- Cloudflare/reCAPTCHA bypass, stealth mode, bot challenge handling, etc.
 
-#### 📸 스크린샷 및 미디어 (6개 도구)
-- 페이지/요소 스크린샷, PDF 생성, 비디오 캡처 등
+#### [🌐 Network Control](https://claude.ai/chat/Network-Control) and Monitoring (10 tools)
+- Network monitoring, request interception, API response extraction, etc.
 
-#### ⚡ JavaScript 및 고급 스크립팅 (8개 도구)
-- JavaScript 실행, 스크립트 주입, 콘솔 로그 모니터링 등
+#### 📁 File and Data Management (8 tools)
+- File upload/download, data extraction/export, etc.
 
-#### 🛡️ 보호 우회 및 스텔스 (12개 도구)
-- Cloudflare/reCAPTCHA 우회, 스텔스 모드, 봇 챌린지 처리 등
+## 🎯 Main Use Cases
 
-#### 🌐 네트워크 제어 및 모니터링 (10개 도구)
-- 네트워크 모니터링, 요청 가로채기, API 응답 추출 등
+### Smart Web Automation
+- Navigate websites with human-like behavior patterns
+- Extract data from protected dynamic websites
+- Automate complex workflows across multiple pages
+- Seamlessly handle modern SPAs and dynamic content
 
-#### 📁 파일 및 데이터 관리 (8개 도구)
-- 파일 업로드/다운로드, 데이터 추출/내보내기 등
+### Protection System Bypass
+- Automatically solve Cloudflare Turnstile CAPTCHAs
+- Bypass reCAPTCHA v3 without external services
+- Evade sophisticated bot detection systems
+- Navigate protected content areas
 
-## 🎯 주요 활용 사례
+### Advanced Data Extraction
+- Scrape data from modern protected websites
+- Monitor and capture all network API calls
+- Extract information from dynamic, JavaScript-heavy sites
+- Handle complex authentication flows
 
-### 스마트 웹 자동화
-- 인간과 같은 행동 패턴으로 웹사이트 탐색
-- 보호된 동적 웹사이트에서 데이터 추출
-- 여러 페이지에 걸친 복잡한 워크플로우 자동화
-- 현대적인 SPA 및 동적 콘텐츠 원활한 처리
+## 📊 Performance Metrics
 
-### 보호 시스템 우회
-- Cloudflare Turnstile 캡차 자동 해결
-- 외부 서비스 없이 reCAPTCHA v3 우회
-- 정교한 봇 탐지 시스템 회피
-- 보호된 콘텐츠 영역 탐색
+| Item | PyDoll MCP | Traditional Tools |
+|------|------------|-------------------|
+| Setup Time | < 30 seconds | 5-15 minutes |
+| CAPTCHA Success Rate | 95%+ | 20-30% |
+| Detection Evasion | 98%+ | 60-70% |
+| Memory Usage | 50% less | Baseline |
+| Speed | 3x faster | Baseline |
+| Reliability | 99%+ | 80-85% |
 
-### 고급 데이터 추출
-- 현대적인 보호된 웹사이트에서 데이터 스크래핑
-- 모든 네트워크 API 호출 모니터링 및 캡처
-- 동적, JavaScript 중심 사이트에서 정보 추출
-- 복잡한 인증 플로우 처리
+## 🚀 Quick Start, 🔧 Setup and Integration
 
-## 📊 성능 지표
-
-| 항목 | PyDoll MCP | 전통적 도구 |
-|------|------------|-------------|
-| 설정 시간 | < 30초 | 5-15분 |
-| 캡차 성공률 | 95%+ | 20-30% |
-| 탐지 회피 | 98%+ | 60-70% |
-| 메모리 사용량 | 50% 적음 | 기준선 |
-| 속도 | 3배 빠름 | 기준선 |
-| 신뢰성 | 99%+ | 80-85% |
-
-## 🚀 빠른 시작, 🔧 설정 및 통합
-
-### 설치 방법
+### Installation Method
 ```bash
 pip install pydoll-mcp
 ```
 
-### Claude Desktop 자동 설정
-v1.1.0부터 설치 후 자동으로 Claude Desktop 설정을 제공:
+### Claude Desktop Auto Setup
+From v1.1.0, automatic Claude Desktop configuration is provided after installation:
 
 ```bash
 python -m pydoll_mcp.cli auto-setup
 ```
 
-### 수동 설정
-Claude Desktop 설정 파일에 다음 추가:
+### Manual Setup
+Add the following to your Claude Desktop configuration file:
 
 ```json
 {
@@ -163,66 +161,67 @@ Claude Desktop 설정 파일에 다음 추가:
 }
 ```
 
-## 🆕 최신 업데이트 (v1.1.3 - 2025-06-18)
+## 🆕 Latest Updates (v1.1.3 - 2025-06-18)
 
-### 🐛 중요 버그 수정
-- **✅ JSON 파싱 오류 수정**: MCP 클라이언트 통신 문제 해결
-- **✅ 인코딩 호환성**: 한국어 Windows 시스템 (CP949/EUC-KR) 완전 지원
-- **✅ 프로토콜 준수**: MCP 호환성을 위한 적절한 stdout/stderr 분리
-- **✅ 향상된 안정성**: 서버 시작 및 오류 처리 개선
+### 🐛 Critical Bug Fixes
+- **✅ JSON Parsing Error Fixed**: Resolved MCP client communication issues
+- **✅ Encoding Compatibility**: Full support for Korean Windows systems (CP949/EUC-KR)
+- **✅ Protocol Compliance**: Proper stdout/stderr separation for MCP compatibility
+- **✅ Enhanced Stability**: Improved server startup and error handling
 
-## 📚 관련 리소스
+## 📚 Related Resources
 
-- **[[GitHub 저장소](https://github.com/JinsongRoh/pydoll-mcp)](https://github.com/JinsongRoh/pydoll-mcp)**
-- **[[PyPi 패키지](https://pypi.org/project/pydoll-mcp)](https://pypi.org/project/pydoll-mcp)**
-- **[[PyDoll 라이브러리](https://github.com/autoscrape-labs/pydoll)](https://github.com/autoscrape-labs/pydoll)**
-- **[[완전한 문서](https://github.com/JinsongRoh/pydoll-mcp/wiki))](https://github.com/JinsongRoh/pydoll-mcp/wiki)**
-- **[[MCP 프로토콜](https://modelcontextprotocol.io)](https://modelcontextprotocol.io)**
-- **[[버그 신고](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)**
-## 📝 최신 릴리즈
+- **[GitHub Repository](https://github.com/JinsongRoh/pydoll-mcp)**
+- **[PyPI Package](https://pypi.org/project/pydoll-mcp)**
+- **[PyDoll Library](https://github.com/autoscrape-labs/pydoll)**
+- **[Complete Documentation](https://github.com/JinsongRoh/pydoll-mcp/wiki)**
+- **[MCP Protocol](https://modelcontextprotocol.io)**
+- **[Bug Reports](https://github.com/JinsongRoh/pydoll-mcp/issues)**
+
+## 📝 Latest Releases
 
 ### v1.1.3 (2025-06-18)
-- JSON 파싱 오류 해결
-- 한국어 Windows 시스템 지원
-- MCP 프로토콜 준수 개선
-- 안정성 및 오류 처리 향상
+- Resolved JSON parsing errors
+- Korean Windows system support
+- Improved MCP protocol compliance
+- Enhanced stability and error handling
 
 ### v1.1.2
-- 서버 안정성 향상
-- 성능 최적화
-- 메모리 사용량 감소
+- Enhanced server stability
+- Performance optimization
+- Reduced memory usage
 
 ### v1.1.1
-- 한국어 Windows 환경 문제 해결
-- 국제 호환성 향상
-- 자동 복구 기능 추가
+- Fixed Korean Windows environment issues
+- Improved international compatibility
+- Added auto-recovery features
 
 ### v1.1.0
-- 원클릭 자동 설정 기능
-- 향상된 CLI 도구
-- 개발자 경험 개선
+- One-click auto setup feature
+- Enhanced CLI tools
+- Improved developer experience
 
-## 🤝 커뮤니티
+## 🤝 Community
 
-- **[[토론](https://github.com/JinsongRoh/pydoll-mcp/discussions)](https://github.com/JinsongRoh/pydoll-mcp/discussions)**: 질문과 아이디어 공유
-- **[[이슈](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)**: 버그 신고 및 기능 요청
-- **[[기여](https://github.com/sponsors/JinsongRoh)](Contributing)**: 프로젝트 기여 방법
+- **[Discussions](https://github.com/JinsongRoh/pydoll-mcp/discussions)**: Share questions and ideas
+- **[Issues](https://github.com/JinsongRoh/pydoll-mcp/issues)**: Bug reports and feature requests
+- **[Contributing](https://github.com/sponsors/JinsongRoh)**: How to contribute to the project
 
-## 📄 라이선스
+## 📄 License
 
-이 프로젝트는 MIT 라이선스 하에 배포됩니다. 자세한 내용은 [[LICENSE](https://github.com/JinsongRoh/pydoll-mcp/blob/main/LICENSE)](https://github.com/JinsongRoh/pydoll-mcp/blob/main/LICENSE) 파일을 참조하세요.
+This project is distributed under the MIT License. For details, see the [LICENSE](https://github.com/JinsongRoh/pydoll-mcp/blob/main/LICENSE) file.
 
 ---
 
 <p align="center">
-  <strong>브라우저 자동화를 혁신할 준비가 되셨나요?</strong><br>
-  <a href="Installation-Guide">설치 가이드</a> |
-  <a href="Quick-Start">빠른 시작</a> |
-  <a href="API-Reference">API 참조</a>
+  <strong>Ready to revolutionize browser automation?</strong><br>
+  <a href="Installation-Guide">Installation Guide</a> |
+  <a href="Quick-Start">Quick Start</a> |
+  <a href="API-Reference">API Reference</a>
 </p>
 
 <p align="center">
-  <em>PyDoll MCP Server - AI와 혁신적인 브라우저 자동화의 만남! 🤖🚀</em>
+  <em>PyDoll MCP Server - Where AI meets revolutionary browser automation! 🤖🚀</em>
 </p>
 
-PyDoll MCP Server는 AI와 혁신적인 브라우저 자동화를 결합한 차세대 솔루션으로, 복잡한 웹 자동화 작업을 간단하고 효율적으로 수행할 수 있게 해주는 강력한 도구입니다.
+PyDoll MCP Server is a next-generation solution that combines AI with revolutionary browser automation, providing a powerful tool that makes complex web automation tasks simple and efficient.
