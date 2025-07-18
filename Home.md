@@ -1,48 +1,54 @@
-<h1>🤖 PyDoll MCP Server Wiki</h1>
-&lt;p align="center"&gt;
-  &lt;img src="https://github.com/user-attachments/assets/219f2dbc-37ed-4aea-a289-ba39cdbb335d" alt="PyDoll Logo" width="200"/&gt;
-&lt;/p&gt;
-&lt;p align="center"&gt;
-  &lt;strong&gt;최고의 브라우저 자동화 MCP 서버&lt;/strong&gt;&lt;br&gt;
+# 🤖 PyDoll MCP Server Wiki
+GitHub MCP를 사용하여 PyDoll MCP Server 프로젝트의 위키 페이지를 분석해보겠습니다.이제 GitHub Wiki 페이지에 직접 접근해서 홈페이지 내용을 확인해보겠습니다.검색 결과에서 원하는 PyDoll MCP Server의 Wiki 페이지를 찾지 못했습니다. 직접 Wiki URL에 접근해보겠습니다.GitHub API를 통해 Wiki 관련 정보를 확인해보겠습니다.README.md를 기반으로 Wiki의 홈페이지 정보를 분석했습니다. 이제 팩트를 기반으로 마크다운 형식으로 프로젝트 소개 및 개요를 작성하겠습니다.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/219f2dbc-37ed-4aea-a289-ba39cdbb335d" alt="PyDoll Logo" width="200"/>
+</p>
+# 📋 PyDoll MCP Server - 프로젝트 소개 및 개요
+
+<p align="center">
+  <strong>최고의 브라우저 자동화 MCP 서버</strong><br>
   혁신적인 제로 웹드라이버 자동화와 지능형 캡차 우회
-&lt;/p&gt;
-<h2>📖 Wiki 목차</h2>
-<h3>🚀 시작하기</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Home">📋 <strong>홈페이지</strong></a> - 프로젝트 소개 및 개요</li>
-<li><a href="https://claude.ai/chat/Quick-Start">⚡ <strong>빠른 시작</strong></a> - 5분만에 시작하기</li>
-<li><a href="https://claude.ai/chat/Installation-Guide">📥 <strong>설치 가이드</strong></a> - 상세한 설치 방법</li>
-<li><a href="https://claude.ai/chat/Configuration">🔧 <strong>설정</strong></a> - Claude Desktop 연동 설정</li>
-</ul>
-<h3>📚 사용자 가이드</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Basic-Usage">🎯 <strong>기본 사용법</strong></a> - 기본 명령어와 예제</li>
-<li><a href="https://claude.ai/chat/Tools-Reference">🛠️ <strong>도구 참조</strong></a> - 모든 도구 상세 설명</li>
-<li><a href="https://claude.ai/chat/Browser-Management">🌐 <strong>브라우저 관리</strong></a> - 브라우저 제어 방법</li>
-<li><a href="https://claude.ai/chat/Security-Bypass">🛡️ <strong>보안 우회</strong></a> - 캡차 및 보안 우회 기능</li>
-<li><a href="https://claude.ai/chat/Data-Extraction">📊 <strong>데이터 추출</strong></a> - 웹 데이터 추출 방법</li>
-<li><a href="https://claude.ai/chat/Network-Control">🌐 <strong>네트워크 제어</strong></a> - 네트워크 모니터링 및 제어</li>
-</ul>
-<h3>🔧 고급 기능</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Advanced-Configuration">⚙️ <strong>고급 설정</strong></a> - 성능 최적화 및 스텔스 설정</li>
-<li><a href="https://claude.ai/chat/Customization">🎨 <strong>사용자 지정</strong></a> - 사용자 정의 설정</li>
-<li><a href="https://claude.ai/chat/API-Reference">🧩 <strong>API 참조</strong></a> - 개발자용 API 문서</li>
-<li><a href="https://claude.ai/chat/Script-Examples">📜 <strong>스크립트 예제</strong></a> - 실제 사용 예제들</li>
-</ul>
-<h3>🐛 문제 해결</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Troubleshooting">🔍 <strong>문제 해결</strong></a> - 일반적인 문제와 해결책</li>
-<li><a href="https://claude.ai/chat/FAQ">❓ <strong>FAQ</strong></a> - 자주 묻는 질문</li>
-<li><a href="https://claude.ai/chat/Known-Issues">🚨 <strong>알려진 문제</strong></a> - 현재 알려진 문제들</li>
-<li><a href="https://claude.ai/chat/Support">📞 <strong>지원</strong></a> - 도움받는 방법</li>
-</ul>
-<h3>🔄 업데이트 및 개발</h3>
-<ul>
-<li><a href="https://claude.ai/chat/Changelog">📝 <strong>변경 로그</strong></a> - 버전별 변경 사항</li>
-<li><a href="https://claude.ai/chat/Roadmap">🗺️ <strong>로드맵</strong></a> - 향후 개발 계획</li>
-<li><a href="https://claude.ai/chat/Contributing">🤝 <strong>기여하기</strong></a> - 프로젝트 기여 방법</li>
-<li><a href="https://claude.ai/chat/Release-Notes">📄 <strong>릴리즈 노트</strong></a> - 릴리즈 노트</li>
+</p>
+## 🚀 프로젝트 기본 정보
+
+### 개요
+**PyDoll MCP Server(pydoll-mcp) v1.1.3**은 PyDoll 라이브러리를 기반으로 구축된 Model Context Protocol (MCP) 서버입니다. Claude, OpenAI, Gemini 등의 AI 어시스턴트가 웹 브라우저를 자연스럽게 제어하고 복잡한 웹 자동화 작업을 수행할 수 있도록 지원합니다.
+
+## 📖 Wiki 목차
+
+### 🚀 시작하기
+- [📋 **홈페이지**](Home) - 프로젝트 소개 및 개요
+- [⚡ **빠른 시작**](Quick-Start) - 5분만에 시작하기
+- [📥 **설치 가이드**](Installation-Guide) - 상세한 설치 방법
+- [🔧 **설정**](Configuration) - Claude Desktop 연동 설정
+
+### 📚 사용자 가이드
+- [🎯 **기본 사용법**](Basic-Usage) - 기본 명령어와 예제
+- [🛠️ **도구 참조**](Tools-Reference) - 모든 도구 상세 설명
+- [🌐 **브라우저 관리**](Browser-Management) - 브라우저 제어 방법
+- [🛡️ **보안 우회**](Security-Bypass) - 캡차 및 보안 우회 기능
+- [📊 **데이터 추출**](Data-Extraction) - 웹 데이터 추출 방법
+- [🌐 **네트워크 제어**](Network-Control) - 네트워크 모니터링 및 제어
+
+### 🔧 고급 기능
+- [⚙️ **고급 설정**](Advanced-Configuration) - 성능 최적화 및 스텔스 설정
+- [🎨 **사용자 지정**](Customization) - 사용자 정의 설정
+- [🧩 **API 참조**](API-Reference) - 개발자용 API 문서
+- [📜 **스크립트 예제**](Script-Examples) - 실제 사용 예제들
+
+### 🐛 문제 해결
+- [🔍 **문제 해결**](Troubleshooting) - 일반적인 문제와 해결책
+- [❓ **FAQ**](FAQ) - 자주 묻는 질문
+- [🚨 **알려진 문제**](Known-Issues) - 현재 알려진 문제들
+- [📞 **지원**](Support) - 도움받는 방법
+
+### 🔄 업데이트 및 개발
+- [📝 **변경 로그**](Changelog) - 버전별 변경 사항
+- [🗺️ **로드맵**](Roadmap) - 향후 개발 계획
+- [🤝 **기여하기**](Contributing) - 프로젝트 기여 방법
+- [📄 **릴리즈 노트**](Release-Notes) - 릴리즈 노트
+
 
 
 # 📋 PyDoll MCP Server - 프로젝트 소개 및 개요
