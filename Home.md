@@ -11,11 +11,6 @@
   혁신적인 제로 웹드라이버 자동화와 지능형 캡차 우회
 </p>
 
-## 🚀 프로젝트 기본 정보
-
-### 개요
-**PyDoll MCP Server(pydoll-mcp) v1.1.3**은 PyDoll 라이브러리를 기반으로 구축된 Model Context Protocol (MCP) 서버입니다. Claude, OpenAI, Gemini 등의 AI 어시스턴트가 웹 브라우저를 자연스럽게 제어하고 복잡한 웹 자동화 작업을 수행할 수 있도록 지원합니다.
-
 ## 📖 Wiki 목차
 
 ### 🚀 시작하기
