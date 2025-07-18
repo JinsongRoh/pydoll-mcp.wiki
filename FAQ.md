@@ -1,4 +1,4 @@
-`# 🤖 PyDoll MCP Server FAQ
+# 🤖 PyDoll MCP Server FAQ
 
 자주 묻는 질문들에 대한 답변을 찾아보세요. 더 궁금한 점이 있다면 [Issues](https://github.com/JinsongRoh/pydoll-mcp/issues)에 문의해주세요.
 
@@ -1053,4 +1053,4 @@ python -m pydoll_mcp.cli help --interactive
   <strong>🤖 PyDoll MCP Server로 혁신적인 브라우저 자동화를 경험해보세요!</strong><br>
   <em>더 많은 정보와 업데이트는 <a href=\"https://github.com/JinsongRoh/pydoll-mcp\">GitHub 저장소</a>를 확인해주세요.</em>
 </p>
-`
+
