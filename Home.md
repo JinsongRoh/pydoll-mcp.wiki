@@ -75,7 +75,7 @@
 
 ### Major Feature Categories
 
-#### [🌐 Browser Management](https://claude.ai/chat/Browser-Management) (8 tools)
+#### [🌐 Browser Management](https://github.com/JinsongRoh/pydoll-mcp/wiki/Browser-Management) (8 tools)
 - Browser start/stop, tab management, status monitoring, etc.
 
 #### 🧭 Navigation and Page Control (10 tools)
@@ -93,7 +93,7 @@
 #### 🛡️ Protection Bypass and Stealth (12 tools)
 - Cloudflare/reCAPTCHA bypass, stealth mode, bot challenge handling, etc.
 
-#### [🌐 Network Control](https://claude.ai/chat/Network-Control) and Monitoring (10 tools)
+#### [🌐 Network Control](https://github.com/JinsongRoh/pydoll-mcp/wiki/Network-Control) and Monitoring (10 tools)
 - Network monitoring, request interception, API response extraction, etc.
 
 #### 📁 File and Data Management (8 tools)
