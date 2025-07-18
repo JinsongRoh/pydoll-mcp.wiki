@@ -1,5 +1,4 @@
 # 🤖 PyDoll MCP Server Wiki
-GitHub MCP를 사용하여 PyDoll MCP Server 프로젝트의 위키 페이지를 분석해보겠습니다.이제 GitHub Wiki 페이지에 직접 접근해서 홈페이지 내용을 확인해보겠습니다.검색 결과에서 원하는 PyDoll MCP Server의 Wiki 페이지를 찾지 못했습니다. 직접 Wiki URL에 접근해보겠습니다.GitHub API를 통해 Wiki 관련 정보를 확인해보겠습니다.README.md를 기반으로 Wiki의 홈페이지 정보를 분석했습니다. 이제 팩트를 기반으로 마크다운 형식으로 프로젝트 소개 및 개요를 작성하겠습니다.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/219f2dbc-37ed-4aea-a289-ba39cdbb335d" alt="PyDoll Logo" width="200"/>
