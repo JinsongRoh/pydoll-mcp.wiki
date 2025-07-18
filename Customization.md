@@ -4,16 +4,16 @@ PyDoll MCP Server는 다양한 사용 사례와 환경에 맞게 세밀하게 �
 
 ## 📋 목차
 
-- [[환경 변수 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EC%84%A4%EC%A0%95)](#환경-변수-설정)
-- [[Claude Desktop 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#claude-desktop-%EC%84%A4%EC%A0%95)](#claude-desktop-설정)
-- [[브라우저 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EC%84%A4%EC%A0%95)](#브라우저-설정)
-- [[성능 최적화](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)](#성능-최적화)
-- [[스텔스 모드 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EC%8A%A4%ED%85%94%EC%8A%A4-%EB%AA%A8%EB%93%9C-%EC%84%A4%EC%A0%95)](#스텔스-모드-설정)
-- [[캡차 우회 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EC%BA%A1%EC%B0%A8-%EC%9A%B0%ED%9A%8C-%EC%84%A4%EC%A0%95)](#캡차-우회-설정)
-- [[네트워크 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%84%A4%EC%A0%95)](#네트워크-설정)
-- [[로깅 및 디버깅](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EB%A1%9C%EA%B9%85-%EB%B0%8F-%EB%94%94%EB%B2%84%EA%B9%85)](#로깅-및-디버깅)
-- [[Docker 환경 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#docker-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)](#docker-환경-설정)
-- [[개발 환경 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)](#개발-환경-설정)
+- [[환경 변수 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EA%B8%B0%EB%B3%B8-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98)](#환경-변수-설정)
+- [[Claude Desktop 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EF%B8%8F-claude-desktop-%EC%84%A4%EC%A0%95)](#claude-desktop-설정)
+- [[브라우저 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EC%84%A4%EC%A0%95)](#브라우저-설정)
+- [[성능 최적화](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)](#성능-최적화)
+- [[스텔스 모드 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EF%B8%8F-%EC%8A%A4%ED%85%94%EC%8A%A4-%EB%AA%A8%EB%93%9C-%EC%84%A4%EC%A0%95)](#스텔스-모드-설정)
+- [[캡차 우회 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EF%B8%8F-%EC%BA%A1%EC%B0%A8-%EC%9A%B0%ED%9A%8C-%EC%84%A4%EC%A0%95)](#캡차-우회-설정)
+- [[네트워크 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%84%A4%EC%A0%95)](#네트워크-설정)
+- [[로깅 및 디버깅](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-%EB%A1%9C%EA%B9%85-%EB%B0%8F-%EB%94%94%EB%B2%84%EA%B9%85)](#로깅-및-디버깅)
+- [[Docker 환경 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-docker-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)](#docker-환경-설정)
+- [[개발 환경 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EF%B8%8F-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)](#개발-환경-설정)
 
 ## 🌐 환경 변수 설정
 
