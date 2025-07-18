@@ -2,8 +2,8 @@
 
 PyDoll MCP Server의 모든 주요 변경사항과 업데이트 내역을 기록합니다.
 
-버전 관리는 [[Semantic Versioning](https://semver.org/spec/v2.0.0.html)](https://semver.org/spec/v2.0.0.html)을 따르며, 
-변경 로그 형식은 [[Keep a Changelog](https://keepachangelog.com/en/1.0.0/)](https://keepachangelog.com/en/1.0.0/)를 기반으로 합니다.
+버전 관리는 [[Semantic Versioning](https://semver.org/spec/v2.0.0.html)](https://semver.org/spec/v2.0.0.html) 을 따르며, 
+변경 로그 형식은 [[Keep a Changelog](https://keepachangelog.com/en/1.0.0/)](https://keepachangelog.com/en/1.0.0/) 를 기반으로 합니다.
 
 ---
 
