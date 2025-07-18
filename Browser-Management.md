@@ -1,262 +1,262 @@
-# 🌐 브라우저 관리
+# 🌐 Browser Management
 
-PyDoll MCP Server는 강력한 브라우저 관리 기능을 제공하여 Chrome과 Edge 브라우저를 완전히 제어할 수 있습니다. 이 가이드에서는 브라우저 인스턴스를 생성, 관리, 모니터링하는 방법을 설명합니다.
+PyDoll MCP Server provides powerful browser management features that allow complete control of Chrome and Edge browsers. This guide explains how to create, manage, and monitor browser instances.
 
-## 📋 개요
+## 📋 Overview
 
-PyDoll MCP Server의 브라우저 관리 시스템은 다음과 같은 핵심 기능을 제공합니다:
+PyDoll MCP Server's browser management system provides the following core features:
 
-- **브라우저 라이프사이클 관리**: 브라우저 인스턴스의 생성, 시작, 중지
-- **탭 관리**: 새 탭 생성, 닫기, 활성 탭 전환
-- **리소스 모니터링**: 성능 통계 및 상태 모니터링
-- **자동 정리**: 유휴 브라우저 자동 정리 및 리소스 최적화
+- **Browser Lifecycle Management**: Creation, starting, and stopping of browser instances
+- **Tab Management**: Creating new tabs, closing, and switching active tabs
+- **Resource Monitoring**: Performance statistics and status monitoring
+- **Automatic Cleanup**: Automatic cleanup of idle browsers and resource optimization
 
-## 🚀 브라우저 시작하기
+## 🚀 Starting Browser
 
-### 기본 브라우저 시작
+### Basic Browser Start
 
-가장 간단한 방법으로 Chrome 브라우저를 시작할 수 있습니다:
-
-```
-브라우저를 시작해주세요
-```
-
-### 고급 설정으로 브라우저 시작
-
-다양한 옵션을 설정하여 브라우저를 시작할 수 있습니다:
+Start Chrome browser in the simplest way:
 
 ```
-헤드리스 모드로 Chrome 브라우저를 시작하고, 
-창 크기는 1280x720으로 설정해주세요
+Please start the browser
 ```
 
-#### 사용 가능한 브라우저 옵션:
+### Starting Browser with Advanced Settings
 
-| 옵션 | 타입 | 기본값 | 설명 |
-|------|------|--------|------|
-| `browser_type` | string | "chrome" | 브라우저 타입 ("chrome" 또는 "edge") |
-| `headless` | boolean | false | 헤드리스 모드 실행 |
-| `window_width` | integer | 1920 | 브라우저 창 너비 (픽셀) |
-| `window_height` | integer | 1080 | 브라우저 창 높이 (픽셀) |
-| `stealth_mode` | boolean | true | 탐지 회피 모드 활성화 |
-| `proxy_server` | string | - | 프록시 서버 (host:port 형식) |
-| `user_agent` | string | - | 사용자 정의 User Agent |
-| `disable_images` | boolean | false | 이미지 로딩 비활성화 |
-| `block_ads` | boolean | true | 광고 차단 |
-| `custom_args` | array | - | 추가 브라우저 인수 |
-
-### 예시 시나리오
-
-**고성능 스크래핑용 브라우저:**
-```
-이미지 로딩을 비활성화하고 광고 차단을 활성화한 헤드리스 Chrome 브라우저를 시작해주세요
-```
-
-**개발/테스트용 브라우저:**
-```
-스텔스 모드를 비활성화하고 창 크기를 800x600으로 설정한 Edge 브라우저를 시작해주세요
-```
-
-## 🗂️ 탭 관리
-
-### 새 탭 생성
-
-브라우저에서 새 탭을 생성할 수 있습니다:
+Start browser with various option settings:
 
 ```
-새 탭을 만들어주세요
+Please start Chrome browser in headless mode
+and set window size to 1280x720
 ```
 
-특정 URL로 즉시 이동하는 탭 생성:
+#### Available Browser Options:
+
+| Option | Type | Default | Description |
+|--------|------|---------|-------------|
+| `browser_type` | string | "chrome" | Browser type ("chrome" or "edge") |
+| `headless` | boolean | false | Run in headless mode |
+| `window_width` | integer | 1920 | Browser window width (pixels) |
+| `window_height` | integer | 1080 | Browser window height (pixels) |
+| `stealth_mode` | boolean | true | Enable detection evasion mode |
+| `proxy_server` | string | - | Proxy server (host:port format) |
+| `user_agent` | string | - | Custom User Agent |
+| `disable_images` | boolean | false | Disable image loading |
+| `block_ads` | boolean | true | Block advertisements |
+| `custom_args` | array | - | Additional browser arguments |
+
+### Example Scenarios
+
+**High-performance scraping browser:**
 ```
-https://example.com으로 이동하는 새 탭을 만들어주세요
-```
-
-### 탭 목록 확인
-
-현재 열린 모든 탭을 확인할 수 있습니다:
-
-```
-현재 열린 탭 목록을 보여주세요
-```
-
-### 활성 탭 전환
-
-특정 탭으로 전환할 수 있습니다:
-
-```
-tab_123으로 전환해주세요
-```
-
-### 탭 닫기
-
-불필요한 탭을 닫을 수 있습니다:
-
-```
-tab_123을 닫아주세요
+Please start headless Chrome browser with image loading disabled and ad blocking enabled
 ```
 
-## 📊 브라우저 상태 모니터링
-
-### 브라우저 목록 확인
-
-실행 중인 모든 브라우저를 확인할 수 있습니다:
-
+**Development/testing browser:**
 ```
-현재 실행 중인 브라우저 목록을 보여주세요
+Please start Edge browser with stealth mode disabled and window size set to 800x600
 ```
 
-반환되는 정보:
-- 브라우저 ID
-- 브라우저 타입 (Chrome/Edge)
-- 생성 시간 및 가동 시간
-- 유휴 시간
-- 열린 탭 수
-- 성능 통계
+## 🗂️ Tab Management
 
-### 특정 브라우저 상태 확인
+### Creating New Tab
 
-특정 브라우저의 상세 상태를 확인할 수 있습니다:
+Create a new tab in the browser:
 
 ```
-browser_abc123의 상태를 확인해주세요
+Please create a new tab
 ```
 
-## 🛑 브라우저 종료
-
-### 일반 종료
-
-브라우저를 안전하게 종료할 수 있습니다:
-
+Create tab that immediately navigates to specific URL:
 ```
-browser_abc123을 종료해주세요
+Please create a new tab that navigates to https://example.com
 ```
 
-### 강제 종료
+### Check Tab List
 
-열린 탭이 있어도 강제로 종료할 수 있습니다:
+Check all currently open tabs:
 
 ```
-browser_abc123을 강제로 종료해주세요
+Please show list of currently open tabs
 ```
 
-## ⚙️ 환경 변수 설정
+### Switch Active Tab
 
-PyDoll MCP Server는 다음 환경 변수를 통해 브라우저 동작을 제어할 수 있습니다:
+Switch to a specific tab:
 
-### 기본 설정
+```
+Please switch to tab_123
+```
+
+### Close Tab
+
+Close unnecessary tabs:
+
+```
+Please close tab_123
+```
+
+## 📊 Browser Status Monitoring
+
+### Check Browser List
+
+Check all running browsers:
+
+```
+Please show list of currently running browsers
+```
+
+Information returned:
+- Browser ID
+- Browser type (Chrome/Edge)
+- Creation time and uptime
+- Idle time
+- Number of open tabs
+- Performance statistics
+
+### Check Specific Browser Status
+
+Check detailed status of a specific browser:
+
+```
+Please check status of browser_abc123
+```
+
+## 🛑 Browser Termination
+
+### Normal Termination
+
+Safely terminate browser:
+
+```
+Please terminate browser_abc123
+```
+
+### Force Termination
+
+Force termination even with open tabs:
+
+```
+Please force terminate browser_abc123
+```
+
+## ⚙️ Environment Variable Settings
+
+PyDoll MCP Server can control browser behavior through the following environment variables:
+
+### Basic Settings
 
 ```bash
-# 기본 브라우저 타입
+# Default browser type
 PYDOLL_BROWSER_TYPE=chrome
 
-# 최대 동시 실행 브라우저 수
+# Maximum concurrent browsers
 PYDOLL_MAX_BROWSERS=3
 
-# 브라우저당 최대 탭 수
+# Maximum tabs per browser
 PYDOLL_MAX_TABS_PER_BROWSER=10
 
-# 유휴 브라우저 정리 주기 (초)
+# Idle browser cleanup interval (seconds)
 PYDOLL_CLEANUP_INTERVAL=300
 
-# 유휴 타임아웃 (초)
+# Idle timeout (seconds)
 PYDOLL_IDLE_TIMEOUT=1800
 ```
 
-### 브라우저 옵션
+### Browser Options
 
 ```bash
-# 헤드리스 모드
+# Headless mode
 PYDOLL_HEADLESS=false
 
-# 창 크기
+# Window size
 PYDOLL_WINDOW_WIDTH=1920
 PYDOLL_WINDOW_HEIGHT=1080
 
-# 스텔스 모드
+# Stealth mode
 PYDOLL_STEALTH_MODE=true
 
-# 이미지 비활성화
+# Disable images
 PYDOLL_DISABLE_IMAGES=false
 
-# 프록시 서버
+# Proxy server
 PYDOLL_PROXY_SERVER=127.0.0.1:8080
 
-# 사용자 정의 User Agent
+# Custom User Agent
 PYDOLL_USER_AGENT="Custom User Agent"
 ```
 
-## 🔧 고급 기능
+## 🔧 Advanced Features
 
-### 자동 리소스 정리
+### Automatic Resource Cleanup
 
-PyDoll MCP Server는 다음과 같은 자동 정리 기능을 제공합니다:
+PyDoll MCP Server provides the following automatic cleanup features:
 
-- **유휴 브라우저 정리**: 30분 이상 사용하지 않은 브라우저 자동 종료
-- **주기적 정리**: 5분마다 유휴 리소스 검사 및 정리
-- **메모리 최적화**: 브라우저 인스턴스 제한을 통한 메모리 사용량 제어
+- **Idle Browser Cleanup**: Automatically terminate browsers unused for more than 30 minutes
+- **Periodic Cleanup**: Check and clean idle resources every 5 minutes
+- **Memory Optimization**: Control memory usage through browser instance limits
 
-### 성능 모니터링
+### Performance Monitoring
 
-각 브라우저 인스턴스는 다음 통계를 추적합니다:
+Each browser instance tracks the following statistics:
 
-- 생성된 총 탭 수
-- 총 네비게이션 수
-- 총 스크린샷 수
-- 실행된 총 스크립트 수
-- 가동 시간 및 유휴 시간
+- Total number of tabs created
+- Total number of navigations
+- Total number of screenshots
+- Total number of scripts executed
+- Uptime and idle time
 
-### 오류 처리
+### Error Handling
 
-브라우저 관리 중 발생할 수 있는 오류들:
+Errors that may occur during browser management:
 
-- **최대 브라우저 수 초과**: `Maximum number of browsers (3) reached`
-- **최대 탭 수 초과**: `Maximum tabs per browser (10) reached`
-- **브라우저 인스턴스 없음**: `Browser instance {id} not found`
-- **PyDoll 라이브러리 없음**: `PyDoll library not available`
+- **Maximum browsers exceeded**: `Maximum number of browsers (3) reached`
+- **Maximum tabs exceeded**: `Maximum tabs per browser (10) reached`
+- **Browser instance not found**: `Browser instance {id} not found`
+- **PyDoll library missing**: `PyDoll library not available`
 
-## 💡 사용 팁
+## 💡 Usage Tips
 
-### 1. 효율적인 리소스 사용
-
-```
-# 스크래핑용 최적화 브라우저
-이미지 로딩을 비활성화하고 헤드리스 모드로 Chrome 브라우저를 시작해주세요
-
-# 작업 완료 후 정리
-작업이 완료되면 브라우저를 종료해주세요
-```
-
-### 2. 멀티 브라우저 워크플로우
+### 1. Efficient Resource Usage
 
 ```
-# 여러 브라우저로 동시 작업
-Chrome 브라우저 하나와 Edge 브라우저 하나를 시작해주세요
+# Optimized browser for scraping
+Please start Chrome browser in headless mode with image loading disabled
 
-# 브라우저별 작업 분리
-Chrome에서는 사이트 A를, Edge에서는 사이트 B를 처리하겠습니다
+# Cleanup after work completion
+Please terminate browser when work is complete
 ```
 
-### 3. 디버깅 및 모니터링
+### 2. Multi-browser Workflow
 
 ```
-# 정기적인 상태 확인
-현재 실행 중인 모든 브라우저의 상태를 확인해주세요
+# Simultaneous work with multiple browsers
+Please start one Chrome browser and one Edge browser
 
-# 성능 통계 확인
-각 브라우저의 성능 통계를 포함해서 목록을 보여주세요
+# Separate work by browser
+Chrome will handle site A, Edge will handle site B
 ```
 
-## 🚨 주의사항
+### 3. Debugging and Monitoring
 
-1. **리소스 제한**: 기본적으로 최대 3개의 브라우저와 브라우저당 10개의 탭으로 제한됩니다
-2. **자동 정리**: 30분 이상 사용하지 않은 브라우저는 자동으로 종료됩니다
-3. **메모리 사용량**: 많은 탭을 열어둘 경우 시스템 메모리 사용량이 증가할 수 있습니다
-4. **PyDoll 의존성**: PyDoll 라이브러리가 설치되어 있어야 브라우저 기능을 사용할 수 있습니다
+```
+# Regular status checks
+Please check status of all currently running browsers
 
-## 📚 관련 문서
+# Performance statistics check
+Please show list including performance statistics for each browser
+```
 
-- [[네비게이션 가이드](https://claude.ai/chat/Navigation-Guide)](Navigation-Guide) - 페이지 이동 및 로딩 관리
-- [[요소 조작 가이드](https://claude.ai/chat/Element-Interaction)](Element-Interaction) - 웹 요소 찾기 및 조작
-- [[스크린샷 가이드](https://claude.ai/chat/Screenshot-Guide)](Screenshot-Guide) - 화면 캡처 및 저장
-- [[고급 자동화 가이드](https://claude.ai/chat/Advanced-Automation)](Advanced-Automation) - 복잡한 자동화 시나리오
+## 🚨 Precautions
+
+1. **Resource Limits**: Limited to maximum 3 browsers and 10 tabs per browser by default
+2. **Automatic Cleanup**: Browsers unused for more than 30 minutes are automatically terminated
+3. **Memory Usage**: System memory usage may increase when many tabs are open
+4. **PyDoll Dependency**: PyDoll library must be installed to use browser features
+
+## 📚 Related Documentation
+
+- [[Navigation Guide](https://github.com/JinsongRoh/pydoll-mcp/wiki/Navigation-Guide)](Navigation-Guide) - Page navigation and loading management
+- [[Element Interaction](https://github.com/JinsongRoh/pydoll-mcp/wiki/Element-Interaction)](Element-Interaction) - Finding and manipulating web elements
+- [[Screenshot Guide](https://github.com/JinsongRoh/pydoll-mcp/wiki/Screenshot-Guide)](Screenshot-Guide) - Screen capture and saving
+- [[Advanced Automation](https://github.com/JinsongRoh/pydoll-mcp/wiki/Advanced-Automation)](Advanced-Automation) - Complex automation scenarios
