@@ -1,325 +1,325 @@
-# 🎯 기본 사용법 - 기본 명령어와 예제
+# 🎯 Basic Usage - Essential Commands and Examples
 
-PyDoll MCP Server를 Claude Desktop과 연동한 후 사용할 수 있는 기본 명령어와 실제 사용 예제를 안내합니다.
+This guide provides basic commands and practical usage examples for PyDoll MCP Server integrated with Claude Desktop.
 
-## 🚀 시작하기 전에
+## 🚀 Before You Start
 
-### 설정 확인
-PyDoll MCP Server가 Claude Desktop에 올바르게 설정되어 있는지 확인하세요:
+### Configuration Check
+Make sure PyDoll MCP Server is properly configured with Claude Desktop:
 
 ```
-"PyDoll MCP Server 상태를 확인해주세요"
-"브라우저 자동화 도구가 사용 가능한지 확인해주세요"
+"Please check the PyDoll MCP Server status"
+"Please verify if browser automation tools are available"
 ```
 
-## 🌐 기본 브라우저 조작
+## 🌐 Basic Browser Operations
 
-### 1. 브라우저 시작 및 종료
+### 1. Starting and Stopping Browser
 
-#### 브라우저 시작
+#### Starting Browser
 ```
-"브라우저를 시작해주세요"
-"Chrome 브라우저를 헤드리스 모드로 시작해주세요"
-"새로운 브라우저 창을 열어주세요"
+"Please start the browser"
+"Please start Chrome browser in headless mode"
+"Please open a new browser window"
 ```
 
-#### 브라우저 종료
+#### Stopping Browser
 ```
-"브라우저를 종료해주세요"
-"현재 브라우저 세션을 안전하게 닫아주세요"
+"Please close the browser"
+"Please safely terminate the current browser session"
 ```
 
-### 2. 웹사이트 탐색
+### 2. Website Navigation
 
-#### 기본 탐색
+#### Basic Navigation
 ```
-"https://example.com으로 이동해주세요"
-"구글 홈페이지를 열어주세요"
-"현재 페이지를 새로고침해주세요"
+"Please navigate to https://example.com"
+"Please open Google homepage"
+"Please refresh the current page"
 ```
 
-#### 페이지 이동
+#### Page Navigation
 ```
-"뒤로 가기를 눌러주세요"
-"앞으로 가기를 눌러주세요"
-"현재 URL을 알려주세요"
+"Please click the back button"
+"Please click the forward button"
+"Please tell me the current URL"
 ```
 
-#### 페이지 정보 확인
+#### Page Information
 ```
-"페이지 제목을 알려주세요"
-"페이지가 완전히 로드될 때까지 기다려주세요"
-"현재 페이지의 소스 코드를 가져와주세요"
+"Please tell me the page title"
+"Please wait until the page is fully loaded"
+"Please get the source code of the current page"
 ```
 
-## 🔍 요소 찾기 및 상호작용
+## 🔍 Element Finding and Interaction
 
-### 1. 요소 찾기
+### 1. Finding Elements
 
-#### 기본 요소 찾기
+#### Basic Element Finding
 ```
-"검색 상자를 찾아주세요"
-"로그인 버튼을 찾아주세요"
-"제목이 '회원가입'인 링크를 찾아주세요"
+"Please find the search box"
+"Please find the login button"
+"Please find the link with title 'Sign Up'"
 ```
 
-#### 고급 요소 찾기
+#### Advanced Element Finding
 ```
-"class가 'search-input'인 입력 필드를 찾아주세요"
-"id가 'submit-btn'인 버튼을 찾아주세요"
-"텍스트가 '다음'인 모든 버튼을 찾아주세요"
+"Please find the input field with class 'search-input'"
+"Please find the button with id 'submit-btn'"
+"Please find all buttons with text 'Next'"
 ```
 
-### 2. 클릭 동작
+### 2. Click Actions
 
-#### 기본 클릭
+#### Basic Clicking
 ```
-"로그인 버튼을 클릭해주세요"
-"첫 번째 링크를 클릭해주세요"
-"메뉴 아이콘을 클릭해주세요"
+"Please click the login button"
+"Please click the first link"
+"Please click the menu icon"
 ```
 
-#### 고급 클릭
+#### Advanced Clicking
 ```
-"검색 버튼을 더블클릭해주세요"
-"설정 메뉴를 우클릭해주세요"
-"링크 위에 마우스를 올려주세요"
+"Please double-click the search button"
+"Please right-click the settings menu"
+"Please hover over the link"
 ```
 
-### 3. 텍스트 입력
+### 3. Text Input
 
-#### 기본 텍스트 입력
+#### Basic Text Input
 ```
-"검색창에 'Python 자동화'를 입력해주세요"
-"사용자명 필드에 'test@example.com'을 입력해주세요"
-"비밀번호 필드에 텍스트를 입력해주세요"
+"Please type 'Python automation' in the search field"
+"Please enter 'test@example.com' in the username field"
+"Please type text in the password field"
 ```
 
-#### 고급 텍스트 입력
+#### Advanced Text Input
 ```
-"입력 필드를 먼저 지우고 새로운 텍스트를 입력해주세요"
-"천천히 인간처럼 타이핑해주세요"
-"입력 후 Enter 키를 눌러주세요"
+"Please clear the input field first and then type new text"
+"Please type slowly like a human"
+"Please press Enter after typing"
 ```
 
-## 📝 폼 자동화
+## 📝 Form Automation
 
-### 1. 로그인 폼 작성
+### 1. Login Form Completion
 ```
-"로그인 폼을 채워주세요: 
-- 사용자명: test@example.com
-- 비밀번호: secure123"
+"Please fill out the login form:
+- Username: test@example.com
+- Password: secure123"
 
-"로그인 폼에 정보를 입력하고 제출해주세요"
+"Please enter information in the login form and submit"
 ```
 
-### 2. 회원가입 폼 작성
+### 2. Registration Form Completion
 ```
-"회원가입 폼을 다음 정보로 채워주세요:
-- 이름: 홍길동
-- 이메일: hong@example.com
-- 비밀번호: password123
-- 비밀번호 확인: password123"
+"Please fill out the registration form with the following information:
+- Name: John Doe
+- Email: john@example.com
+- Password: password123
+- Confirm Password: password123"
 ```
 
-### 3. 파일 업로드
+### 3. File Upload
 ```
-"파일 선택 버튼을 찾아 'document.pdf' 파일을 업로드해주세요"
-"이미지 업로드 필드에 파일을 첨부해주세요"
+"Please find the file selection button and upload 'document.pdf'"
+"Please attach a file to the image upload field"
 ```
 
-### 4. 드롭다운 선택
+### 4. Dropdown Selection
 ```
-"국가 선택 드롭다운에서 '대한민국'을 선택해주세요"
-"연도 드롭다운에서 '2024'를 선택해주세요"
+"Please select 'United States' from the country dropdown"
+"Please select '2024' from the year dropdown"
 ```
 
-## 📸 스크린샷 및 미디어
+## 📸 Screenshots and Media
 
-### 1. 스크린샷 촬영
+### 1. Taking Screenshots
 ```
-"현재 페이지의 스크린샷을 찍어주세요"
-"전체 페이지 스크린샷을 촬영해주세요"
-"로그인 폼 영역만 스크린샷을 찍어주세요"
+"Please take a screenshot of the current page"
+"Please capture a full page screenshot"
+"Please take a screenshot of only the login form area"
 ```
 
-### 2. PDF 생성
+### 2. PDF Generation
 ```
-"현재 페이지를 PDF로 저장해주세요"
-"A4 사이즈로 PDF를 생성해주세요"
+"Please save the current page as PDF"
+"Please generate a PDF in A4 size"
 ```
 
-### 3. 페이지 저장
+### 3. Page Saving
 ```
-"현재 페이지의 전체 내용을 저장해주세요"
-"페이지를 HTML 파일로 저장해주세요"
+"Please save the entire content of the current page"
+"Please save the page as an HTML file"
 ```
 
-## 🛡️ 고급 기능 활용
+## 🛡️ Advanced Features
 
-### 1. 캡차 우회
+### 1. Captcha Bypass
 ```
-"Cloudflare 보호를 우회하고 사이트에 접속해주세요"
-"자동으로 캡차를 해결하고 진행해주세요"
-"봇 탐지를 피해서 사이트를 탐색해주세요"
+"Please bypass Cloudflare protection and access the site"
+"Please automatically solve captcha and proceed"
+"Please navigate the site while avoiding bot detection"
 ```
 
-### 2. 스텔스 모드
+### 2. Stealth Mode
 ```
-"스텔스 모드를 활성화하고 사이트에 접속해주세요"
-"인간처럼 행동하며 사이트를 탐색해주세요"
-"탐지를 피해서 데이터를 수집해주세요"
+"Please enable stealth mode and access the site"
+"Please navigate the site behaving like a human"
+"Please collect data while avoiding detection"
 ```
 
-### 3. 네트워크 모니터링
+### 3. Network Monitoring
 ```
-"이 사이트의 모든 네트워크 요청을 모니터링해주세요"
-"API 호출을 캡처해주세요"
-"네트워크 활동을 분석해주세요"
+"Please monitor all network requests for this site"
+"Please capture API calls"
+"Please analyze network activity"
 ```
 
-## 🔧 탭 관리
+## 🔧 Tab Management
 
-### 1. 탭 조작
+### 1. Tab Operations
 ```
-"새 탭을 열어주세요"
-"두 번째 탭으로 전환해주세요"
-"현재 탭을 닫아주세요"
-"모든 열린 탭을 나열해주세요"
+"Please open a new tab"
+"Please switch to the second tab"
+"Please close the current tab"
+"Please list all open tabs"
 ```
 
-### 2. 멀티탭 작업
+### 2. Multi-tab Work
 ```
-"첫 번째 탭에서는 구글을, 두 번째 탭에서는 네이버를 열어주세요"
-"각 탭에서 동시에 검색을 수행해주세요"
+"Please open Google in the first tab and Naver in the second tab"
+"Please perform searches simultaneously in each tab"
 ```
 
-## ⌨️ 키보드 및 마우스 조작
+## ⌨️ Keyboard and Mouse Operations
 
-### 1. 키보드 입력
+### 1. Keyboard Input
 ```
-"Enter 키를 눌러주세요"
-"Ctrl+C를 눌러 복사해주세요"
-"F5 키를 눌러 새로고침해주세요"
-"Tab 키를 눌러 다음 필드로 이동해주세요"
+"Please press the Enter key"
+"Please press Ctrl+C to copy"
+"Please press F5 to refresh"
+"Please press Tab to move to the next field"
 ```
 
-### 2. 마우스 조작
+### 2. Mouse Operations
 ```
-"페이지를 아래로 스크롤해주세요"
-"특정 요소까지 스크롤해주세요"
-"요소를 드래그 앤 드롭해주세요"
+"Please scroll down the page"
+"Please scroll to a specific element"
+"Please drag and drop the element"
 ```
 
-## 🎯 실전 사용 예제
+## 🎯 Practical Usage Examples
 
-### 예제 1: 온라인 쇼핑
+### Example 1: Online Shopping
 ```
-"쇼핑몰 사이트에 접속해서:
-1. 검색창에 '노트북'을 검색해주세요
-2. 첫 번째 상품을 클릭해주세요  
-3. 상품 정보를 캡처해주세요
-4. 장바구니에 추가해주세요"
+"Please access the shopping site and:
+1. Search for 'laptop' in the search box
+2. Click on the first product
+3. Capture the product information
+4. Add to cart"
 ```
 
-### 예제 2: 뉴스 사이트 모니터링
+### Example 2: News Site Monitoring
 ```
-"뉴스 사이트에서:
-1. 메인 페이지의 스크린샷을 찍어주세요
-2. '기술' 카테고리로 이동해주세요
-3. 최신 기사 제목들을 수집해주세요
-4. 첫 번째 기사의 전문을 가져와주세요"
+"On the news site:
+1. Take a screenshot of the main page
+2. Navigate to the 'Technology' category
+3. Collect the latest article titles
+4. Get the full text of the first article"
 ```
 
-### 예제 3: 소셜 미디어 자동화
+### Example 3: Social Media Automation
 ```
-"소셜 미디어 사이트에서:
-1. 로그인해주세요
-2. 새 게시물을 작성해주세요
-3. 이미지를 첨부해주세요
-4. 게시물을 발행해주세요"
+"On the social media site:
+1. Please log in
+2. Create a new post
+3. Attach an image
+4. Publish the post"
 ```
 
-### 예제 4: 데이터 수집
+### Example 4: Data Collection
 ```
-"부동산 사이트에서:
-1. 서울 강남구 아파트를 검색해주세요
-2. 검색 결과의 첫 페이지 데이터를 수집해주세요
-3. 각 매물의 가격과 면적 정보를 추출해주세요
-4. 결과를 정리해서 보여주세요"
+"On the real estate site:
+1. Search for apartments in Gangnam-gu, Seoul
+2. Collect data from the first page of search results
+3. Extract price and area information for each listing
+4. Organize and display the results"
 ```
 
-## 🔄 JavaScript 실행
+## 🔄 JavaScript Execution
 
-### 1. 기본 JavaScript 실행
+### 1. Basic JavaScript Execution
 ```
-"다음 JavaScript를 실행해주세요: alert('Hello World!')"
-"페이지의 모든 링크 개수를 JavaScript로 세어주세요"
-"현재 페이지의 제목을 JavaScript로 변경해주세요"
+"Please execute this JavaScript: alert('Hello World!')"
+"Please count the number of all links on the page using JavaScript"
+"Please change the current page title using JavaScript"
 ```
 
-### 2. 고급 JavaScript 조작
+### 2. Advanced JavaScript Manipulation
 ```
-"페이지의 모든 이미지를 숨겨주세요"
-"특정 요소의 스타일을 변경해주세요"
-"페이지에 새로운 요소를 추가해주세요"
+"Please hide all images on the page"
+"Please change the style of a specific element"
+"Please add a new element to the page"
 ```
 
-## 🕐 대기 및 타이밍
+## 🕐 Waiting and Timing
 
-### 1. 요소 대기
+### 1. Element Waiting
 ```
-"로딩 아이콘이 사라질 때까지 기다려주세요"
-"특정 요소가 나타날 때까지 기다려주세요"
-"페이지 로딩이 완료될 때까지 기다려주세요"
+"Please wait until the loading icon disappears"
+"Please wait until a specific element appears"
+"Please wait until page loading is complete"
 ```
 
-### 2. 시간 기반 대기
+### 2. Time-based Waiting
 ```
-"3초 동안 기다려주세요"
-"네트워크 활동이 멈출 때까지 기다려주세요"
+"Please wait for 3 seconds"
+"Please wait until network activity stops"
 ```
 
-## 🔍 텍스트 및 데이터 추출
+## 🔍 Text and Data Extraction
 
-### 1. 텍스트 추출
+### 1. Text Extraction
 ```
-"페이지의 모든 텍스트를 추출해주세요"
-"특정 요소의 텍스트 내용을 가져와주세요"
-"표(table)의 데이터를 추출해주세요"
+"Please extract all text from the page"
+"Please get the text content of a specific element"
+"Please extract data from the table"
 ```
 
-### 2. 속성 추출
+### 2. Attribute Extraction
 ```
-"모든 링크의 URL을 추출해주세요"
-"이미지의 src 속성을 가져와주세요"
-"폼 요소의 name 속성을 확인해주세요"
+"Please extract URLs of all links"
+"Please get the src attribute of images"
+"Please check the name attribute of form elements"
 ```
 
-## 💡 실용적인 팁
+## 💡 Practical Tips
 
-### 1. 효율적인 명령어 사용
-- 구체적이고 명확한 지시사항 제공
-- 단계별로 작업을 나누어 요청
-- 예상되는 결과를 함께 설명
+### 1. Efficient Command Usage
+- Provide specific and clear instructions
+- Break down tasks into steps
+- Explain expected results along with requests
 
-### 2. 오류 처리
+### 2. Error Handling
 ```
-"오류가 발생하면 스크린샷을 찍고 상황을 설명해주세요"
-"요소를 찾을 수 없으면 대체 방법을 시도해주세요"
+"If an error occurs, please take a screenshot and explain the situation"
+"If an element cannot be found, please try alternative methods"
 ```
 
-### 3. 성능 최적화
+### 3. Performance Optimization
 ```
-"헤드리스 모드로 브라우저를 실행해주세요"
-"이미지 로딩을 비활성화하고 빠르게 탐색해주세요"
-"필요한 작업만 수행하고 불필요한 요소는 무시해주세요"
+"Please run the browser in headless mode"
+"Please disable image loading and navigate quickly"
+"Please perform only necessary tasks and ignore unnecessary elements"
 ```
 
-## 🎉 시작하기
+## 🎉 Getting Started
 
-이제 Claude Desktop에서 PyDoll MCP Server의 강력한 브라우저 자동화 기능을 활용할 수 있습니다! 
+You can now leverage the powerful browser automation features of PyDoll MCP Server in Claude Desktop!
 
-기본 명령어부터 시작해서 점차 복잡한 자동화 작업으로 확장해보세요. 각 명령어는 자연어로 표현할 수 있으며, Claude가 적절한 브라우저 자동화 작업으로 변환하여 실행합니다.
+Start with basic commands and gradually expand to more complex automation tasks. Each command can be expressed in natural language, and Claude will convert them into appropriate browser automation tasks for execution.
 
-더 고급 기능이나 특정 사용 사례에 대한 질문이 있으시면 언제든지 문의해주세요!
+If you have questions about advanced features or specific use cases, feel free to ask anytime!
