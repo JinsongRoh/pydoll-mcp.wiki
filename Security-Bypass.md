@@ -1,154 +1,154 @@
-# 🛡️보안 우회 - 캡차 및 보안 우회 기능
+# 🛡️ Security Bypass - CAPTCHA and Security Bypass Features
 
-PyDoll MCP Server v1.1.3은 혁신적인 보안 우회 기능을 제공하여 기존 브라우저 자동화 도구로는 접근하기 어려웠던 보호된 웹사이트들을 자동화할 수 있게 해줍니다. 
+PyDoll MCP Server v1.1.3 provides innovative security bypass capabilities, enabling automation of protected websites that were previously difficult to access with traditional browser automation tools.
 
-## 🌟 개요
+## 🌟 Overview
 
-PyDoll MCP Server는 PyDoll 2.2.1 라이브러리를 기반으로 구축되어, 외부 서비스 없이도 고급 보안 시스템을 우회할 수 있는 네이티브 기능을 제공합니다. 이는 웹 자동화, 데이터 수집, 테스팅 등의 작업에서 봇 탐지 시스템에 막히지 않고 원활한 작업을 가능하게 합니다.
+PyDoll MCP Server is built on the PyDoll 2.2.1 library, providing native capabilities to bypass advanced security systems without external services. This enables seamless automation, data collection, and testing without being blocked by bot detection systems.
 
-## 🛡️ 지원하는 보안 우회 기능
+## 🛡️ Supported Security Bypass Features
 
-### 1. **Cloudflare Turnstile 자동 우회**
-- **기능**: Cloudflare Turnstile 캡차를 자동으로 감지하고 해결
-- **특징**: 
-  - 95% 이상의 성공률
-  - 외부 서비스 없이 네이티브 처리
-  - 백그라운드에서 자동 처리
-  - 실제 사용자와 유사한 점수 달성
+### 1. **Automatic Cloudflare Turnstile Bypass**
+- **Function**: Automatically detects and solves Cloudflare Turnstile CAPTCHAs
+- **Features**: 
+  - 95%+ success rate
+  - Native processing without external services
+  - Automatic background processing
+  - Achieves human-like scores
 
-### 2. **reCAPTCHA v3 지능형 우회**
-- **기능**: Google reCAPTCHA v3 자동 해결
-- **특징**:
-  - 인간 행동 패턴 시뮬레이션
-  - 실시간 점수 최적화
-  - 폼 제출 시 자동 처리
+### 2. **Intelligent reCAPTCHA v3 Bypass**
+- **Function**: Automatically solves Google reCAPTCHA v3
+- **Features**:
+  - Human behavior pattern simulation
+  - Real-time score optimization
+  - Automatic processing during form submission
 
-### 3. **고급 안티봇 탐지 회피**
-- **기능**: 정교한 봇 탐지 시스템 우회
-- **특징**:
-  - 브라우저 지문 무작위화
-  - 인간형 타이밍 패턴
-  - User-Agent 회전
-  - 네트워크 패턴 위장
+### 3. **Advanced Anti-Bot Detection Evasion**
+- **Function**: Bypasses sophisticated bot detection systems
+- **Features**:
+  - Browser fingerprint randomization
+  - Human-like timing patterns
+  - User-Agent rotation
+  - Network pattern masking
 
-### 4. **스텔스 모드**
-- **기능**: 탐지되지 않는 브라우저 자동화
-- **특징**:
-  - WebDriver 흔적 제거
-  - Canvas 지문 마스킹
-  - WebRTC 우회
-  - 시간대 스푸핑
+### 4. **Stealth Mode**
+- **Function**: Undetectable browser automation
+- **Features**:
+  - WebDriver trace removal
+  - Canvas fingerprint masking
+  - WebRTC bypass
+  - Timezone spoofing
 
-## 🚀 사용법
+## 🚀 Usage
 
-### 기본 Cloudflare 우회
-
-```
-"Cloudflare 보호가 설정된 사이트로 이동해줘"
-"Cloudflare 우회 모드를 활성화하고 https://protected-site.com 으로 이동해줘"
-"자동으로 캡차 챌린지를 해결하고 보호된 콘텐츠에 접근해줘"
-```
-
-### reCAPTCHA v3 처리
+### Basic Cloudflare Bypass
 
 ```
-"reCAPTCHA v3가 있는 폼을 자동으로 작성하고 제출해줘"
-"캡차 우회를 활성화하고 회원가입 폼을 작성해줘"
-"폼 제출 시 reCAPTCHA를 자동으로 처리해줘"
+"Navigate to a site with Cloudflare protection"
+"Enable Cloudflare bypass mode and go to https://protected-site.com"
+"Automatically solve CAPTCHA challenges and access protected content"
 ```
 
-### 고급 스텔스 자동화
+### reCAPTCHA v3 Handling
 
 ```
-"스텔스 모드를 활성화하고 e-commerce 사이트를 탐색해줘"
-"봇 탐지를 피하면서 제품 정보를 수집해줘"
-"인간과 같은 브라우징 패턴으로 여러 페이지를 방문해줘"
+"Automatically fill and submit a form with reCAPTCHA v3"
+"Enable CAPTCHA bypass and fill out the registration form"
+"Automatically handle reCAPTCHA during form submission"
 ```
 
-## 📋 보안 우회 도구 목록
+### Advanced Stealth Automation
 
-### 🔐 캡차 우회 도구 (4개)
-1. **bypass_cloudflare**: Cloudflare Turnstile 자동 해결
-2. **bypass_recaptcha**: reCAPTCHA v3 지능형 우회
-3. **handle_bot_challenges**: 일반적인 챌린지 해결
-4. **enable_stealth_mode**: 고급 안티 탐지 활성화
-
-### 🕵️ 스텔스 및 회피 도구 (8개)
-5. **simulate_human_behavior**: 실제 사용자 패턴 시뮬레이션
-6. **randomize_fingerprint**: 브라우저 지문 무작위화
-7. **evade_detection**: 포괄적인 탐지 회피 기법
-8. **monitor_protection_status**: 실시간 보안 분석
-9. **proxy_rotation**: 동적 IP 주소 변경
-10. **user_agent_rotation**: User Agent 무작위화
-11. **header_spoofing**: 요청 헤더 조작
-12. **timing_randomization**: 인간형 타이밍 패턴
-
-## 📊 성능 지표
-
-| 기능 | PyDoll MCP Server | 기존 도구 |
-|------|------------------|----------|
-| 캡차 성공률 | **95%+** | 20-30% |
-| 탐지 회피율 | **98%+** | 60-70% |
-| 처리 속도 | **3배 빠름** | 기준선 |
-| 안정성 | **99%+** | 80-85% |
-
-## 🎯 실제 사용 예시
-
-### E-commerce 가격 모니터링
 ```
-"3개의 브라우저를 시작하고 Amazon, eBay, Best Buy로 이동해줘"
-"각 사이트에서 'MacBook Pro M3'를 검색해줘" 
-"나타나는 모든 캡차나 봇 보호를 처리해줘"
-"상위 3개 제품의 가격, 평점, 재고 상태를 추출해줘"
-"가격을 비교하고 요약 보고서를 생성해줘"
+"Enable stealth mode and browse an e-commerce site"
+"Collect product information while evading bot detection"
+"Visit multiple pages with human-like browsing patterns"
 ```
 
-### 소셜 미디어 자동화
+## 📋 Security Bypass Tools List
+
+### 🔐 CAPTCHA Bypass Tools (4 tools)
+1. **bypass_cloudflare**: Automatically solve Cloudflare Turnstile
+2. **bypass_recaptcha**: Intelligent reCAPTCHA v3 bypass
+3. **handle_bot_challenges**: Solve general challenges
+4. **enable_stealth_mode**: Enable advanced anti-detection
+
+### 🕵️ Stealth and Evasion Tools (8 tools)
+5. **simulate_human_behavior**: Simulate real user patterns
+6. **randomize_fingerprint**: Randomize browser fingerprint
+7. **evade_detection**: Comprehensive detection evasion techniques
+8. **monitor_protection_status**: Real-time security analysis
+9. **proxy_rotation**: Dynamic IP address changing
+10. **user_agent_rotation**: User Agent randomization
+11. **header_spoofing**: Request header manipulation
+12. **timing_randomization**: Human-like timing patterns
+
+## 📊 Performance Metrics
+
+| Feature | PyDoll MCP Server | Existing Tools |
+|---------|-------------------|----------------|
+| CAPTCHA Success Rate | **95%+** | 20-30% |
+| Detection Evasion Rate | **98%+** | 60-70% |
+| Processing Speed | **3x Faster** | Baseline |
+| Stability | **99%+** | 80-85% |
+
+## 🎯 Real-World Usage Examples
+
+### E-commerce Price Monitoring
 ```
-"스텔스 모드를 활성화하고 Twitter/X로 이동해줐"
-"#AI 해시태그를 검색하고 타임라인을 스크롤해줘"
-"상위 20개의 인기 게시물을 추출해줘"
-"각 게시물의 내용, 작성자, 좋아요, 리트윗, 댓글 수를 캡처해줘"
+"Start 3 browsers and navigate to Amazon, eBay, Best Buy"
+"Search for 'MacBook Pro M3' on each site" 
+"Handle any CAPTCHAs or bot protection that appears"
+"Extract price, rating, and stock status of top 3 products"
+"Compare prices and generate a summary report"
 ```
 
-### 경쟁사 정보 수집
+### Social Media Automation
 ```
-"5개 경쟁사 웹사이트로 이동해줘"
-"각 경쟁사의 가격 정보, 제품 기능, 가치 제안을 추출해줘"
-"웹사이트 구조를 분석하고 주요 전환 경로를 식별해줘"
-"마케팅 메시지와 CTA 스크린샷을 캡처해줘"
+"Enable stealth mode and navigate to Twitter/X"
+"Search for #AI hashtag and scroll through the timeline"
+"Extract top 20 popular posts"
+"Capture content, author, likes, retweets, and comment count for each post"
 ```
 
-## ⚠️ 주의사항 및 제한사항
+### Competitor Intelligence Gathering
+```
+"Navigate to 5 competitor websites"
+"Extract pricing information, product features, and value propositions from each competitor"
+"Analyze website structure and identify key conversion paths"
+"Capture screenshots of marketing messages and CTAs"
+```
 
-### 효과에 영향을 미치는 요인
-- **IP 주소 평판**: IP의 신뢰도에 따라 성공률이 달라질 수 있음
-- **접속 빈도**: 과도한 요청은 추가적인 보안 조치를 유발할 수 있음
-- **웹사이트 설정**: 매우 제한적인 구성이나 IP 차단에는 대응할 수 없음
+## ⚠️ Considerations and Limitations
 
-### 권장사항
-- **요청 간격 조절**: 자연스러운 패턴으로 요청 간격 유지
-- **적절한 헤더 사용**: 표준 브라우저를 모방하는 HTTP 헤더 사용
-- **프록시 활용**: 필요시 IP 로테이션 사용
+### Factors Affecting Effectiveness
+- **IP Address Reputation**: Success rates may vary based on IP trustworthiness
+- **Access Frequency**: Excessive requests may trigger additional security measures
+- **Website Configuration**: Cannot handle very restrictive configurations or IP blocks
 
-## 🔒 책임감 있는 사용
+### Recommendations
+- **Control Request Intervals**: Maintain natural patterns for request intervals
+- **Use Appropriate Headers**: Use HTTP headers that mimic standard browsers
+- **Utilize Proxies**: Use IP rotation when necessary
 
-### 사용 가이드라인
-- **robots.txt 존중**: 웹사이트의 크롤링 정책 준수
-- **속도 제한**: 서버에 과부하를 주지 않도록 적절한 속도 유지
-- **법적 준수**: 해당 법률과 규정 준수
-- **개인정보 보호**: 데이터를 책임감 있게 처리
-- **서비스 약관**: 웹사이트의 이용 약관 준수
+## 🔒 Responsible Usage
 
-### 보안 기능
-- **샌드박스 실행**: 격리된 브라우저 프로세스
-- **보안 기본값**: 보수적인 보안 설정
-- **감사 로깅**: 포괄적인 액션 로깅
-- **권한 모델**: 세분화된 기능 제어
+### Usage Guidelines
+- **Respect robots.txt**: Comply with website crawling policies
+- **Rate Limiting**: Maintain appropriate speeds to avoid server overload
+- **Legal Compliance**: Adhere to applicable laws and regulations
+- **Privacy Protection**: Handle data responsibly
+- **Terms of Service**: Comply with website terms of service
 
-## 🚀 설정 예시
+### Security Features
+- **Sandboxed Execution**: Isolated browser processes
+- **Security Defaults**: Conservative security settings
+- **Audit Logging**: Comprehensive action logging
+- **Permission Model**: Granular feature control
 
-### 성능 최적화 설정
+## 🚀 Configuration Examples
+
+### Performance Optimization Settings
 ```json
 {
   "browser_config": {
@@ -165,7 +165,7 @@ PyDoll MCP Server는 PyDoll 2.2.1 라이브러리를 기반으로 구축되어, 
 }
 ```
 
-### 스텔스 설정
+### Stealth Configuration
 ```json
 {
   "stealth_config": {
@@ -179,38 +179,38 @@ PyDoll MCP Server는 PyDoll 2.2.1 라이브러리를 기반으로 구축되어, 
 }
 ```
 
-## 🔧 문제 해결
+## 🔧 Troubleshooting
 
-### 일반적인 문제들
+### Common Issues
 
-#### 캡차 해결 실패
-- 네트워크 연결 확인
-- IP 주소 평판 점검
-- 시간 초과 설정 증가
-- 재시도 횟수 조정
+#### CAPTCHA Resolution Failure
+- Check network connection
+- Verify IP address reputation
+- Increase timeout settings
+- Adjust retry attempts
 
-#### 탐지 우회 실패
-- 스텔스 모드 활성화 확인
-- 인간 행동 시뮬레이션 설정 점검
-- User-Agent 로테이션 활성화
-- 요청 간격 조정
+#### Detection Evasion Failure
+- Verify stealth mode activation
+- Check human behavior simulation settings
+- Enable User-Agent rotation
+- Adjust request intervals
 
-### 디버그 모드
+### Debug Mode
 ```bash
-# 디버그 로깅 활성화
+# Enable debug logging
 export PYDOLL_DEBUG=1
 export PYDOLL_LOG_LEVEL=DEBUG
 
-# 상세 출력으로 실행
+# Run with verbose output
 python -m pydoll_mcp.server --debug
 ```
 
-## 📚 추가 자료
+## 📚 Additional Resources
 
-- **[[PyDoll 라이브러리 문서](https://autoscrape-labs.github.io/pydoll/)](https://autoscrape-labs.github.io/pydoll/)**: 핵심 자동화 라이브러리 문서
-- **[[고급 예제](https://github.com/JinsongRoh/pydoll-mcp/tree/main/examples)](https://github.com/JinsongRoh/pydoll-mcp/tree/main/examples)**: 포괄적인 자동화 예제
-- **[[MCP 프로토콜](https://modelcontextprotocol.io/)](https://modelcontextprotocol.io/)**: Model Context Protocol 사양
+- **[[PyDoll Library Documentation](https://autoscrape-labs.github.io/pydoll/)](https://autoscrape-labs.github.io/pydoll/)**: Core automation library documentation
+- **[[Advanced Examples](https://github.com/JinsongRoh/pydoll-mcp/tree/main/examples)](https://github.com/JinsongRoh/pydoll-mcp/tree/main/examples)**: Comprehensive automation examples
+- **[[MCP Protocol](https://modelcontextprotocol.io/)](https://modelcontextprotocol.io/)**: Model Context Protocol specification
 
 ---
 
-PyDoll MCP Server의 보안 우회 기능은 현대적인 웹 보호 시스템에 대응하여 신뢰할 수 있고 효율적인 브라우저 자동화를 가능하게 합니다. 항상 책임감 있고 윤리적인 방식으로 이러한 기능들을 사용해 주세요.
+PyDoll MCP Server's security bypass features enable reliable and efficient browser automation against modern web protection systems. Always use these capabilities in a responsible and ethical manner.
