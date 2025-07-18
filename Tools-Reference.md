@@ -1,866 +1,866 @@
-# 🛠️ 도구 참조
+# 🛠️ Tools Reference
 
-PyDoll MCP Server는 75개 이상의 강력한 도구를 제공하여 완전한 브라우저 자동화를 가능하게 합니다. 이 페이지는 모든 도구의 상세한 참조 가이드입니다.
+PyDoll MCP Server provides 75+ powerful tools for complete browser automation. This page is a detailed reference guide for all tools.
 
-## 📚 목차
+## 📚 Table of Contents
 
-- [[🌐 브라우저 관리](https://github.com/JinsongRoh/pydoll-mcp/wiki/Tools-Reference#-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EA%B4%80%EB%A6%AC-8%EA%B0%9C-%EB%8F%84%EA%B5%AC)](#-브라우저-관리-8개-도구)
-- [[🧭 탐색 및 페이지 제어](https://github.com/JinsongRoh/pydoll-mcp/wiki/Tools-Reference#-%ED%83%90%EC%83%89-%EB%B0%8F-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A0%9C%EC%96%B4-10%EA%B0%9C-%EB%8F%84%EA%B5%AC)](#-탐색-및-페이지-제어-10개-도구)
-- [[🎯 요소 찾기 및 상호작용](https://github.com/JinsongRoh/pydoll-mcp/wiki/Tools-Reference#-%EC%9A%94%EC%86%8C-%EC%B0%BE%EA%B8%B0-%EB%B0%8F-%EC%83%81%ED%98%B8%EC%9E%91%EC%9A%A9-15%EA%B0%9C-%EB%8F%84%EA%B5%AC)](#-요소-찾기-및-상호작용-15개-도구)
-- [[📸 스크린샷 및 미디어](https://github.com/JinsongRoh/pydoll-mcp/wiki/Tools-Reference#-%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7-%EB%B0%8F-%EB%AF%B8%EB%94%94%EC%96%B4-6%EA%B0%9C-%EB%8F%84%EA%B5%AC)](#-스크린샷-및-미디어-6개-도구)
-- [[⚡ JavaScript 및 고급 스크립팅](https://github.com/JinsongRoh/pydoll-mcp/wiki/Tools-Reference#-javascript-%EB%B0%8F-%EA%B3%A0%EA%B8%89-%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8C%85-8%EA%B0%9C-%EB%8F%84%EA%B5%AC)](#-javascript-및-고급-스크립팅-8개-도구)
-- [[🛡️ 보안 우회 및 스텔스](https://github.com/JinsongRoh/pydoll-mcp/wiki/Tools-Reference#-%EB%B3%B4%EC%95%88-%EC%9A%B0%ED%9A%8C-%EB%B0%8F-%EC%8A%A4%ED%85%94%EC%8A%A4-12%EA%B0%9C-%EB%8F%84%EA%B5%AC)](#-보안-우회-및-스텔스-12개-도구)
-- [[🌐 네트워크 제어 및 모니터링](https://github.com/JinsongRoh/pydoll-mcp/wiki/Tools-Reference#-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%A0%9C%EC%96%B4-%EB%B0%8F-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-10%EA%B0%9C-%EB%8F%84%EA%B5%AC)](#-네트워크-제어-및-모니터링-10개-도구)
-- [[📁 파일 및 데이터 관리](https://github.com/JinsongRoh/pydoll-mcp/wiki/Tools-Reference#-%ED%8C%8C%EC%9D%BC-%EB%B0%8F-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B4%80%EB%A6%AC-8%EA%B0%9C-%EB%8F%84%EA%B5%AC)](#-파일-및-데이터-관리-8개-도구)
+- [[🌐 Browser Management (8 tools)](https://github.com/JinsongRoh/pydoll-mcp/wiki/#-browser-management-8-tools)](#-browser-management-8-tools)
+- [[🧭 Navigation and Page Control (10 tools)](https://github.com/JinsongRoh/pydoll-mcp/wiki/#-navigation-and-page-control-10-tools)](#-navigation-and-page-control-10-tools)
+- [[🎯 Element Finding and Interaction (15 tools)](https://github.com/JinsongRoh/pydoll-mcp/wiki/#-element-finding-and-interaction-15-tools)](#-element-finding-and-interaction-15-tools)
+- [[📸 Screenshots and Media (6 tools)](https://github.com/JinsongRoh/pydoll-mcp/wiki/#-screenshots-and-media-6-tools)](#-screenshots-and-media-6-tools)
+- [[⚡ JavaScript and Advanced Scripting (8 tools)](https://github.com/JinsongRoh/pydoll-mcp/wiki/#-javascript-and-advanced-scripting-8-tools)](#-javascript-and-advanced-scripting-8-tools)
+- [[🛡️ Security Bypass and Stealth (12 tools)](https://github.com/JinsongRoh/pydoll-mcp/wiki/#-security-bypass-and-stealth-12-tools)](#-security-bypass-and-stealth-12-tools)
+- [[🌐 Network Control and Monitoring (10 tools)](https://github.com/JinsongRoh/pydoll-mcp/wiki/#-network-control-and-monitoring-10-tools)](#-network-control-and-monitoring-10-tools)
+- [[📁 File and Data Management (8 tools)](https://github.com/JinsongRoh/pydoll-mcp/wiki/#-file-and-data-management-8-tools)](#-file-and-data-management-8-tools)
 
-## 🌐 브라우저 관리 (8개 도구)
+## 🌐 Browser Management (8 tools)
 
-### `start_browser` - 브라우저 시작
-고급 설정으로 Chrome/Edge 브라우저를 시작합니다.
+### `start_browser` - Start Browser
+Start Chrome/Edge browser with advanced configurations.
 
-**사용법:**
+**Usage:**
 ```
-새 Chrome 브라우저를 시작해줘
-헤드리스 모드로 브라우저를 시작해줘
-광고 차단 모드로 브라우저를 시작해줘
+Start a new Chrome browser
+Start browser in headless mode
+Start browser with ad blocking mode
 ```
 
-**주요 옵션:**
-- `browser_type`: chrome, edge 선택
-- `headless`: 화면 표시 없음
-- `block_ads`: 광고 차단
-- `stealth_mode`: 탐지 방지
-- `window_size`: 창 크기 설정
+**Key Options:**
+- `browser_type`: Choose chrome or edge
+- `headless`: No screen display
+- `block_ads`: Ad blocking
+- `stealth_mode`: Detection prevention
+- `window_size`: Window size settings
 
-### `stop_browser` - 브라우저 종료
-리소스 정리와 함께 브라우저를 안전하게 종료합니다.
+### `stop_browser` - Stop Browser
+Safely terminate browser with resource cleanup.
 
-**사용법:**
+**Usage:**
 ```
-브라우저를 종료해줘
-모든 브라우저 창을 닫아줘
+Stop the browser
+Close all browser windows
 ```
 
-### `new_tab` - 새 탭 생성
-사용자 정의 설정으로 격리된 탭을 생성합니다.
+### `new_tab` - Create New Tab
+Create isolated tabs with custom settings.
 
-**사용법:**
+**Usage:**
 ```
-새 탭을 열어줘
-배경에서 새 탭을 열어줘
-https://example.com으로 새 탭을 열어줘
+Open a new tab
+Open a new tab in background
+Open a new tab to https://example.com
 ```
 
-### `close_tab` - 탭 닫기
-특정 탭을 닫고 리소스를 해제합니다.
+### `close_tab` - Close Tab
+Close specific tab and release resources.
 
-**사용법:**
+**Usage:**
 ```
-현재 탭을 닫아줘
-첫 번째 탭을 닫아줘
+Close the current tab
+Close the first tab
 ```
 
-### `list_browsers` - 브라우저 목록
-모든 브라우저 인스턴스와 상태를 표시합니다.
+### `list_browsers` - List Browsers
+Display all browser instances and their status.
 
-**사용법:**
+**Usage:**
 ```
-열려있는 브라우저 목록을 보여줘
+Show list of open browsers
 ```
 
-### `list_tabs` - 탭 목록
-상세한 탭 정보를 표시합니다.
+### `list_tabs` - List Tabs
+Display detailed tab information.
 
-**사용법:**
+**Usage:**
 ```
-모든 탭 목록을 보여줘
-현재 브라우저의 탭들을 보여줘
+Show all tab lists
+Show tabs of current browser
 ```
 
-### `set_active_tab` - 활성 탭 변경
-탭 간 원활한 전환을 지원합니다.
+### `set_active_tab` - Change Active Tab
+Support smooth switching between tabs.
 
-**사용법:**
+**Usage:**
 ```
-첫 번째 탭으로 전환해줘
-두 번째 탭을 활성화해줘
+Switch to the first tab
+Activate the second tab
 ```
 
-### `get_browser_status` - 브라우저 상태
-종합적인 브라우저 상태 보고서를 제공합니다.
+### `get_browser_status` - Browser Status
+Provide comprehensive browser status report.
 
-**사용법:**
+**Usage:**
 ```
-브라우저 상태를 확인해줘
-브라우저 성능 정보를 보여줘
+Check browser status
+Show browser performance information
 ```
 
-## 🧭 탐색 및 페이지 제어 (10개 도구)
+## 🧭 Navigation and Page Control (10 tools)
 
-### `navigate_to` - 페이지 이동
-로드 감지 기능을 가진 지능적인 URL 탐색입니다.
+### `navigate_to` - Navigate to Page
+Intelligent URL navigation with load detection.
 
-**사용법:**
+**Usage:**
 ```
-https://google.com으로 이동해줘
-네이버로 이동해줘
+Navigate to https://google.com
+Go to Naver
 ```
 
-### `refresh_page` - 페이지 새로고침
-캐시 제어를 통한 지능적인 페이지 새로고침입니다.
+### `refresh_page` - Refresh Page
+Intelligent page refresh with cache control.
 
-**사용법:**
+**Usage:**
 ```
-페이지를 새로고침해줘
-캐시를 무시하고 페이지를 새로고침해줘
+Refresh the page
+Refresh page ignoring cache
 ```
 
-### `go_back` / `go_forward` - 브라우저 히스토리 탐색
-브라우저 히스토리를 통한 탐색을 지원합니다.
+### `go_back` / `go_forward` - Browser History Navigation
+Support navigation through browser history.
 
-**사용법:**
+**Usage:**
 ```
-뒤로 가기를 해줘
-앞으로 가기를 해줘
-2단계 뒤로 가기를 해줘
+Go back
+Go forward
+Go back 2 steps
 ```
 
-### `wait_for_page_load` - 페이지 로드 대기
-고급 페이지 준비 상태 감지를 제공합니다.
+### `wait_for_page_load` - Wait for Page Load
+Provide advanced page readiness detection.
 
-**사용법:**
+**Usage:**
 ```
-페이지 로드가 완료될 때까지 기다려줘
-DOM 콘텐츠가 로드될 때까지 기다려줘
+Wait until page load is complete
+Wait until DOM content is loaded
 ```
 
-### `get_current_url` - 현재 URL 가져오기
-유효성 검사를 통한 현재 페이지 URL을 반환합니다.
+### `get_current_url` - Get Current URL
+Return current page URL with validation.
 
-**사용법:**
+**Usage:**
 ```
-현재 페이지의 URL을 알려줘
+Tell me the current page URL
 ```
 
-### `get_page_source` - 페이지 소스 추출
-완전한 HTML 소스를 추출합니다.
+### `get_page_source` - Extract Page Source
+Extract complete HTML source.
 
-**사용법:**
+**Usage:**
 ```
-페이지 소스를 가져와줘
-HTML 코드를 보여줘
+Get page source
+Show HTML code
 ```
 
-### `get_page_title` - 페이지 제목 및 메타데이터
-페이지 제목과 메타데이터를 추출합니다.
+### `get_page_title` - Page Title and Metadata
+Extract page title and metadata.
 
-**사용법:**
+**Usage:**
 ```
-페이지 제목을 알려줘
+Tell me the page title
 ```
 
-### `wait_for_network_idle` - 네트워크 활동 모니터링
-네트워크 활동을 모니터링하고 대기합니다.
+### `wait_for_network_idle` - Monitor Network Activity
+Monitor and wait for network activity.
 
-**사용법:**
+**Usage:**
 ```
-네트워크 활동이 완료될 때까지 기다려줘
+Wait until network activity is complete
 ```
 
-### `set_viewport_size` - 뷰포트 크기 설정
-반응형 디자인 테스트를 위한 뷰포트 크기 설정을 제공합니다.
+### `set_viewport_size` - Set Viewport Size
+Provide viewport size settings for responsive design testing.
 
-**사용법:**
+**Usage:**
 ```
-뷰포트 크기를 1920x1080으로 설정해줘
-모바일 크기로 뷰포트를 설정해줘
+Set viewport size to 1920x1080
+Set viewport to mobile size
 ```
 
-### `get_page_info` - 페이지 정보 분석
-종합적인 페이지 분석을 제공합니다.
+### `get_page_info` - Page Information Analysis
+Provide comprehensive page analysis.
 
-**사용법:**
+**Usage:**
 ```
-페이지 정보를 분석해줘
-페이지의 모든 메타데이터를 보여줘
+Analyze page information
+Show all page metadata
 ```
 
-## 🎯 요소 찾기 및 상호작용 (15개 도구)
+## 🎯 Element Finding and Interaction (15 tools)
 
-### `find_element` - 요소 찾기
-자연어 속성을 사용한 혁신적인 요소 찾기 기능입니다.
+### `find_element` - Find Element
+Revolutionary element finding using natural language attributes.
 
-**사용법:**
+**Usage:**
 ```
-로그인 버튼을 찾아줘
-이메일 입력창을 찾아줘
-"검색"이라는 텍스트가 있는 버튼을 찾아줘
+Find the login button
+Find the email input field
+Find button with text "Search"
 ```
 
-**지원 속성:**
-- `text`: 텍스트 내용
-- `id`: 요소 ID
-- `class_name`: CSS 클래스
-- `tag_name`: HTML 태그
-- `css_selector`: CSS 선택자
-- `xpath`: XPath 표현식
-- `placeholder`: 입력 필드 플레이스홀더
-- `aria_label`: 접근성 레이블
+**Supported Attributes:**
+- `text`: Text content
+- `id`: Element ID
+- `class_name`: CSS class
+- `tag_name`: HTML tag
+- `css_selector`: CSS selector
+- `xpath`: XPath expression
+- `placeholder`: Input field placeholder
+- `aria_label`: Accessibility label
 
-### `click_element` - 요소 클릭
-인간과 같은 행동을 시뮬레이션하는 클릭 기능입니다.
+### `click_element` - Click Element
+Click functionality simulating human-like behavior.
 
-**사용법:**
+**Usage:**
 ```
-로그인 버튼을 클릭해줘
-검색 버튼을 더블클릭해줘
-메뉴를 우클릭해줘
+Click the login button
+Double-click the search button
+Right-click the menu
 ```
 
-**클릭 타입:**
-- `left`: 왼쪽 클릭 (기본값)
-- `right`: 오른쪽 클릭
-- `double`: 더블 클릭
-- `middle`: 중간 클릭
+**Click Types:**
+- `left`: Left click (default)
+- `right`: Right click
+- `double`: Double click
+- `middle`: Middle click
 
-### `type_text` - 텍스트 입력
-현실적인 텍스트 입력 시뮬레이션을 제공합니다.
+### `type_text` - Type Text
+Provide realistic text input simulation.
 
-**사용법:**
+**Usage:**
 ```
-검색창에 "Python programming"을 입력해줘
-이메일 필드에 "user@example.com"을 천천히 입력해줘
-비밀번호 필드를 지우고 "newpassword"를 입력해줘
+Type "Python programming" in search box
+Slowly type "user@example.com" in email field
+Clear password field and type "newpassword"
 ```
 
-**옵션:**
-- `clear_first`: 기존 텍스트 지우기
-- `human_like`: 인간과 같은 타이핑
-- `typing_speed`: 타이핑 속도 조절
+**Options:**
+- `clear_first`: Clear existing text
+- `human_like`: Human-like typing
+- `typing_speed`: Typing speed control
 
-### `press_key` - 키 입력
-고급 키보드 입력 처리를 제공합니다.
+### `press_key` - Press Key
+Provide advanced keyboard input handling.
 
-**사용법:**
+**Usage:**
 ```
-Enter 키를 눌러줘
-Ctrl+C를 눌러줘
-Tab 키를 3번 눌러줘
+Press Enter key
+Press Ctrl+C
+Press Tab key 3 times
 ```
 
-**지원 키:**
-- 일반 키: `a`, `b`, `1`, `2`, etc.
-- 특수 키: `Enter`, `Tab`, `Escape`, `Space`
-- 화살표 키: `ArrowUp`, `ArrowDown`, `ArrowLeft`, `ArrowRight`
-- 기능 키: `F1`, `F2`, etc.
-- 조합키: `Ctrl+C`, `Ctrl+V`, `Alt+Tab`
+**Supported Keys:**
+- Regular keys: `a`, `b`, `1`, `2`, etc.
+- Special keys: `Enter`, `Tab`, `Escape`, `Space`
+- Arrow keys: `ArrowUp`, `ArrowDown`, `ArrowLeft`, `ArrowRight`
+- Function keys: `F1`, `F2`, etc.
+- Combination keys: `Ctrl+C`, `Ctrl+V`, `Alt+Tab`
 
-### `get_element_text` - 요소 텍스트 추출
-지능적인 텍스트 추출 기능을 제공합니다.
+### `get_element_text` - Extract Element Text
+Provide intelligent text extraction.
 
-**사용법:**
+**Usage:**
 ```
-제목 요소의 텍스트를 가져와줘
-모든 링크의 텍스트를 추출해줘
+Get text from title element
+Extract text from all links
 ```
 
-### `get_element_attribute` - 요소 속성 값 추출
-요소의 속성 값을 추출합니다.
+### `get_element_attribute` - Extract Element Attribute Value
+Extract attribute values from elements.
 
-**사용법:**
+**Usage:**
 ```
-링크의 href 속성을 가져와줘
-이미지의 모든 속성을 보여줘
+Get href attribute from link
+Show all attributes of image
 ```
 
-### `wait_for_element` - 요소 대기
-지능적인 요소 대기 조건을 제공합니다.
+### `wait_for_element` - Wait for Element
+Provide intelligent element waiting conditions.
 
-**사용법:**
+**Usage:**
 ```
-로딩 스피너가 사라질 때까지 기다려줘
-로그인 버튼이 나타날 때까지 기다려줘
+Wait until loading spinner disappears
+Wait until login button appears
 ```
 
-**대기 조건:**
-- `visible`: 요소가 보임
-- `hidden`: 요소가 숨겨짐
-- `enabled`: 요소가 활성화됨
-- `disabled`: 요소가 비활성화됨
+**Wait Conditions:**
+- `visible`: Element is visible
+- `hidden`: Element is hidden
+- `enabled`: Element is enabled
+- `disabled`: Element is disabled
 
-### `scroll_to_element` - 요소로 스크롤
-뷰포트 관리를 통한 부드러운 스크롤 기능입니다.
+### `scroll_to_element` - Scroll to Element
+Smooth scroll functionality with viewport management.
 
-**사용법:**
+**Usage:**
 ```
-하단 버튼으로 스크롤해줘
-페이지 중앙으로 스크롤해줘
+Scroll to bottom button
+Scroll to page center
 ```
 
-### `hover_element` - 요소 호버
-자연스러운 마우스 호버 시뮬레이션을 제공합니다.
+### `hover_element` - Hover Element
+Provide natural mouse hover simulation.
 
-**사용법:**
+**Usage:**
 ```
-메뉴 항목에 마우스를 올려줘
-드롭다운 메뉴에 호버해줘
+Hover over menu item
+Hover on dropdown menu
 ```
 
-### `select_option` - 드롭다운 선택
-드롭다운 및 선택 상자 처리를 제공합니다.
+### `select_option` - Select Dropdown
+Handle dropdown and select boxes.
 
-**사용법:**
+**Usage:**
 ```
-국가 선택에서 "대한민국"을 선택해줘
-언어 옵션에서 "한국어"를 선택해줘
+Select "South Korea" from country selection
+Select "Korean" from language options
 ```
 
-### `check_element_visibility` - 요소 가시성 확인
-종합적인 가시성 테스트를 제공합니다.
+### `check_element_visibility` - Check Element Visibility
+Provide comprehensive visibility testing.
 
-**사용법:**
+**Usage:**
 ```
-로그인 버튼이 보이는지 확인해줘
-오류 메시지가 표시되는지 확인해줘
+Check if login button is visible
+Check if error message is displayed
 ```
 
-### `drag_and_drop` - 드래그 앤 드롭
-고급 드래그 앤 드롭 작업을 지원합니다.
+### `drag_and_drop` - Drag and Drop
+Support advanced drag and drop operations.
 
-**사용법:**
+**Usage:**
 ```
-파일을 업로드 영역으로 드래그해줘
-항목을 새 위치로 드래그해줘
+Drag file to upload area
+Drag item to new position
 ```
 
-## 📸 스크린샷 및 미디어 (6개 도구)
+## 📸 Screenshots and Media (6 tools)
 
-### `take_screenshot` - 스크린샷 촬영
-옵션을 통한 전체 페이지 캡처를 제공합니다.
+### `take_screenshot` - Take Screenshot
+Provide full page capture with options.
 
-**사용법:**
+**Usage:**
 ```
-현재 페이지의 스크린샷을 찍어줘
-전체 페이지 스크린샷을 찍어줘
-뷰포트만 스크린샷을 찍어줘
+Take screenshot of current page
+Take full page screenshot
+Take viewport-only screenshot
 ```
 
-**옵션:**
-- `full_page`: 전체 페이지 캡처
-- `viewport_only`: 뷰포트만 캡처
-- `format`: PNG, JPEG 선택
-- `quality`: JPEG 품질 설정
+**Options:**
+- `full_page`: Capture full page
+- `viewport_only`: Capture viewport only
+- `format`: Choose PNG or JPEG
+- `quality`: JPEG quality settings
 
-### `take_element_screenshot` - 요소 스크린샷
-정확한 요소 캡처를 제공합니다.
+### `take_element_screenshot` - Element Screenshot
+Provide precise element capture.
 
-**사용법:**
+**Usage:**
 ```
-로그인 폼의 스크린샷을 찍어줘
-광고 영역의 스크린샷을 찍어줘
+Take screenshot of login form
+Take screenshot of ad area
 ```
 
-### `generate_pdf` - PDF 생성
-전문적인 PDF 생성 기능을 제공합니다.
+### `generate_pdf` - Generate PDF
+Provide professional PDF generation.
 
-**사용법:**
+**Usage:**
 ```
-현재 페이지를 PDF로 저장해줘
-A4 크기로 PDF를 생성해줘
+Save current page as PDF
+Generate PDF in A4 size
 ```
 
-### `save_page_content` - 페이지 콘텐츠 저장
-완전한 페이지 아카이브를 제공합니다.
+### `save_page_content` - Save Page Content
+Provide complete page archiving.
 
-**사용법:**
+**Usage:**
 ```
-페이지 전체를 HTML로 저장해줘
-리소스를 포함해서 페이지를 저장해줘
+Save entire page as HTML
+Save page including resources
 ```
 
-### `capture_video` - 비디오 캡처
-화면 녹화 기능을 제공합니다.
+### `capture_video` - Video Capture
+Provide screen recording functionality.
 
-**사용법:**
+**Usage:**
 ```
-화면 녹화를 시작해줘
-10초 동안 화면을 녹화해줘
-화면 녹화를 중지해줘
+Start screen recording
+Record screen for 10 seconds
+Stop screen recording
 ```
 
-### `extract_images` - 이미지 추출
-이미지 추출 및 처리를 제공합니다.
+### `extract_images` - Extract Images
+Provide image extraction and processing.
 
-**사용법:**
+**Usage:**
 ```
-페이지의 모든 이미지를 추출해줘
-PNG 이미지만 추출해줘
+Extract all images from page
+Extract only PNG images
 ```
 
-## ⚡ JavaScript 및 고급 스크립팅 (8개 도구)
+## ⚡ JavaScript and Advanced Scripting (8 tools)
 
-### `execute_javascript` - JavaScript 실행
-완전한 JavaScript 실행 환경을 제공합니다.
+### `execute_javascript` - Execute JavaScript
+Provide complete JavaScript execution environment.
 
-**사용법:**
+**Usage:**
 ```
-JavaScript로 페이지 제목을 바꿔줘
-스크롤을 맨 아래로 이동시켜줘
+Change page title with JavaScript
+Scroll to bottom of page
 ```
 
-### `inject_script_library` - 스크립트 라이브러리 주입
-외부 라이브러리 주입을 지원합니다.
+### `inject_script_library` - Inject Script Library
+Support external library injection.
 
-**사용법:**
+**Usage:**
 ```
-jQuery 라이브러리를 주입해줘
-Lodash를 페이지에 추가해줘
+Inject jQuery library
+Add Lodash to page
 ```
 
-### `create_data_extractor` - 데이터 추출기 생성
-사용자 정의 데이터 추출 스크립트를 만들고 실행합니다.
+### `create_data_extractor` - Create Data Extractor
+Create and execute custom data extraction scripts.
 
-**사용법:**
+**Usage:**
 ```
-페이지의 모든 제품명과 가격을 추출해줘
-뉴스 기사의 제목과 링크를 추출해줘
+Extract all product names and prices from page
+Extract news article titles and links
 ```
 
-### `automate_form_filling` - 폼 자동 작성
-제공된 데이터로 폼 작성을 자동화합니다.
+### `automate_form_filling` - Automate Form Filling
+Automate form completion with provided data.
 
-**사용법:**
+**Usage:**
 ```
-로그인 폼을 자동으로 작성해줘
-회원가입 폼을 데이터로 채워줘
+Automatically fill login form
+Fill registration form with data
 ```
 
-### `monitor_page_changes` - 페이지 변경 모니터링
-DOM 변경 사항을 모니터링하고 콜백을 트리거합니다.
+### `monitor_page_changes` - Monitor Page Changes
+Monitor DOM changes and trigger callbacks.
 
-**사용법:**
+**Usage:**
 ```
-페이지 변경 사항을 모니터링해줘
-특정 요소의 변경을 감지해줘
+Monitor page changes
+Detect changes in specific element
 ```
 
-### `execute_script_sequence` - 스크립트 시퀀스 실행
-조건부 논리를 사용하여 스크립트 시퀀스를 실행합니다.
+### `execute_script_sequence` - Execute Script Sequence
+Execute script sequences with conditional logic.
 
-**사용법:**
+**Usage:**
 ```
-여러 스크립트를 순차적으로 실행해줘
-조건에 따라 다른 스크립트를 실행해줘
+Execute multiple scripts sequentially
+Execute different scripts based on conditions
 ```
 
-### `create_custom_function` - 사용자 정의 함수 생성
-사용자 정의 JavaScript 함수를 생성하고 등록합니다.
+### `create_custom_function` - Create Custom Function
+Create and register custom JavaScript functions.
 
-**사용법:**
+**Usage:**
 ```
-사용자 정의 함수를 만들어줘
-특정 작업을 위한 함수를 등록해줘
+Create custom function
+Register function for specific task
 ```
 
-### `analyze_performance` - 성능 분석
-페이지 성능 메트릭을 분석하고 최적화 제안을 제공합니다.
+### `analyze_performance` - Analyze Performance
+Analyze page performance metrics and provide optimization suggestions.
 
-**사용법:**
+**Usage:**
 ```
-페이지 성능을 분석해줘
-로딩 시간을 측정해줘
+Analyze page performance
+Measure loading time
 ```
 
-## 🛡️ 보안 우회 및 스텔스 (12개 도구)
+## 🛡️ Security Bypass and Stealth (12 tools)
 
-### `enable_stealth_mode` - 스텔스 모드 활성화
-고급 안티 탐지 기능을 제공합니다.
+### `enable_stealth_mode` - Enable Stealth Mode
+Provide advanced anti-detection features.
 
-**사용법:**
+**Usage:**
 ```
-스텔스 모드를 활성화해줘
-탐지 방지 기능을 켜줘
+Enable stealth mode
+Turn on detection prevention
 ```
 
-### `bypass_cloudflare` - Cloudflare 우회
-자동 Turnstile 해결을 제공합니다.
+### `bypass_cloudflare` - Bypass Cloudflare
+Provide automatic Turnstile solving.
 
-**사용법:**
+**Usage:**
 ```
-Cloudflare 보안을 우회해줘
-Turnstile 캡차를 해결해줘
+Bypass Cloudflare security
+Solve Turnstile captcha
 ```
 
-### `bypass_recaptcha` - reCAPTCHA 우회
-reCAPTCHA v3 지능형 우회를 제공합니다.
+### `bypass_recaptcha` - Bypass reCAPTCHA
+Provide intelligent reCAPTCHA v3 bypass.
 
-**사용법:**
+**Usage:**
 ```
-reCAPTCHA를 우회해줘
-캡차를 자동으로 해결해줘
+Bypass reCAPTCHA
+Automatically solve captcha
 ```
 
-### `simulate_human_behavior` - 인간 행동 시뮬레이션
-현실적인 사용자 패턴을 시뮬레이션합니다.
+### `simulate_human_behavior` - Simulate Human Behavior
+Simulate realistic user patterns.
 
-**사용법:**
+**Usage:**
 ```
-인간과 같은 행동을 시뮬레이션해줘
-자연스러운 마우스 움직임을 설정해줘
+Simulate human-like behavior
+Set natural mouse movements
 ```
 
-### `randomize_fingerprint` - 브라우저 지문 무작위화
-브라우저 지문을 무작위로 변경합니다.
+### `randomize_fingerprint` - Randomize Browser Fingerprint
+Randomize browser fingerprint.
 
-**사용법:**
+**Usage:**
 ```
-브라우저 지문을 무작위로 변경해줘
-새로운 브라우저 ID를 생성해줘
+Randomize browser fingerprint
+Generate new browser ID
 ```
 
-### `handle_bot_challenges` - 봇 도전 처리
-일반적인 도전 해결을 제공합니다.
+### `handle_bot_challenges` - Handle Bot Challenges
+Provide common challenge solving.
 
-**사용법:**
+**Usage:**
 ```
-봇 도전을 처리해줘
-보안 검사를 통과해줘
+Handle bot challenges
+Pass security checks
 ```
 
-### `evade_detection` - 탐지 회피
-종합적인 회피 기술을 제공합니다.
+### `evade_detection` - Evade Detection
+Provide comprehensive evasion techniques.
 
-**사용법:**
+**Usage:**
 ```
-탐지를 회피해줘
-봇 탐지를 우회해줘
+Evade detection
+Bypass bot detection
 ```
 
-### `monitor_protection_status` - 보안 상태 모니터링
-실시간 보안 분석을 제공합니다.
+### `monitor_protection_status` - Monitor Protection Status
+Provide real-time security analysis.
 
-**사용법:**
+**Usage:**
 ```
-보안 상태를 모니터링해줘
-보안 시스템을 분석해줘
+Monitor security status
+Analyze security systems
 ```
 
-### `proxy_rotation` - 프록시 순환
-동적 IP 주소 변경을 제공합니다.
+### `proxy_rotation` - Proxy Rotation
+Provide dynamic IP address changing.
 
-**사용법:**
+**Usage:**
 ```
-프록시를 순환시켜줘
-IP 주소를 변경해줘
+Rotate proxies
+Change IP address
 ```
 
-### `user_agent_rotation` - 사용자 에이전트 순환
-사용자 에이전트를 무작위로 변경합니다.
+### `user_agent_rotation` - User Agent Rotation
+Randomize user agent.
 
-**사용법:**
+**Usage:**
 ```
-사용자 에이전트를 변경해줘
-다른 브라우저로 가장해줘
+Change user agent
+Disguise as different browser
 ```
 
-### `header_spoofing` - 헤더 스푸핑
-요청 헤더를 조작합니다.
+### `header_spoofing` - Header Spoofing
+Manipulate request headers.
 
-**사용법:**
+**Usage:**
 ```
-HTTP 헤더를 변경해줘
-브라우저 헤더를 스푸핑해줘
+Change HTTP headers
+Spoof browser headers
 ```
 
-### `timing_randomization` - 타이밍 무작위화
-인간과 같은 타이밍 패턴을 적용합니다.
+### `timing_randomization` - Timing Randomization
+Apply human-like timing patterns.
 
-**사용법:**
+**Usage:**
 ```
-클릭 타이밍을 무작위로 설정해줘
-자연스러운 지연 시간을 적용해줘
+Randomize click timing
+Apply natural delay times
 ```
 
-## 🌐 네트워크 제어 및 모니터링 (10개 도구)
+## 🌐 Network Control and Monitoring (10 tools)
 
-### `network_monitoring` - 네트워크 모니터링
-종합적인 트래픽 분석을 제공합니다.
+### `network_monitoring` - Network Monitoring
+Provide comprehensive traffic analysis.
 
-**사용법:**
+**Usage:**
 ```
-네트워크 트래픽을 모니터링해줘
-모든 HTTP 요청을 추적해줘
+Monitor network traffic
+Track all HTTP requests
 ```
 
-### `intercept_requests` - 요청 가로채기
-실시간 요청 수정을 제공합니다.
+### `intercept_requests` - Intercept Requests
+Provide real-time request modification.
 
-**사용법:**
+**Usage:**
 ```
-API 요청을 가로채줘
-특정 URL 요청을 수정해줘
+Intercept API requests
+Modify specific URL requests
 ```
 
-### `extract_api_responses` - API 응답 추출
-자동 API 캡처를 제공합니다.
+### `extract_api_responses` - Extract API Responses
+Provide automatic API capture.
 
-**사용법:**
+**Usage:**
 ```
-API 응답 데이터를 추출해줘
-JSON 응답을 캡처해줘
+Extract API response data
+Capture JSON responses
 ```
 
-### `modify_headers` - 헤더 수정
-동적 헤더 주입을 제공합니다.
+### `modify_headers` - Modify Headers
+Provide dynamic header injection.
 
-**사용법:**
+**Usage:**
 ```
-요청 헤더를 수정해줘
-Authorization 헤더를 추가해줘
+Modify request headers
+Add Authorization header
 ```
 
-### `block_resources` - 리소스 차단
-성능을 위한 리소스 차단을 제공합니다.
+### `block_resources` - Block Resources
+Provide resource blocking for performance.
 
-**사용법:**
+**Usage:**
 ```
-광고 리소스를 차단해줘
-이미지 로딩을 차단해줘
+Block ad resources
+Block image loading
 ```
 
-### `simulate_network_conditions` - 네트워크 조건 시뮬레이션
-스로틀링 및 지연 시간을 시뮬레이션합니다.
+### `simulate_network_conditions` - Simulate Network Conditions
+Simulate throttling and latency.
 
-**사용법:**
+**Usage:**
 ```
-느린 네트워크를 시뮬레이션해줘
-모바일 네트워크 속도로 설정해줘
+Simulate slow network
+Set to mobile network speed
 ```
 
-### `get_network_logs` - 네트워크 로그
-상세한 활동 보고서를 제공합니다.
+### `get_network_logs` - Get Network Logs
+Provide detailed activity reports.
 
-**사용법:**
+**Usage:**
 ```
-네트워크 로그를 보여줘
-실패한 요청을 확인해줘
+Show network logs
+Check failed requests
 ```
 
-### `monitor_websockets` - WebSocket 모니터링
-WebSocket 연결 추적을 제공합니다.
+### `monitor_websockets` - Monitor WebSockets
+Provide WebSocket connection tracking.
 
-**사용법:**
+**Usage:**
 ```
-WebSocket 연결을 모니터링해줘
-실시간 데이터를 추적해줘
+Monitor WebSocket connections
+Track real-time data
 ```
 
-### `analyze_performance` - 성능 분석
-페이지 성능 메트릭을 분석합니다.
+### `analyze_performance` - Analyze Performance
+Analyze page performance metrics.
 
-**사용법:**
+**Usage:**
 ```
-페이지 로딩 성능을 분석해줘
-네트워크 성능을 측정해줘
+Analyze page loading performance
+Measure network performance
 ```
 
-### `cache_management` - 캐시 관리
-브라우저 캐시를 제어합니다.
+### `cache_management` - Cache Management
+Control browser cache.
 
-**사용법:**
+**Usage:**
 ```
-브라우저 캐시를 지워줘
-캐시를 비활성화해줘
+Clear browser cache
+Disable cache
 ```
 
-## 📁 파일 및 데이터 관리 (8개 도구)
+## 📁 File and Data Management (8 tools)
 
-### `upload_file` - 파일 업로드
-고급 파일 업로드 처리를 제공합니다.
+### `upload_file` - Upload File
+Provide advanced file upload handling.
 
-**사용법:**
+**Usage:**
 ```
-파일 선택 버튼에 document.pdf를 업로드해줘
-이미지를 업로드 영역에 업로드해줘
+Upload document.pdf to file selection button
+Upload image to upload area
 ```
 
-### `download_file` - 파일 다운로드
-진행률을 표시하는 제어된 다운로드를 제공합니다.
+### `download_file` - Download File
+Provide controlled downloads with progress indication.
 
-**사용법:**
+**Usage:**
 ```
-링크된 파일을 다운로드해줘
-PDF 문서를 다운로드해줘
+Download linked file
+Download PDF document
 ```
 
-### `extract_page_data` - 페이지 데이터 추출
-구조화된 데이터 추출을 제공합니다.
+### `extract_page_data` - Extract Page Data
+Provide structured data extraction.
 
-**사용법:**
+**Usage:**
 ```
-테이블 데이터를 추출해줘
-리스트 항목들을 추출해줘
-제품 정보를 구조화해서 추출해줘
+Extract table data
+Extract list items
+Extract product information in structured format
 ```
 
-### `export_data` - 데이터 내보내기
-다중 형식 데이터 내보내기를 제공합니다.
+### `export_data` - Export Data
+Provide multi-format data export.
 
-**사용법:**
+**Usage:**
 ```
-데이터를 CSV로 내보내줘
-JSON 형식으로 데이터를 저장해줘
+Export data as CSV
+Save data in JSON format
 ```
 
-### `import_configuration` - 설정 가져오기/내보내기
-설정 가져오기/내보내기를 제공합니다.
+### `import_configuration` - Import/Export Configuration
+Provide configuration import/export.
 
-**사용법:**
+**Usage:**
 ```
-브라우저 설정을 가져와줘
-현재 설정을 내보내줘
+Import browser settings
+Export current settings
 ```
 
-### `manage_sessions` - 세션 관리
-세션 상태 관리를 제공합니다.
+### `manage_sessions` - Session Management
+Provide session state management.
 
-**사용법:**
+**Usage:**
 ```
-현재 세션을 저장해줘
-이전 세션을 복원해줘
+Save current session
+Restore previous session
 ```
 
-### `backup_browser_state` - 브라우저 상태 백업
-완전한 상태 백업을 제공합니다.
+### `backup_browser_state` - Backup Browser State
+Provide complete state backup.
 
-**사용법:**
+**Usage:**
 ```
-브라우저 상태를 백업해줘
-쿠키와 세션을 저장해줘
+Backup browser state
+Save cookies and sessions
 ```
 
-### `restore_browser_state` - 브라우저 상태 복원
-상태 복원을 제공합니다.
+### `restore_browser_state` - Restore Browser State
+Provide state restoration.
 
-**사용법:**
+**Usage:**
 ```
-브라우저 상태를 복원해줘
-백업된 세션을 로드해줘
+Restore browser state
+Load backed up session
 ```
 
-## 📋 도구 사용 팁
+## 📋 Tool Usage Tips
 
-### 효율적인 사용법
+### Efficient Usage
 
-#### 1. 순차적 작업
+#### 1. Sequential Tasks
 ```
-브라우저를 시작해줘 → 
-구글로 이동해줘 → 
-"Python"을 검색해줘 → 
-첫 번째 결과를 클릭해줘
+Start browser → 
+Navigate to Google → 
+Search for "Python" → 
+Click first result
 ```
 
-#### 2. 조건부 실행
+#### 2. Conditional Execution
 ```
-로그인 버튼이 보이면 클릭해줘
-오류 메시지가 나타나면 스크린샷을 찍어줘
+If login button is visible, click it
+If error message appears, take screenshot
 ```
 
-#### 3. 데이터 수집
+#### 3. Data Collection
 ```
-페이지의 모든 링크를 추출해줘
-테이블 데이터를 CSV로 내보내줘
+Extract all links from page
+Export table data as CSV
 ```
 
-### 성능 최적화
+### Performance Optimization
 
-#### 1. 헤드리스 모드 사용
+#### 1. Use Headless Mode
 ```
-헤드리스 모드로 브라우저를 시작해줘
+Start browser in headless mode
 ```
 
-#### 2. 리소스 차단
+#### 2. Block Resources
 ```
-이미지와 광고를 차단하고 페이지를 로드해줘
+Load page with images and ads blocked
 ```
 
-#### 3. 네트워크 모니터링
+#### 3. Network Monitoring
 ```
-네트워크 트래픽을 모니터링하면서 페이지를 로드해줘
+Load page while monitoring network traffic
 ```
 
-### 보안 및 스텔스
+### Security and Stealth
 
-#### 1. 스텔스 모드
+#### 1. Stealth Mode
 ```
-스텔스 모드를 활성화하고 사이트에 접속해줘
+Enable stealth mode and access site
 ```
 
-#### 2. 인간 행동 시뮬레이션
+#### 2. Human Behavior Simulation
 ```
-자연스러운 마우스 움직임으로 버튼을 클릭해줘
+Click button with natural mouse movement
 ```
 
-#### 3. 캡차 우회
+#### 3. Captcha Bypass
 ```
-Cloudflare 보안을 자동으로 우회해줘
+Automatically bypass Cloudflare security
 ```
 
-## 🔍 고급 활용 예제
+## 🔍 Advanced Usage Examples
 
-### 전자상거래 자동화
+### E-commerce Automation
 ```
-1. 쇼핑몰 사이트로 이동
-2. 상품 검색
-3. 가격 비교
-4. 장바구니 추가
-5. 결제 프로세스 자동화
+1. Navigate to shopping site
+2. Search for products
+3. Compare prices
+4. Add to cart
+5. Automate checkout process
 ```
 
-### 소셜 미디어 모니터링
+### Social Media Monitoring
 ```
-1. 소셜 미디어 플랫폼 접속
-2. 키워드 검색
-3. 게시물 데이터 수집
-4. 감정 분석을 위한 데이터 추출
+1. Access social media platform
+2. Search keywords
+3. Collect post data
+4. Extract data for sentiment analysis
 ```
 
-### 웹 스크래핑
+### Web Scraping
 ```
-1. 스텔스 모드 활성화
-2. 타겟 사이트 접속
-3. 보안 우회
-4. 데이터 추출
-5. 구조화된 형태로 저장
+1. Enable stealth mode
+2. Access target site
+3. Bypass security
+4. Extract data
+5. Save in structured format
 ```
 
-### 테스트 자동화
+### Test Automation
 ```
-1. 테스트 시나리오 실행
-2. 폼 자동 작성
-3. 결과 검증
-4. 스크린샷 생성
-5. 테스트 리포트 작성
+1. Execute test scenarios
+2. Auto-fill forms
+3. Verify results
+4. Generate screenshots
+5. Create test reports
 ```
 
-## 📚 추가 리소스
+## 📚 Additional Resources
 
-### 관련 문서
-- [[🎯 기본 사용법](https://claude.ai/chat/Basic-Usage)](Basic-Usage) - 기본 명령어 학습
-- [[🛡️ 보안 우회](https://claude.ai/chat/Security-Bypass)](Security-Bypass) - 캡차 및 보안 우회
-- [[🌐 네트워크 제어](https://claude.ai/chat/Network-Control)](Network-Control) - 네트워크 기능
-- [[📊 데이터 추출](https://claude.ai/chat/Data-Extraction)](Data-Extraction) - 데이터 수집 방법
+### Related Documentation
+- [[🎯 Basic Usage](https://github.com/JinsongRoh/pydoll-mcp/wiki/Basic-Usage)](Basic-Usage) - Learn basic commands
+- [[🛡️ Security Bypass](https://github.com/JinsongRoh/pydoll-mcp/wiki/Security-Bypass)](Security-Bypass) - Captcha and security bypass
+- [[🌐 Network Control](https://github.com/JinsongRoh/pydoll-mcp/wiki/Network-Control)](Network-Control) - Network features
+- [[📊 Data Extraction](https://github.com/JinsongRoh/pydoll-mcp/wiki/Data-Extraction)](Data-Extraction) - Data collection methods
 
-### 실습 예제
-- [[📜 스크립트 예제](https://claude.ai/chat/Script-Examples)](Script-Examples) - 실제 사용 사례
-- [[⚙️ 고급 설정](https://claude.ai/chat/Advanced-Configuration)](Advanced-Configuration) - 성능 최적화
-- [[🔍 문제 해결](https://claude.ai/chat/Troubleshooting)](Troubleshooting) - 일반적인 문제 해결
+### Practice Examples
+- [[📜 Script Examples](https://github.com/JinsongRoh/pydoll-mcp/wiki/Script-Examples)](Script-Examples) - Real use cases
+- [[⚙️ Advanced Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/dvanced-Configuration)](Advanced-Configuration) - Performance optimization
+- [[🔍 Troubleshooting](https://github.com/JinsongRoh/pydoll-mcp/wiki/Troubleshooting)](Troubleshooting) - Common problem solving
 
 ---
 
 <p align="center">
-  <strong>75개 이상의 강력한 도구로 무엇이든 자동화하세요! 🚀</strong><br>
-  <a href="Basic-Usage">기본 사용법</a> |
-  <a href="Advanced-Configuration">고급 설정</a> |
-  <a href="Script-Examples">예제 보기</a>
+  <strong>Automate anything with 75+ powerful tools! 🚀</strong><br>
+  <a href="Basic-Usage">Basic Usage</a> |
+  <a href="Advanced-Configuration">Advanced Configuration</a> |
+  <a href="Script-Examples">View Examples</a>
 </p>
