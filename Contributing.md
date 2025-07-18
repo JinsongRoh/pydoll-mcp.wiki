@@ -338,7 +338,7 @@ pytest tests/browser/
 
 ### 버전 관리
 
-[[Semantic Versioning](https://semver.org/)](https://semver.org/)을 따릅니다:
+[[Semantic Versioning](https://semver.org/)](https://semver.org/) 을 따릅니다:
 
 - **MAJOR**: 호환성을 깨는 변경
 - **MINOR**: 새 기능 (하위 호환)
@@ -455,4 +455,4 @@ PyDoll MCP Server에 기여해주셔서 감사합니다! 여러분의 기여가 
 
 **행복한 기여를! 🚀**
 
-더 많은 정보는 [[GitHub 저장소](https://github.com/JinsongRoh/pydoll-mcp)](https://github.com/JinsongRoh/pydoll-mcp)를 방문해주세요.
+더 많은 정보는 [[GitHub 저장소](https://github.com/JinsongRoh/pydoll-mcp)](https://github.com/JinsongRoh/pydoll-mcp) 를 방문해주세요.
