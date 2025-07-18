@@ -3,12 +3,14 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/219f2dbc-37ed-4aea-a289-ba39cdbb335d" alt="PyDoll Logo" width="200"/>
 </p>
+
 # 📋 PyDoll MCP Server - 프로젝트 소개 및 개요
 
 <p align="center">
   <strong>최고의 브라우저 자동화 MCP 서버</strong><br>
   혁신적인 제로 웹드라이버 자동화와 지능형 캡차 우회
 </p>
+
 ## 🚀 프로젝트 기본 정보
 
 ### 개요
