@@ -1,4 +1,4 @@
-<!--StartFragment--><html><head></head><body><h1>🤖 PyDoll MCP Server Wiki</h1>
+<h1>🤖 PyDoll MCP Server Wiki</h1>
 &lt;p align="center"&gt;
   &lt;img src="https://github.com/user-attachments/assets/219f2dbc-37ed-4aea-a289-ba39cdbb335d" alt="PyDoll Logo" width="200"/&gt;
 &lt;/p&gt;
