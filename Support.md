@@ -247,7 +247,7 @@ PyDoll MCP Server가 유용하다고 생각하신다면:
 
 - ⭐ **GitHub 스타**: [[저장소에 스타 주기](https://github.com/JinsongRoh/pydoll-mcp)](https://github.com/JinsongRoh/pydoll-mcp)
 - 🐛 **문제 신고**: 발견한 문제점이나 개선사항 제안
-- 💰 **후원**: [[GitHub 스폰서](https://github.com/sponsors/JinsongRoh)] (https://github.com/sponsors/JinsongRoh)를 통한 프로젝트 후원
+- 💰 **후원**: [[GitHub 스폰서](https://github.com/sponsors/JinsongRoh)] (https://github.com/sponsors/JinsongRoh) 를 통한 프로젝트 후원
 - 📢 **홍보**: 네트워크에 프로젝트 공유
 - 📝 **콘텐츠 작성**: 튜토리얼, 블로그 포스트 작성
 
@@ -259,6 +259,6 @@ PyDoll MCP Server가 유용하다고 생각하신다면:
 
 ---
 
-**💡 팁**: 문제를 신고하기 전에 [[FAQ](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ)] (https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ)와 [[문제 해결 가이드](https://github.com/JinsongRoh/pydoll-mcp/wiki/Troubleshooting)] (https://github.com/JinsongRoh/pydoll-mcp/wiki/Troubleshooting)를 먼저 확인해보세요. 대부분의 일반적인 문제들에 대한 해결책을 찾을 수 있습니다.
+**💡 팁**: 문제를 신고하기 전에 [[FAQ](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ)] (https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ) 와 [[문제 해결 가이드](https://github.com/JinsongRoh/pydoll-mcp/wiki/Troubleshooting)] (https://github.com/JinsongRoh/pydoll-mcp/wiki/Troubleshooting) 를 먼저 확인해보세요. 대부분의 일반적인 문제들에 대한 해결책을 찾을 수 있습니다.
 
-*이 문서는 지속적으로 업데이트됩니다. 최신 정보는 [[GitHub Wiki] (https://github.com/JinsongRoh/pydoll-mcp/wiki)](https://github.com/JinsongRoh/pydoll-mcp/wiki)에서 확인하세요.*
+*이 문서는 지속적으로 업데이트됩니다. 최신 정보는 [[GitHub Wiki] (https://github.com/JinsongRoh/pydoll-mcp/wiki)](https://github.com/JinsongRoh/pydoll-mcp/wiki) 에서 확인하세요.*
