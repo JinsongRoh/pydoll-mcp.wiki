@@ -178,7 +178,6 @@ Claude Desktop 설정 파일에 다음 추가:
 - **[[PyDoll 라이브러리](https://github.com/autoscrape-labs/pydoll)](https://github.com/autoscrape-labs/pydoll)**
 - **[[완전한 문서](https://github.com/JinsongRoh/pydoll-mcp/wiki))](https://github.com/JinsongRoh/pydoll-mcp/wiki)**
 - **[[MCP 프로토콜](https://modelcontextprotocol.io)](https://modelcontextprotocol.io)**
-- **[[MCP 프로토콜](https://modelcontextprotocol.io/)](https://modelcontextprotocol.io/)**
 - **[[버그 신고](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)**
 ## 📝 최신 릴리즈
 
