@@ -196,19 +196,19 @@ python -m pydoll_mcp.server --debug
 ## 🌟 다음 단계
 
 ### 더 많은 기능 탐색
-- [[🛠️ 도구 참조](https://claude.ai/chat/Tools-Reference)](Tools-Reference) - 모든 도구 상세 설명
-- [[🛡️ 보안 우회](https://claude.ai/chat/Security-Bypass)](Security-Bypass) - 캡차 및 보안 우회
-- [[📊 데이터 추출](https://claude.ai/chat/Data-Extraction)](Data-Extraction) - 웹 데이터 추출 방법
-- [[🌐 네트워크 제어](https://claude.ai/chat/Network-Control)](Network-Control) - 네트워크 모니터링
+- [[🛠️ 도구 참조](https://github.com/JinsongRoh/pydoll-mcp/wiki/Tools-Reference)](Tools-Reference) - 모든 도구 상세 설명
+- [[🛡️ 보안 우회](https://github.com/JinsongRoh/pydoll-mcp/wiki/Security-Bypass)](Security-Bypass) - 캡차 및 보안 우회
+- [[📊 데이터 추출](https://github.com/JinsongRoh/pydoll-mcp/wiki/Data-Extraction)](Data-Extraction) - 웹 데이터 추출 방법
+- [[🌐 네트워크 제어](https://github.com/JinsongRoh/pydoll-mcp/wiki/Network-Control)](Network-Control) - 네트워크 모니터링
 
 ### 설정 최적화
-- [[⚙️ 고급 설정](https://claude.ai/chat/Advanced-Configuration)](Advanced-Configuration) - 성능 최적화
-- [[🎨 사용자 지정](https://claude.ai/chat/Customization)](Customization) - 사용자 정의 설정
+- [[⚙️ 고급 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Advanced-Configuration)](Advanced-Configuration) - 성능 최적화
+- [[🎨 사용자 지정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization)](Customization) - 사용자 정의 설정
 
 ### 도움받기
-- [[🔍 문제 해결](https://claude.ai/chat/Troubleshooting)](Troubleshooting) - 상세한 문제 해결 가이드
-- [[❓ FAQ](https://claude.ai/chat/FAQ)](FAQ) - 자주 묻는 질문
-- [[📞 지원](https://claude.ai/chat/Support)](Support) - 커뮤니티 지원
+- [[🔍 문제 해결](https://github.com/JinsongRoh/pydoll-mcp/wiki/Troubleshooting)](Troubleshooting) - 상세한 문제 해결 가이드
+- [[❓ FAQ](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ)](FAQ) - 자주 묻는 질문
+- [[📞 지원](https://github.com/JinsongRoh/pydoll-mcp/wiki/Support)](Support) - 커뮤니티 지원
 
 ## 💡 팁과 요령
 
