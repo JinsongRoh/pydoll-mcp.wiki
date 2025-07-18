@@ -9,7 +9,7 @@
 - [[연결 및 통신 문제](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-%EC%97%B0%EA%B2%B0-%EB%B0%8F-%ED%86%B5%EC%8B%A0-%EB%AC%B8%EC%A0%9C)](#연결-및-통신-문제)
 - [[인코딩 문제](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-%EC%9D%B8%EC%BD%94%EB%94%A9-%EB%AC%B8%EC%A0%9C)](#인코딩-문제)
 - [[설정 관련 문제](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#%EF%B8%8F-%EC%84%A4%EC%A0%95-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%A0%9C)](#설정-관련-문제)
-- [[성능 관련 문제](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-%ED%94%8C%EB%9E%AB%ED%8F%BC%EB%B3%84-%EB%AC%B8%EC%A0%9C)](#성능-관련-문제)
+- [[성능 관련 문제](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-%EC%84%B1%EB%8A%A5-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%A0%9C)](#성능-관련-문제)
 - [[플랫폼별 문제](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-%EC%84%B1%EB%8A%A5-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%A0%9C)](#플랫폼별-문제)
 
 ---
