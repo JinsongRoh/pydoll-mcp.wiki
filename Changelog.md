@@ -303,5 +303,5 @@ PyDoll MCP Server의 모든 주목할 만한 변경 사항이 이 파일에 문�
   <strong>더 자세한 변경 사항은 GitHub 릴리즈 노트를 확인하세요! 📋</strong><br>
   <a href="https://github.com/JinsongRoh/pydoll-mcp/releases">GitHub 릴리즈</a> |
   <a href="Roadmap">로드맵</a> |
-  <a href="Contributing">기여하기</a>
+  <a href="https://github.com/sponsors/JinsongRoh">기여하기</a>
 </p>
