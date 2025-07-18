@@ -128,7 +128,7 @@ python -m pydoll_mcp.cli test-installation
 
 - **[[토론](https://github.com/JinsongRoh/pydoll-mcp/discussions)](https://github.com/JinsongRoh/pydoll-mcp/discussions)**: 질문과 아이디어 공유
 - **[[이슈](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)**: 버그 신고 및 기능 요청
-- **[[기여](https://claude.ai/chat/Contributing)](Contributing)**: 프로젝트 기여 방법
+- **[[기여](https://github.com/sponsors/JinsongRoh)](Contributing)**: 프로젝트 기여 방법
 
 ## 📄 라이선스
 
