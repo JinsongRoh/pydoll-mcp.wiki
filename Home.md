@@ -24,6 +24,7 @@
 - [🛡️ **Security Bypass**](Security-Bypass) - CAPTCHA and Security Bypass Features
 - [📊 **Data Extraction**](Data-Extraction) - Web Data Extraction Methods
 - [🌐 **Network Control**](Network-Control) - Network Monitoring and Control
+- [🧩 **PyDoll MCP Server Test Prompt Guide**](PyDoll MCP Server Test Prompt Guide) - PyDoll MCP Server Test Prompt Guide
 
 ### 🔧 Advanced Features
 - [⚙️ **Advanced Configuration**](Advanced-Configuration) - Performance Optimization and Stealth Settings
