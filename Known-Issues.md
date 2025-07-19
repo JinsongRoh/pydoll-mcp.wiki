@@ -1,60 +1,60 @@
-# 🚨 알려진 문제
+# 🚨 Known Issues
 
-이 페이지는 PyDoll MCP Server v1.1.3에서 현재 알려진 문제들과 해결 방법을 정리한 문서입니다.
+This page documents the currently known issues and their solutions for PyDoll MCP Server v1.1.3.
 
-## 📋 목차
+## 📋 Table of Contents
 
-- [[설치 관련 문제](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-%EC%84%A4%EC%B9%98-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%A0%9C)](#설치-관련-문제)
-- [[브라우저 관련 문제](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%A0%9C)](#브라우저-관련-문제)
-- [[연결 및 통신 문제](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-%EC%97%B0%EA%B2%B0-%EB%B0%8F-%ED%86%B5%EC%8B%A0-%EB%AC%B8%EC%A0%9C)](#연결-및-통신-문제)
-- [[인코딩 문제](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-%EC%9D%B8%EC%BD%94%EB%94%A9-%EB%AC%B8%EC%A0%9C)](#인코딩-문제)
-- [[설정 관련 문제](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#%EF%B8%8F-%EC%84%A4%EC%A0%95-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%A0%9C)](#설정-관련-문제)
-- [[성능 관련 문제](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-%EC%84%B1%EB%8A%A5-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%A0%9C)](#성능-관련-문제)
-- [[플랫폼별 문제](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-%EC%84%B1%EB%8A%A5-%EA%B4%80%EB%A0%A8-%EB%AC%B8%EC%A0%9C)](#플랫폼별-문제)
+- [[Installation Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#installation-issues)](#installation-issues)
+- [[Browser Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#browser-issues)](#browser-issues)
+- [[Connection and Communication Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#connection-and-communication-issues)](#connection-and-communication-issues)
+- [[Encoding Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#encoding-issues)](#encoding-issues)
+- [[Configuration Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#configuration-issues)](#configuration-issues)
+- [[Performance Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#performance-issues)](#performance-issues)
+- [[Platform-Specific Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#platform-specific-issues)](#platform-specific-issues)
 
 ---
 
-## 🔧 설치 관련 문제
+## 🔧 Installation Issues
 
-### Python 버전 호환성 문제
+### Python Version Compatibility Issues
 
-**문제**: Python 3.7 이하 버전에서 설치 실패
+**Issue**: Installation fails on Python 3.7 or lower
 ```bash
 ERROR: Package requires Python 3.8+
 ```
 
-**해결방법**:
+**Solution**:
 ```bash
-# Python 버전 확인
+# Check Python version
 python --version
 
-# Python 3.8+ 설치 후 재시도
+# Install Python 3.8+ and retry
 pip install pydoll-mcp
 ```
 
-### pip 버전 문제
+### pip Version Issues
 
-**문제**: 오래된 pip 버전으로 인한 의존성 설치 실패
+**Issue**: Dependency installation fails due to outdated pip version
 
-**해결방법**:
+**Solution**:
 ```bash
-# pip 업그레이드
+# Upgrade pip
 python -m pip install --upgrade pip
 
-# 자세한 출력으로 재설치
+# Reinstall with verbose output
 pip install pydoll-mcp -v
 ```
 
-### 권한 문제 (Linux/macOS)
+### Permission Issues (Linux/macOS)
 
-**문제**: 권한 부족으로 인한 설치 실패
+**Issue**: Installation fails due to insufficient permissions
 
-**해결방법**:
+**Solution**:
 ```bash
-# 사용자 설치
+# User installation
 pip install --user pydoll-mcp
 
-# 또는 가상환경 사용
+# Or use virtual environment
 python -m venv venv
 source venv/bin/activate
 pip install pydoll-mcp
@@ -62,133 +62,133 @@ pip install pydoll-mcp
 
 ---
 
-## 🌐 브라우저 관련 문제
+## 🌐 Browser Issues
 
-### Chrome/Chromium 경로 문제
+### Chrome/Chromium Path Issues
 
-**문제**: 시스템에서 Chrome 브라우저를 찾을 수 없음
+**Issue**: Chrome browser not found on system
 ```bash
 BrowserNotFoundError: Chrome browser not found
 ```
 
-**해결방법**:
+**Solution**:
 ```bash
-# Linux: Chrome 설치 확인
+# Linux: Check Chrome installation
 which google-chrome
 ls -la /usr/bin/google-chrome
 
-# macOS: Chrome 경로 확인
+# macOS: Check Chrome path
 ls "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
-# Windows: Chrome 설치 확인
+# Windows: Check Chrome installation
 where chrome.exe
 ```
 
-### 브라우저 권한 문제
+### Browser Permission Issues
 
-**문제**: 브라우저 실행 권한 부족 (주로 Linux 서버 환경)
+**Issue**: Insufficient permissions to run browser (mainly in Linux server environments)
 
-**해결방법**:
+**Solution**:
 ```bash
-# 실행 권한 확인
+# Check execution permissions
 chmod +x /usr/bin/google-chrome
 
-# 또는 headless 모드로 실행
+# Or run in headless mode
 python -m pydoll_mcp.cli test-browser --headless
 ```
 
-### 브라우저 프로세스 충돌
+### Browser Process Conflicts
 
-**문제**: 기존 브라우저 프로세스와의 충돌
+**Issue**: Conflicts with existing browser processes
 
-**해결방법**:
+**Solution**:
 ```bash
-# 브라우저 프로세스 종료
+# Terminate browser processes
 pkill -f chrome
 pkill -f chromium
 
-# 테스트 재실행
+# Re-run test
 python -m pydoll_mcp.cli test-browser
 ```
 
 ---
 
-## 🔗 연결 및 통신 문제
+## 🔗 Connection and Communication Issues
 
-### ✅ MCP 통신 문제 (v1.1.3에서 수정됨!)
+### ✅ MCP Communication Issues (Fixed in v1.1.3!)
 
-**문제**: JSON 파싱 오류로 인한 MCP 클라이언트 통신 실패
+**Issue**: MCP client communication failure due to JSON parsing errors
 ```json
 JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 ```
 
-**해결방법** (v1.1.3에서 완전히 수정됨):
+**Solution** (Completely fixed in v1.1.3):
 ```bash
-# 최신 버전으로 업그레이드
+# Upgrade to latest version
 pip install --upgrade pydoll-mcp
 
-# 수정 확인
+# Verify fix
 python -m pydoll_mcp.server --test
 
-# 서버 출력이 깨끗한 JSON인지 확인
+# Check that server output is clean JSON
 python -m pydoll_mcp.cli status
 ```
 
-### Claude Desktop 연결 실패
+### Claude Desktop Connection Failure
 
-**문제**: Claude Desktop에서 PyDoll MCP Server 인식 실패
+**Issue**: Claude Desktop fails to recognize PyDoll MCP Server
 
-**해결방법**:
+**Solution**:
 ```bash
-# 설정 재생성
+# Regenerate configuration
 python -m pydoll_mcp.cli generate-config
 
-# Claude Desktop 재시작 후 연결 확인
+# Restart Claude Desktop and check connection
 python -m pydoll_mcp.cli status --logs
 ```
 
-### 포트 충돌 문제
+### Port Conflict Issues
 
-**문제**: 다른 프로세스가 사용 중인 포트와의 충돌
+**Issue**: Conflicts with ports used by other processes
 
-**해결방법**:
+**Solution**:
 ```bash
-# 포트 사용 확인
+# Check port usage
 netstat -tulpn | grep :8080
 
-# 프로세스 종료 후 재시작
+# Terminate process and restart
 kill -9 [PID]
 python -m pydoll_mcp.server
 ```
 
 ---
 
-## 🌍 인코딩 문제
+## 🌍 Encoding Issues
 
-### ✅ 한국어 Windows 인코딩 문제 (v1.1.1에서 수정됨!)
+### ✅ Korean Windows Encoding Issues (Fixed in v1.1.1!)
 
-**문제**: 한국어 Windows 환경(CP949/EUC-KR)에서 `UnicodeEncodeError` 발생
+**Issue**: `UnicodeEncodeError` in Korean Windows environments (CP949/EUC-KR)
 
-**해결방법** (v1.1.1에서 완전히 수정됨):
+**Solution** (Completely fixed in v1.1.1):
 ```bash
-# 업그레이드로 해결
+# Resolved by upgrade
 pip install --upgrade pydoll-mcp
 
-# 환경변수 설정 (추가 보장)
+# Set environment variable (additional assurance)
 set PYTHONIOENCODING=utf-8
 python -m pydoll_mcp.server
 ```
 
-### UTF-8 인코딩 문제
+### UTF-8 Encoding Issues
 
-**문제**: 국제 문자셋 처리 오류
+**Issue**: International character set processing errors
 
-**해결방법**:
+**Solution**:
 ```bash
-# Windows: 코드 페이지 변경
+# Windows: Change code page
 chcp 65001
 
-# Claude Desktop 설정에 환경변수 추가
+# Add environment variable to Claude Desktop configuration
 {
   "mcpServers": {
     "pydoll": {
@@ -205,43 +205,43 @@ chcp 65001
 
 ---
 
-## ⚙️ 설정 관련 문제
+## ⚙️ Configuration Issues
 
-### Claude Desktop 설정 파일 경로 문제
+### Claude Desktop Configuration File Path Issues
 
-**문제**: 설정 파일 위치를 찾을 수 없음
+**Issue**: Cannot find configuration file location
 
-**해결방법**:
+**Solution**:
 ```bash
-# 설정 파일 경로 확인
+# Check configuration file path
 # Windows: %APPDATA%\Claude\claude_desktop_config.json
 # macOS: ~/Library/Application Support/Claude/claude_desktop_config.json
 # Linux: ~/.config/Claude/claude_desktop_config.json
 
-# 자동 설정 재실행
+# Re-run automatic setup
 python -m pydoll_mcp.cli auto-setup --force
 ```
 
-### 설정 백업 문제
+### Configuration Backup Issues
 
-**문제**: 기존 설정 백업 실패
+**Issue**: Failure to backup existing configuration
 
-**해결방법**:
+**Solution**:
 ```bash
-# 수동 백업 생성
+# Create manual backup
 cp claude_desktop_config.json claude_desktop_config.json.backup
 
-# 수동 설정 생성
+# Generate manual configuration
 python -m pydoll_mcp.cli generate-config --auto-setup
 ```
 
-### 환경변수 설정 문제
+### Environment Variable Configuration Issues
 
-**문제**: 환경변수가 제대로 적용되지 않음
+**Issue**: Environment variables not properly applied
 
-**해결방법**:
+**Solution**:
 ```bash
-# 디버그 모드로 확인
+# Check with debug mode
 export PYDOLL_DEBUG=1
 export PYDOLL_LOG_LEVEL=DEBUG
 python -m pydoll_mcp.server --debug
@@ -249,15 +249,15 @@ python -m pydoll_mcp.server --debug
 
 ---
 
-## ⚡ 성능 관련 문제
+## ⚡ Performance Issues
 
-### 메모리 사용량 과다
+### Excessive Memory Usage
 
-**문제**: 브라우저 인스턴스가 많은 메모리 사용
+**Issue**: Browser instances using too much memory
 
-**해결방법**:
+**Solution**:
 ```bash
-# 브라우저 설정 최적화
+# Optimize browser settings
 {
   "browser_config": {
     "headless": true,
@@ -266,17 +266,17 @@ python -m pydoll_mcp.server --debug
   }
 }
 
-# 정리 명령어 실행
+# Run cleanup command
 python -m pydoll_mcp.cli cleanup
 ```
 
-### 느린 응답 시간
+### Slow Response Times
 
-**문제**: 웹 페이지 로딩 및 상호작용 지연
+**Issue**: Delays in web page loading and interactions
 
-**해결방법**:
+**Solution**:
 ```bash
-# 네트워크 설정 최적화
+# Optimize network settings
 {
   "network_config": {
     "timeout": 15,
@@ -286,67 +286,67 @@ python -m pydoll_mcp.cli cleanup
 }
 ```
 
-### 브라우저 프로세스 누적
+### Browser Process Accumulation
 
-**문제**: 종료되지 않은 브라우저 프로세스 누적
+**Issue**: Accumulation of unended browser processes
 
-**해결방법**:
+**Solution**:
 ```bash
-# 프로세스 정리
+# Clean up processes
 pkill -f chrome
 pkill -f pydoll
 
-# 정리 스크립트 실행
+# Run cleanup script
 python -m pydoll_mcp.cli cleanup
 ```
 
 ---
 
-## 💻 플랫폼별 문제
+## 💻 Platform-Specific Issues
 
-### Windows 특정 문제
+### Windows-Specific Issues
 
-#### PowerShell 실행 정책 문제
+#### PowerShell Execution Policy Issues
 ```powershell
-# 실행 정책 확인
+# Check execution policy
 Get-ExecutionPolicy
 
-# 임시 정책 변경
+# Change temporary policy
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
 
-#### Windows Defender 간섭
-- Windows Defender가 브라우저 자동화를 차단할 수 있음
-- 제외 목록에 PyDoll MCP Server 경로 추가 필요
+#### Windows Defender Interference
+- Windows Defender may block browser automation
+- Need to add PyDoll MCP Server path to exclusion list
 
-### macOS 특정 문제
+### macOS-Specific Issues
 
-#### Gatekeeper 보안 문제
+#### Gatekeeper Security Issues
 ```bash
-# 보안 설정 확인
+# Check security settings
 spctl --status
 
-# Chrome 실행 권한 허용
+# Allow Chrome execution permissions
 xattr -d com.apple.quarantine "/Applications/Google Chrome.app"
 ```
 
-#### 시스템 권한 문제
-- 시스템 환경설정 > 보안 및 개인 정보 보호 > 접근성에서 권한 허용 필요
+#### System Permission Issues
+- Need to allow permissions in System Preferences > Security & Privacy > Accessibility
 
-### Linux 특정 문제
+### Linux-Specific Issues
 
-#### 디스플레이 서버 문제
+#### Display Server Issues
 ```bash
-# X11 서버 확인
+# Check X11 server
 echo $DISPLAY
 
-# Wayland 환경에서 X11 모드로 실행
+# Run in X11 mode on Wayland environment
 GDK_BACKEND=x11 python -m pydoll_mcp.server
 ```
 
-#### 라이브러리 의존성 문제
+#### Library Dependency Issues
 ```bash
-# 필요한 라이브러리 설치 (Ubuntu/Debian)
+# Install required libraries (Ubuntu/Debian)
 sudo apt-get install -y \
     libnss3-dev \
     libgconf-2-4 \
@@ -364,64 +364,64 @@ sudo yum install -y \
 
 ---
 
-## 🔍 디버깅 도구
+## 🔍 Debugging Tools
 
-### 로그 확인
+### Log Checking
 ```bash
-# 상세 로그 확인
+# Check detailed logs
 python -m pydoll_mcp.cli status --logs --stats
 
-# 디버그 모드 실행
+# Run in debug mode
 python -m pydoll_mcp.server --debug
 ```
 
-### 설치 테스트
+### Installation Testing
 ```bash
-# 설치 상태 검증
+# Verify installation status
 python -m pydoll_mcp.cli test-installation --verbose
 
-# 브라우저 테스트
+# Browser testing
 python -m pydoll_mcp.cli test-browser --browser chrome --headless
 ```
 
-### 네트워크 연결 테스트
+### Network Connection Testing
 ```bash
-# MCP 서버 연결 테스트
+# MCP server connection test
 python -m pydoll_mcp.server --test
 
-# 설정 상태 확인
+# Check configuration status
 python -m pydoll_mcp.cli status
 ```
 
 ---
 
-## 🆘 추가 지원
+## 🆘 Additional Support
 
-### 이슈 신고
-문제가 해결되지 않는 경우:
+### Issue Reporting
+If the problem is not resolved:
 
 1. **GitHub Issues**: [https://github.com/JinsongRoh/pydoll-mcp/issues](https://github.com/JinsongRoh/pydoll-mcp/issues)
-2. **디버그 정보 수집**:
+2. **Collect debug information**:
    ```bash
    python -m pydoll_mcp.cli status --logs --stats > debug_info.txt
    ```
-3. **환경 정보 포함**:
-   - OS 및 버전
-   - Python 버전
-   - PyDoll MCP Server 버전
-   - 브라우저 버전
+3. **Include environment information**:
+   - OS and version
+   - Python version
+   - PyDoll MCP Server version
+   - Browser version
 
-### 임시 해결책
-심각한 문제 발생 시:
+### Temporary Solutions
+In case of serious issues:
 ```bash
-# 완전 재설치
+# Complete reinstallation
 pip uninstall pydoll-mcp
 pip install pydoll-mcp
 
-# 설정 초기화
+# Reset configuration
 python -m pydoll_mcp.cli auto-setup --force
 ```
 
 ---
 
-**💡 참고**: 이 문서는 v1.1.3 기준으로 작성되었으며, 새로운 버전에서는 일부 문제가 해결되었을 수 있습니다. 최신 정보는 [[GitHub 저장소](https://github.com/JinsongRoh/pydoll-mcp)](https://github.com/JinsongRoh/pydoll-mcp)를 확인해주세요.
+**💡 Note**: This document is based on v1.1.3, and some issues may have been resolved in newer versions. For the latest information, please check the [[GitHub repository](https://github.com/JinsongRoh/pydoll-mcp)](https://github.com/JinsongRoh/pydoll-mcp).
