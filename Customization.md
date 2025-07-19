@@ -4,16 +4,16 @@ PyDoll MCP Server provides comprehensive customization options that can be finel
 
 ## 📋 Table of Contents
 
-- [[Environment Variables](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#environment-variables)](#environment-variables)
-- [[Claude Desktop Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#claude-desktop-configuration)](#claude-desktop-configuration)
-- [[Browser Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#browser-configuration)](#browser-configuration)
-- [[Performance Optimization](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#performance-optimization)](#performance-optimization)
-- [[Stealth Mode Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#stealth-mode-configuration)](#stealth-mode-configuration)
-- [[CAPTCHA Bypass Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#captcha-bypass-configuration)](#captcha-bypass-configuration)
-- [[Network Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#network-configuration)](#network-configuration)
-- [[Logging and Debugging](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#logging-and-debugging)](#logging-and-debugging)
-- [[Docker Environment Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#docker-environment-configuration)](#docker-environment-configuration)
-- [[Development Environment Setup](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#development-environment-setup)](#development-environment-setup)
+- [[Environment Variables](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-environment-variables)](#environment-variables)
+- [[Claude Desktop Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-claude-desktop-configuration)](#claude-desktop-configuration)
+- [[Browser Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-browser-configuration)](#browser-configuration)
+- [[Performance Optimization](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-performance-optimization)](#performance-optimization)
+- [[Stealth Mode Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-stealth-mode-configuration)](#stealth-mode-configuration)
+- [[CAPTCHA Bypass Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-captcha-bypass-configuration)](#captcha-bypass-configuration)
+- [[Network Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-network-configuration)](#network-configuration)
+- [[Logging and Debugging](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-logging-and-debugging)](#logging-and-debugging)
+- [[Docker Environment Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-docker-environment-configuration)](#docker-environment-configuration)
+- [[Development Environment Setup](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-development-environment-setup)](#development-environment-setup)
 
 ## 🌐 Environment Variables
 
