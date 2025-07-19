@@ -5,11 +5,11 @@ Find answers to frequently asked questions. For more questions, please ask in [[
 ## 📋 Table of Contents
 
 ### 🏗️ Installation & Setup
-- [[What is PyDoll MCP Server?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#what-is-pydoll-mcp)](#what-is-pydoll-mcp)
-- [[How to install?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#how-to-install)](#how-to-install)
-- [[How to integrate with Claude Desktop?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#claude-integration)](#claude-integration)
-- [[Auto setup doesn't work after installation](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#auto-setup-issues)](#auto-setup-issues)
-- [[How to set up manually?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#manual-setup)](#manual-setup)
+- [[What is PyDoll MCP Server?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#what-is-pydoll-mcp-what-is-pydoll-mcp)](#what-is-pydoll-mcp)
+- [[How to install?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#how-to-install-how-to-install)](#how-to-install)
+- [[How to integrate with Claude Desktop?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#claude-integration-claude-integration)](#claude-integration)
+- [[Auto setup doesn't work after installation](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#auto-setup-issues-auto-setup-issues)](#auto-setup-issues)
+- [[How to set up manually?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#manual-setup-manual-setup)](#manual-setup)
 
 ### 🚨 Troubleshooting
 - [[JSON parsing error occurs](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#json-parsing-error)](#json-parsing-error)
