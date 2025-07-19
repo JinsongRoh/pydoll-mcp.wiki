@@ -4,13 +4,13 @@ This page documents the currently known issues and their solutions for PyDoll MC
 
 ## 📋 Table of Contents
 
-- [[Installation Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#installation-issues)](#installation-issues)
-- [[Browser Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#browser-issues)](#browser-issues)
-- [[Connection and Communication Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#connection-and-communication-issues)](#connection-and-communication-issues)
-- [[Encoding Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#encoding-issues)](#encoding-issues)
-- [[Configuration Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#configuration-issues)](#configuration-issues)
-- [[Performance Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#performance-issues)](#performance-issues)
-- [[Platform-Specific Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#platform-specific-issues)](#platform-specific-issues)
+- [[Installation Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-installation-issues)](#installation-issues)
+- [[Browser Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-browser-issues)](#browser-issues)
+- [[Connection and Communication Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-connection-and-communication-issues)](#connection-and-communication-issues)
+- [[Encoding Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-encoding-issues)](#encoding-issues)
+- [[Configuration Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-configuration-issues)](#configuration-issues)
+- [[Performance Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-performance-issues)](#performance-issues)
+- [[Platform-Specific Issues](https://github.com/JinsongRoh/pydoll-mcp/wiki/Known-Issues#-platform-specific-issues)](#platform-specific-issues)
 
 ---
 
