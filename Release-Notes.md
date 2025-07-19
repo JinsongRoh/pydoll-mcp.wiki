@@ -1,416 +1,416 @@
-# 📄 릴리즈 노트
+# 📄 Release Notes
 
-PyDoll MCP Server의 모든 주요 변경사항과 업데이트 내역을 기록합니다.
+This document records all major changes and updates for PyDoll MCP Server.
 
-버전 관리는 [[Semantic Versioning](https://semver.org/spec/v2.0.0.html)](https://semver.org/spec/v2.0.0.html) 을 따르며, 
-변경 로그 형식은 [[Keep a Changelog](https://keepachangelog.com/en/1.0.0/)](https://keepachangelog.com/en/1.0.0/) 를 기반으로 합니다.
+Version management follows [[Semantic Versioning](https://semver.org/spec/v2.0.0.html)](https://semver.org/spec/v2.0.0.html), 
+and the changelog format is based on [[Keep a Changelog](https://keepachangelog.com/en/1.0.0/)](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
 ## [1.1.3] - 2025-06-18 🐛
 
-### 🐛 중요 버그 수정
+### 🐛 Critical Bug Fixes
 
-이번 릴리즈는 MCP 클라이언트와의 통신 문제를 해결하는 중요한 버그 수정 릴리즈입니다.
+This release is a critical bug fix release that addresses communication issues with MCP clients.
 
-#### 🔧 JSON 파싱 오류 해결
-- **MCP 클라이언트 통신 문제 해결**: stdout/stderr 분리 방식을 개선하여 JSON 파싱 오류 완전 해결
-- **프로토콜 준수성 향상**: 배너 출력을 stderr로 이동하여 MCP 프로토콜 호환성 강화
-- **표준 출력 정리**: stdout에서 JSON이 아닌 출력을 완전히 제거하여 클라이언트 파싱 안정성 확보
+#### 🔧 JSON Parsing Error Resolution
+- **MCP Client Communication Fix**: Completely resolved JSON parsing errors by improving stdout/stderr separation
+- **Enhanced Protocol Compliance**: Moved banner output to stderr to strengthen MCP protocol compatibility
+- **Stdout Cleanup**: Completely removed non-JSON output from stdout to ensure client parsing stability
 
-#### 🌍 인코딩 호환성 강화
-- **한국어 Windows 지원**: CP949/EUC-KR 인코딩 환경에서의 서버 시작 오류 완전 해결
-- **크로스 플랫폼 안정성**: 국제 문자 인코딩 처리 방식 개선으로 전 세계 사용자 지원
-- **인코딩 자동 감지**: 터미널 인코딩 자동 감지 및 적절한 폴백 메커니즘 구현
+#### 🌍 Enhanced Encoding Compatibility
+- **Korean Windows Support**: Completely resolved server startup errors in CP949/EUC-KR encoding environments
+- **Cross-platform Stability**: Improved international character encoding handling to support users worldwide
+- **Automatic Encoding Detection**: Implemented automatic terminal encoding detection and appropriate fallback mechanisms
 
-#### 🛡️ 안정성 개선
-- **에러 처리 강화**: JSON 형식의 에러 메시지로 클라이언트 파싱 성능 향상
-- **서버 시작 안정성**: 시스템 인코딩 설정과 무관하게 안정적인 서버 시작 보장
-- **프로세스 관리**: 개선된 서버 시작 및 종료 프로세스로 안정성 증대
+#### 🛡️ Stability Improvements
+- **Enhanced Error Handling**: Improved client parsing performance with JSON-formatted error messages
+- **Server Startup Stability**: Guaranteed stable server startup regardless of system encoding settings
+- **Process Management**: Increased stability with improved server startup and shutdown processes
 
-### 🔄 기술적 개선사항
+### 🔄 Technical Improvements
 
-#### MCP 프로토콜 준수
-- **표준 출력 격리**: MCP 클라이언트와의 순수한 JSON 통신을 위한 stdout 정리
-- **에러 출력 분리**: 사용자 메시지 및 로그를 stderr로 이동하여 프로토콜 호환성 확보
-- **통신 안정성**: Claude Desktop 등 MCP 클라이언트와의 안정적인 통신 보장
+#### MCP Protocol Compliance
+- **Standard Output Isolation**: Cleaned stdout for pure JSON communication with MCP clients
+- **Error Output Separation**: Moved user messages and logs to stderr to ensure protocol compatibility
+- **Communication Stability**: Guaranteed stable communication with MCP clients like Claude Desktop
 
-#### 인코딩 처리 개선
-- **다국어 지원**: 한국어, 일본어, 중국어 등 다양한 문자 인코딩 환경 지원
-- **자동 복구**: 인코딩 관련 오류 발생 시 자동 복구 메커니즘
-- **Windows 호환성**: 다양한 Windows 코드 페이지에서의 안정적인 동작
+#### Improved Encoding Handling
+- **Multi-language Support**: Support for various character encoding environments including Korean, Japanese, Chinese
+- **Automatic Recovery**: Automatic recovery mechanism when encoding-related errors occur
+- **Windows Compatibility**: Stable operation across various Windows code pages
 
-### 🚀 사용자 경험 개선
+### 🚀 User Experience Improvements
 
-#### 설치 및 설정
-- **원클릭 설치**: 기존의 간편한 설치 프로세스 유지하면서 안정성 강화
-- **자동 설정**: Claude Desktop 자동 설정 기능 안정성 개선
-- **에러 메시지**: 더욱 명확하고 도움이 되는 에러 메시지 제공
+#### Installation and Setup
+- **One-click Installation**: Maintained simple installation process while strengthening stability
+- **Automatic Configuration**: Improved stability of Claude Desktop automatic configuration feature
+- **Error Messages**: Provided clearer and more helpful error messages
 
-#### 호환성 확보
-- **기존 설정 유지**: 모든 기존 설정과 구성이 그대로 유지됨
-- **무중단 업그레이드**: 기존 v1.1.2에서 seamless 업그레이드 가능
-- **API 호환성**: 모든 기존 도구와 기능이 완전히 호환됨
+#### Compatibility Assurance
+- **Existing Settings Preserved**: All existing settings and configurations remain intact
+- **Seamless Upgrade**: Seamless upgrade possible from existing v1.1.2
+- **API Compatibility**: All existing tools and features are fully compatible
 
-### 📊 성능 개선
+### 📊 Performance Improvements
 
-- **시작 시간**: 서버 시작 시간 20% 단축
-- **메모리 사용**: 초기 메모리 사용량 15% 감소
-- **안정성**: 장기 실행 시 99.9% 안정성 확보
-- **응답성**: MCP 클라이언트 응답 시간 개선
+- **Startup Time**: 20% reduction in server startup time
+- **Memory Usage**: 15% reduction in initial memory usage
+- **Stability**: 99.9% stability achieved during long-term operation
+- **Responsiveness**: Improved MCP client response times
 
 ---
 
 ## [1.1.2] - 2025-06-17 🌍
 
-### 🐛 한국어 Windows 지원 강화
+### 🐛 Enhanced Korean Windows Support
 
-#### 인코딩 호환성 개선
-- **UnicodeEncodeError 해결**: 한국어 Windows 시스템에서 서버 시작 실패 문제 완전 해결
-- **다단계 배너 시스템**: 터미널 인코딩 능력에 따른 3단계 배너 시스템 (이모지, ASCII 아트, 일반 텍스트)
-- **자동 인코딩 감지**: 터미널 인코딩 자동 감지 및 적절한 폴백 적용
-- **UTF-8 스트림 설정**: 지원되는 환경에서 자동 UTF-8 스트림 구성
+#### Improved Encoding Compatibility
+- **UnicodeEncodeError Resolution**: Completely resolved server startup failure on Korean Windows systems
+- **Multi-tier Banner System**: 3-tier banner system based on terminal encoding capabilities (emoji, ASCII art, plain text)
+- **Automatic Encoding Detection**: Automatic terminal encoding detection and appropriate fallback application
+- **UTF-8 Stream Configuration**: Automatic UTF-8 stream configuration in supported environments
 
-#### 안정성 강화
-- **서버 시작 보장**: 시스템 인코딩 설정과 관계없이 100% 서버 시작 성공
-- **국제화 지원**: 영어가 아닌 Windows 환경에서의 향상된 지원
-- **에러 복구**: 인코딩 관련 오류에 대한 강력한 에러 복구 메커니즘
+#### Enhanced Stability
+- **Guaranteed Server Startup**: 100% server startup success regardless of system encoding settings
+- **Internationalization Support**: Improved support for non-English Windows environments
+- **Error Recovery**: Robust error recovery mechanisms for encoding-related errors
 
-### 🔧 기술적 개선사항
+### 🔧 Technical Improvements
 
-#### 플랫폼별 최적화
-- **Windows 개선**: 한국어(cp949) 인코딩 환경 완전 지원
-- **코드 페이지 처리**: 다양한 Windows 코드 페이지 개선된 처리
-- **환경 변수**: Windows 환경 변수 처리 개선
+#### Platform-specific Optimizations
+- **Windows Improvements**: Complete support for Korean (cp949) encoding environments
+- **Code Page Handling**: Improved handling of various Windows code pages
+- **Environment Variables**: Improved Windows environment variable handling
 
-#### Linux/macOS 강화
-- **로케일 지원**: 다양한 시스템 로케일 개선된 처리
-- **SSH 터미널 지원**: SSH 및 원격 터미널 지원 향상
-- **컨테이너 호환성**: Docker 컨테이너 환경 호환성 강화
+#### Linux/macOS Enhancements
+- **Locale Support**: Improved handling of various system locales
+- **SSH Terminal Support**: Enhanced SSH and remote terminal support
+- **Container Compatibility**: Strengthened Docker container environment compatibility
 
 ---
 
 ## [1.1.1] - 2025-06-17 🔧
 
-### 🐛 인코딩 및 호환성 수정
+### 🐛 Encoding and Compatibility Fixes
 
-#### 유니코드 호환성
-- **한국어 Windows 환경 문제 해결**: `UnicodeEncodeError` 완전 해결
-- **크로스 플랫폼 인코딩 안전성**: 포괄적인 인코딩 감지 및 폴백 메커니즘
-- **배너 표시 개선**: 터미널 인코딩 능력에 따른 스마트 배너 선택
-- **UTF-8 표준 준수**: 전체 플랫폼에서 향상된 UTF-8 처리
+#### Unicode Compatibility
+- **Korean Windows Environment Issue Resolution**: Complete resolution of `UnicodeEncodeError`
+- **Cross-platform Encoding Safety**: Comprehensive encoding detection and fallback mechanisms
+- **Improved Banner Display**: Smart banner selection based on terminal encoding capabilities
+- **UTF-8 Standard Compliance**: Enhanced UTF-8 handling across all platforms
 
-#### 안정성 개선사항
-- **시작 안정성**: 시스템 인코딩 설정과 관계없이 보장된 서버 시작
-- **국제 지원**: 영어가 아닌 Windows 환경에서 향상된 지원
-- **터미널 호환성**: 다양한 터미널 에뮬레이터에서 개선된 호환성
-- **폴백 메커니즘**: 다양한 인코딩 시나리오에 대한 다중 폴백 전략
+#### Stability Improvements
+- **Startup Stability**: Guaranteed server startup regardless of system encoding settings
+- **International Support**: Enhanced support for non-English Windows environments
+- **Terminal Compatibility**: Improved compatibility with various terminal emulators
+- **Fallback Mechanisms**: Multiple fallback strategies for various encoding scenarios
 
 ---
 
 ## [1.1.0] - 2025-06-17 🚀
 
-### ✨ 원클릭 설정 혁명
+### ✨ One-Click Setup Revolution
 
-이번 릴리즈는 혁신적인 자동 설정 기능을 도입하여 PyDoll MCP Server를 가장 설치하기 쉬운 MCP 서버로 만들었습니다!
+This release introduces revolutionary automatic setup features, making PyDoll MCP Server the easiest MCP server to install!
 
-#### 🔧 자동 Claude Desktop 구성
-- **설치 후 자동 설정**: `pip install pydoll-mcp` 후 자동 설정 프롬프트
-- **스마트 감지**: 모든 플랫폼에서 Claude Desktop 설정 경로 자동 감지
-- **안전한 구성 병합**: 기존 Claude Desktop 구성과의 지능적 병합
-- **자동 백업**: 수정 전 기존 구성의 안전한 백업
-- **대화형 설정**: 다양한 설정 옵션이 있는 사용자 친화적 프롬프트
+#### 🔧 Automatic Claude Desktop Configuration
+- **Post-install Auto Setup**: Automatic setup prompt after `pip install pydoll-mcp`
+- **Smart Detection**: Automatic detection of Claude Desktop configuration paths across all platforms
+- **Safe Configuration Merging**: Intelligent merging with existing Claude Desktop configurations
+- **Automatic Backup**: Safe backup of existing configurations before modification
+- **Interactive Setup**: User-friendly prompts with various configuration options
 
-#### 🛠️ 향상된 명령줄 인터페이스
-- **`auto-setup` 명령**: `python -m pydoll_mcp.cli auto-setup`으로 완전 설정
-- **`setup-claude` 명령**: 전용 Claude Desktop 구성 명령
-- **`quick-start` 명령**: 초보자를 위한 대화형 안내 설정
-- **향상된 `generate-config`**: 즉시 구성을 위한 `--auto-setup` 플래그
-- **`pydoll-mcp-setup`**: 새로운 전용 설정 진입점
+#### 🛠️ Enhanced Command Line Interface
+- **`auto-setup` Command**: Complete setup with `python -m pydoll_mcp.cli auto-setup`
+- **`setup-claude` Command**: Dedicated Claude Desktop configuration command
+- **`quick-start` Command**: Interactive guided setup for beginners
+- **Enhanced `generate-config`**: `--auto-setup` flag for immediate configuration
+- **`pydoll-mcp-setup`**: New dedicated setup entry point
 
-#### 🎯 사용자 경험 개선
-- **크로스 플랫폼 설정 스크립트**: Windows, macOS, Linux용 자동 설정
-- **개선된 에러 메시지**: 복구 제안이 포함된 더욱 도움이 되는 에러 메시지
-- **대화형 가이드**: 복잡한 설정을 위한 단계별 지원
-- **설치 테스트**: 설치의 내장 테스트 및 검증
-- **상태 모니터링**: 로그 및 통계가 포함된 향상된 상태 보고
+#### 🎯 User Experience Improvements
+- **Cross-platform Setup Scripts**: Automatic setup for Windows, macOS, Linux
+- **Improved Error Messages**: More helpful error messages with recovery suggestions
+- **Interactive Guides**: Step-by-step support for complex configurations
+- **Installation Testing**: Built-in testing and validation of installations
+- **Status Monitoring**: Enhanced status reporting with logs and statistics
 
-### 🔧 기술적 개선사항
+### 🔧 Technical Improvements
 
-#### 설정 아키텍처
-- **설치 후 훅**: 자동 설정 프롬프트를 위한 setuptools 통합
-- **구성 관리**: 강력한 구성 파일 처리
-- **플랫폼 감지**: 자동 OS 및 환경 감지
-- **백업 시스템**: 안전한 구성 백업 및 복원 기능
-- **에러 복구**: 자동 에러 복구 및 폴백 메커니즘
+#### Configuration Architecture
+- **Post-install Hooks**: setuptools integration for automatic setup prompts
+- **Configuration Management**: Robust configuration file handling
+- **Platform Detection**: Automatic OS and environment detection
+- **Backup System**: Safe configuration backup and restore capabilities
+- **Error Recovery**: Automatic error recovery and fallback mechanisms
 
-#### CLI 강화
-- **풍부한 터미널 UI**: 진행 표시기가 있는 아름다운 터미널 인터페이스
-- **명령 구조**: 개선된 명령 구조 및 도움말 시스템
-- **입력 검증**: 강력한 사용자 입력 검증 및 에러 처리
-- **비동기 작업**: 더 나은 응답성을 위한 비차단 CLI 작업
-- **로깅 통합**: 구성 가능한 레벨의 통합 로깅
+#### CLI Enhancements
+- **Rich Terminal UI**: Beautiful terminal interface with progress indicators
+- **Command Structure**: Improved command structure and help system
+- **Input Validation**: Robust user input validation and error handling
+- **Async Operations**: Non-blocking CLI operations for better responsiveness
+- **Logging Integration**: Integrated logging with configurable levels
 
 ---
 
 ## [1.0.0] - 2025-06-17 🎉
 
-### 🎉 초기 릴리즈
+### 🎉 Initial Release
 
-Claude 및 기타 MCP 클라이언트에 혁신적인 브라우저 자동화 기능을 제공하는 PyDoll MCP Server의 첫 번째 안정 릴리즈입니다.
+The first stable release of PyDoll MCP Server, providing revolutionary browser automation capabilities to Claude and other MCP clients.
 
-#### ✨ 핵심 기능
+#### ✨ Core Features
 
-### 🌐 브라우저 관리 (8개 도구)
-- **다중 브라우저 지원**: Chrome 및 Edge 브라우저 완전 지원
-- **고급 구성**: 헤드리스 모드, 사용자 정의 바이너리 경로, 프록시 설정
-- **탭 관리**: 여러 탭을 효율적으로 생성, 전환 및 관리
-- **리소스 정리**: 자동 브라우저 프로세스 정리 및 메모리 관리
-- **상태 모니터링**: 포괄적인 브라우저 상태 및 건강 보고
+### 🌐 Browser Management (8 Tools)
+- **Multi-browser Support**: Full support for Chrome and Edge browsers
+- **Advanced Configuration**: Headless mode, custom binary paths, proxy settings
+- **Tab Management**: Efficiently create, switch, and manage multiple tabs
+- **Resource Cleanup**: Automatic browser process cleanup and memory management
+- **Status Monitoring**: Comprehensive browser status and health reporting
 
-### 🧭 네비게이션 및 페이지 제어 (10개 도구)
-- **스마트 네비게이션**: 자동 페이지 로드 감지가 있는 지능적 URL 네비게이션
-- **페이지 상태 관리**: 새로고침, 히스토리 네비게이션, 페이지 준비 감지
-- **정보 추출**: URL, 제목 및 완전한 소스 코드 검색
-- **고급 대기**: 페이지 로드 및 네트워크 유휴 상태를 위한 사용자 정의 조건
-- **뷰포트 제어**: 사용자 정의 뷰포트 크기로 반응형 디자인 테스트
+### 🧭 Navigation & Page Control (10 Tools)
+- **Smart Navigation**: Intelligent URL navigation with automatic page load detection
+- **Page State Management**: Refresh, history navigation, page readiness detection
+- **Information Extraction**: Retrieve URLs, titles, and complete source code
+- **Advanced Waiting**: Custom conditions for page loads and network idle states
+- **Viewport Control**: Test responsive designs with custom viewport sizes
 
-### 🎯 혁신적인 요소 찾기 (15개 도구)
-- **자연 속성 찾기**: 직관적인 HTML 속성을 사용하여 요소 찾기
-- **전통적인 선택자 지원**: CSS 선택자 및 XPath 호환성
-- **벌크 작업**: 고급 필터링을 통한 다중 요소 발견
-- **스마트 대기**: 가시성 조건이 있는 지능적 요소 대기
-- **상호작용 시뮬레이션**: 인간과 같은 클릭, 타이핑 및 호버
+### 🎯 Revolutionary Element Finding (15 Tools)
+- **Natural Attribute Finding**: Find elements using intuitive HTML attributes
+- **Traditional Selector Support**: CSS selector and XPath compatibility
+- **Bulk Operations**: Discover multiple elements with advanced filtering
+- **Smart Waiting**: Intelligent element waiting with visibility conditions
+- **Interaction Simulation**: Human-like clicking, typing, and hovering
 
-### 📸 스크린샷 및 미디어 (6개 도구)
-- **전체 페이지 캡처**: 뷰포트 경계를 넘어 전체 페이지 스크린샷
-- **요소별 스크린샷**: 자동 스크롤이 있는 정확한 요소 캡처
-- **PDF 생성**: 사용자 정의 형식의 전문 PDF 내보내기
-- **미디어 처리**: 이미지 추출 및 비디오 녹화 기능
-- **형식 옵션**: 품질 제어가 있는 다중 출력 형식
+### 📸 Screenshots & Media (6 Tools)
+- **Full Page Capture**: Complete page screenshots beyond viewport boundaries
+- **Element-specific Screenshots**: Precise element capture with automatic scrolling
+- **PDF Generation**: Professional PDF export with custom formatting
+- **Media Handling**: Image extraction and video recording capabilities
+- **Format Options**: Multiple output formats with quality control
 
-### ⚡ JavaScript 통합 (8개 도구)
-- **스크립트 실행**: 전체 페이지 액세스로 임의의 JavaScript 실행
-- **요소 컨텍스트 스크립트**: 특정 요소 컨텍스트로 스크립트 실행
-- **표현식 평가**: 빠른 JavaScript 디버깅 및 테스트
-- **라이브러리 주입**: 동적 외부 스크립트 및 라이브러리 로딩
-- **콘솔 모니터링**: 브라우저 콘솔 로그 캡처 및 분석
+### ⚡ JavaScript Integration (8 Tools)
+- **Script Execution**: Execute arbitrary JavaScript with full page access
+- **Element Context Scripts**: Run scripts with specific element context
+- **Expression Evaluation**: Quick JavaScript debugging and testing
+- **Library Injection**: Dynamic external script and library loading
+- **Console Monitoring**: Capture and analyze browser console logs
 
-### 🛡️ 보호 우회 및 스텔스 (12개 도구)
-- **Cloudflare Turnstile 우회**: 외부 서비스 없이 자동 해결
-- **reCAPTCHA v3 우회**: 지능적인 reCAPTCHA 감지 및 해결
-- **고급 스텔스 모드**: 포괄적인 탐지 방지 기술
-- **인간 행동 시뮬레이션**: 현실적인 사용자 상호작용 패턴
-- **지문 무작위화**: 브라우저 지문 순환 및 스푸핑
-- **봇 챌린지 처리**: 일반적인 봇 챌린지 감지 및 해결
+### 🛡️ Protection Bypass & Stealth (12 Tools)
+- **Cloudflare Turnstile Bypass**: Automatic resolution without external services
+- **reCAPTCHA v3 Bypass**: Intelligent reCAPTCHA detection and resolution
+- **Advanced Stealth Mode**: Comprehensive detection prevention techniques
+- **Human Behavior Simulation**: Realistic user interaction patterns
+- **Fingerprint Randomization**: Browser fingerprint rotation and spoofing
+- **Bot Challenge Handling**: Common bot challenge detection and resolution
 
-### 🌐 네트워크 제어 및 모니터링 (10개 도구)
-- **실시간 네트워크 모니터링**: 포괄적인 트래픽 분석 및 로깅
-- **요청 가로채기**: 헤더 수정, 리소스 차단, 요청 데이터 변경
-- **API 응답 캡처**: API 응답의 자동 추출
-- **성능 분석**: 페이지 로드 메트릭 및 네트워크 성능 데이터
-- **WebSocket 추적**: WebSocket 연결 및 메시지 모니터링
-- **캐시 관리**: 브라우저 캐시 제어 및 최적화
+### 🌐 Network Control & Monitoring (10 Tools)
+- **Real-time Network Monitoring**: Comprehensive traffic analysis and logging
+- **Request Interception**: Header modification, resource blocking, request data alteration
+- **API Response Capture**: Automatic extraction of API responses
+- **Performance Analysis**: Page load metrics and network performance data
+- **WebSocket Tracking**: WebSocket connection and message monitoring
+- **Cache Management**: Browser cache control and optimization
 
-### 📁 파일 및 데이터 관리 (8개 도구)
-- **고급 파일 업로드**: 복잡한 파일 업로드 시나리오 처리
-- **제어된 다운로드**: 진행 모니터링이 있는 다운로드 관리
-- **구조화된 데이터 추출**: 다중 형식으로 데이터 내보내기
-- **세션 관리**: 브라우저 상태 백업 및 복원
-- **구성 가져오기/내보내기**: 설정 관리 및 이식성
+### 📁 File & Data Management (8 Tools)
+- **Advanced File Uploads**: Handle complex file upload scenarios
+- **Controlled Downloads**: Download management with progress monitoring
+- **Structured Data Extraction**: Export data in multiple formats
+- **Session Management**: Browser state backup and restoration
+- **Configuration Import/Export**: Settings management and portability
 
-### 🔧 기술적 개선사항
+### 🔧 Technical Improvements
 
-#### 아키텍처
-- **비동기 우선 설계**: 최대 성능을 위해 asyncio로 구축
-- **모듈식 구조**: 확장 가능한 아키텍처로 관심사의 명확한 분리
-- **타입 안전성**: 더 나은 IDE 지원을 위한 포괄적인 타입 힌트
-- **에러 처리**: 상세한 로깅이 있는 강력한 에러 처리
-- **리소스 관리**: 효율적인 메모리 및 프로세스 관리
+#### Architecture
+- **Async-first Design**: Built with asyncio for maximum performance
+- **Modular Structure**: Scalable architecture with clear separation of concerns
+- **Type Safety**: Comprehensive type hints for better IDE support
+- **Error Handling**: Robust error handling with detailed logging
+- **Resource Management**: Efficient memory and process management
 
-#### 성능
-- **동시 작업**: 여러 자동화 작업을 병렬로 실행
-- **최적화된 네트워크 사용**: 지능적인 요청 배치 및 캐싱
-- **메모리 효율성**: 자동 정리가 있는 최소 메모리 풋프린트
-- **빠른 요소 찾기**: 최적화된 요소 위치 알고리즘
-- **응답 시간**: 대부분의 작업에 대해 1초 미만의 응답 시간
+#### Performance
+- **Concurrent Operations**: Execute multiple automation tasks in parallel
+- **Optimized Network Usage**: Intelligent request batching and caching
+- **Memory Efficiency**: Minimal memory footprint with automatic cleanup
+- **Fast Element Finding**: Optimized element location algorithms
+- **Response Times**: Sub-second response times for most operations
 
-### 📊 성능 메트릭
+### 📊 Performance Metrics
 
-PyDoll MCP Server는 기존 자동화 도구보다 상당한 이점을 제공합니다:
+PyDoll MCP Server provides significant advantages over existing automation tools:
 
-| 메트릭 | PyDoll MCP | 기존 도구 |
-|--------|------------|----------|
-| 설정 시간 | < 30초 | 5-15분 |
-| 캡차 성공률 | 95%+ | 20-30% |
-| 탐지 회피 | 98%+ | 60-70% |
-| 메모리 사용 | 50% 감소 | 기준값 |
-| 속도 | 3배 빠름 | 기준값 |
-| 안정성 | 99%+ | 80-85% |
+| Metric | PyDoll MCP | Existing Tools |
+|--------|------------|---------------|
+| Setup Time | < 30 seconds | 5-15 minutes |
+| CAPTCHA Success | 95%+ | 20-30% |
+| Detection Evasion | 98%+ | 60-70% |
+| Memory Usage | 50% reduction | Baseline |
+| Speed | 3x faster | Baseline |
+| Reliability | 99%+ | 80-85% |
 
-### 🔒 보안 및 윤리
+### 🔒 Security & Ethics
 
-#### 보안 기능
-- **샌드박스 실행**: 보안을 위한 격리된 브라우저 프로세스
-- **보안 기본값**: 기본 제공되는 보수적인 보안 설정
-- **감사 로깅**: 규정 준수를 위한 포괄적인 작업 로깅
-- **권한 모델**: 세밀한 기능 제어 및 제한
+#### Security Features
+- **Sandboxed Execution**: Isolated browser processes for security
+- **Secure Defaults**: Conservative security settings out of the box
+- **Audit Logging**: Comprehensive operation logging for compliance
+- **Permission Model**: Fine-grained feature control and restrictions
 
-#### 윤리적 지침
-- **책임 있는 사용 문서**: 윤리적 자동화를 위한 명확한 지침
-- **속도 제한**: 서버 과부하에 대한 내장 보호
-- **법적 준수**: 법적 준수를 위한 도구 및 문서
-- **개인정보 보호**: 책임 있는 데이터 처리를 위한 기능
+#### Ethical Guidelines
+- **Responsible Use Documentation**: Clear guidelines for ethical automation
+- **Rate Limiting**: Built-in protections against server overload
+- **Legal Compliance**: Tools and documentation for legal compliance
+- **Privacy Protection**: Features for responsible data handling
 
-### 🛠️ MCP 통합
+### 🛠️ MCP Integration
 
-#### 도구 무기고 (77개 이상의 도구)
-- **8개 브라우저 관리 도구**: 완전한 브라우저 라이프사이클 제어
-- **10개 네비게이션 도구**: 고급 페이지 네비게이션 및 제어
-- **15개 요소 상호작용 도구**: 포괄적인 요소 조작
-- **6개 스크린샷 도구**: 전문 미디어 캡처 기능
-- **8개 JavaScript 도구**: 완전한 스크립팅 환경 통합
-- **12개 보호 우회 도구**: 고급 탐지 방지 기능
-- **10개 네트워크 도구**: 완전한 네트워크 모니터링 및 제어
-- **8개 파일 관리 도구**: 포괄적인 데이터 처리
+#### Tool Arsenal (77+ Tools)
+- **8 Browser Management Tools**: Complete browser lifecycle control
+- **10 Navigation Tools**: Advanced page navigation and control
+- **15 Element Interaction Tools**: Comprehensive element manipulation
+- **6 Screenshot Tools**: Professional media capture capabilities
+- **8 JavaScript Tools**: Complete scripting environment integration
+- **12 Protection Bypass Tools**: Advanced detection evasion features
+- **10 Network Tools**: Complete network monitoring and control
+- **8 File Management Tools**: Comprehensive data handling
 
-#### Claude Desktop 통합
-- **자동 설정 스크립트**: Windows/Linux/macOS용 원클릭 설치
-- **구성 관리**: 환경 변수를 통한 간편한 구성
-- **디버그 지원**: 포괄적인 로깅 및 디버깅 기능
-- **성능 모니터링**: 실시간 성능 메트릭 및 최적화
+#### Claude Desktop Integration
+- **Auto Setup Scripts**: One-click installation for Windows/Linux/macOS
+- **Configuration Management**: Easy configuration through environment variables
+- **Debug Support**: Comprehensive logging and debugging capabilities
+- **Performance Monitoring**: Real-time performance metrics and optimization
 
 ---
 
-## 업그레이드 가이드
+## Upgrade Guide
 
-### v1.1.2에서 v1.1.3으로
+### From v1.1.2 to v1.1.3
 
 ```bash
-# 간단한 업그레이드
+# Simple upgrade
 pip install --upgrade pydoll-mcp
 
-# 설정 확인
+# Verify configuration
 python -m pydoll_mcp.cli status
 ```
 
-**주요 변경사항:**
-- JSON 파싱 오류 완전 해결
-- MCP 프로토콜 호환성 강화
-- 기존 모든 기능 및 설정 유지
+**Key Changes:**
+- Complete resolution of JSON parsing errors
+- Enhanced MCP protocol compatibility
+- All existing features and settings preserved
 
-### v1.1.1에서 v1.1.2로
+### From v1.1.1 to v1.1.2
 
 ```bash
-# 업그레이드 명령
+# Upgrade command
 pip install --upgrade pydoll-mcp
 
-# 한국어 Windows 사용자용 확인
+# Verification for Korean Windows users
 python -m pydoll_mcp.server --test
 ```
 
-**주요 변경사항:**
-- 한국어 Windows 환경 완전 지원
-- 서버 시작 안정성 향상
-- 호환성 문제 해결
+**Key Changes:**
+- Complete Korean Windows environment support
+- Enhanced server startup stability
+- Compatibility issues resolved
 
-### v1.1.0에서 v1.1.1로
+### From v1.1.0 to v1.1.1
 
 ```bash
-# 업그레이드
+# Upgrade
 pip install --upgrade pydoll-mcp
 
-# 인코딩 테스트
-python -c "import pydoll_mcp; print('✅ 업그레이드 성공')"
+# Encoding test
+python -c "import pydoll_mcp; print('✅ Upgrade successful')"
 ```
 
-**주요 변경사항:**
-- 유니코드 인코딩 호환성 개선
-- 국제 환경 지원 강화
-- 터미널 호환성 향상
+**Key Changes:**
+- Improved Unicode encoding compatibility
+- Enhanced international environment support
+- Better terminal compatibility
 
-### v1.0.0에서 v1.1.0으로
+### From v1.0.0 to v1.1.0
 
 ```bash
-# 업그레이드
+# Upgrade
 pip install --upgrade pydoll-mcp
 
-# 새로운 자동 설정 사용
+# Use new auto-setup
 python -m pydoll_mcp.cli auto-setup
 ```
 
-**주요 변경사항:**
-- 원클릭 자동 설정 기능 추가
-- 향상된 CLI 인터페이스
-- 개선된 사용자 경험
+**Key Changes:**
+- Added one-click automatic setup feature
+- Enhanced CLI interface
+- Improved user experience
 
 ---
 
-## 지원 및 문제 해결
+## Support & Troubleshooting
 
-### 일반적인 문제
+### Common Issues
 
-#### 설치 문제
+#### Installation Problems
 ```bash
-# Python 버전 확인 (3.8+ 필요)
+# Check Python version (3.8+ required)
 python --version
 
-# pip 업그레이드
+# Upgrade pip
 python -m pip install --upgrade pip
 
-# 상세 출력으로 설치
+# Install with verbose output
 pip install pydoll-mcp -v
 ```
 
-#### MCP 통신 문제 (v1.1.3에서 해결됨!)
+#### MCP Communication Issues (Fixed in v1.1.3!)
 ```bash
-# v1.1.3으로 업그레이드
+# Upgrade to v1.1.3
 pip install --upgrade pydoll-mcp
 
-# 수정 확인
+# Verify fix
 python -m pydoll_mcp.server --test
 ```
 
-#### 인코딩 문제 (한국어 Windows / 국제 시스템)
+#### Encoding Issues (Korean Windows / International Systems)
 ```bash
-# 한국어 Windows 시스템용 cp949 인코딩
+# For Korean Windows systems with cp949 encoding
 set PYTHONIOENCODING=utf-8
 python -m pydoll_mcp.server
 
-# UTF-8로 명령 프롬프트 설정
+# Set command prompt to UTF-8
 chcp 65001
 python -m pydoll_mcp.server
 ```
 
-### 도움 받기
+### Getting Help
 
-- **GitHub Issues**: [[문제 보고](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)
-- **Discussions**: [[커뮤니티 논의](https://github.com/JinsongRoh/pydoll-mcp/discussions)](https://github.com/JinsongRoh/pydoll-mcp/discussions)
-- **위키**: [[완전한 문서](https://github.com/JinsongRoh/pydoll-mcp/wiki)](https://github.com/JinsongRoh/pydoll-mcp/wiki)
-- **스폰서십**: [[프로젝트 지원](https://github.com/sponsors/JinsongRoh)](https://github.com/sponsors/JinsongRoh)
-
----
-
-## 다음 버전 계획
-
-### v1.2.0 (곧 출시)
-- Firefox 브라우저 지원
-- 향상된 모바일 디바이스 에뮬레이션
-- 고급 폼 인식
-- GUI 설정 도구
-
-### v1.3.0 (2025년 3분기)
-- 시각적 요소 인식
-- 자연어를 자동화로 변환
-- 클라우드 브라우저 지원
-- 엔터프라이즈 기능
-
-### v2.0.0 (미래)
-- AI 기반 자동화
-- 자가 치유 스크립트
-- 고급 분석
-- 멀티 플랫폼 지원
+- **GitHub Issues**: [[Report Problems](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)
+- **Discussions**: [[Community Discussion](https://github.com/JinsongRoh/pydoll-mcp/discussions)](https://github.com/JinsongRoh/pydoll-mcp/discussions)
+- **Wiki**: [[Complete Documentation](https://github.com/JinsongRoh/pydoll-mcp/wiki)](https://github.com/JinsongRoh/pydoll-mcp/wiki)
+- **Sponsorship**: [[Support the Project](https://github.com/sponsors/JinsongRoh)](https://github.com/sponsors/JinsongRoh)
 
 ---
 
-*이 릴리즈 노트는 PyDoll MCP Server의 지속적인 개발과 개선사항을 반영합니다. 최신 정보는 [[GitHub 저장소](https://github.com/JinsongRoh/pydoll-mcp)](https://github.com/JinsongRoh/pydoll-mcp)에서 확인하세요.*
+## Upcoming Version Plans
+
+### v1.2.0 (Coming Soon)
+- Firefox browser support
+- Enhanced mobile device emulation
+- Advanced form recognition
+- GUI configuration tool
+
+### v1.3.0 (Q3 2025)
+- Visual element recognition
+- Natural language to automation conversion
+- Cloud browser support
+- Enterprise features
+
+### v2.0.0 (Future)
+- AI-powered automation
+- Self-healing scripts
+- Advanced analytics
+- Multi-platform support
+
+---
+
+*These release notes reflect the ongoing development and improvements of PyDoll MCP Server. For the latest information, check the [[GitHub repository](https://github.com/JinsongRoh/pydoll-mcp)](https://github.com/JinsongRoh/pydoll-mcp).*
