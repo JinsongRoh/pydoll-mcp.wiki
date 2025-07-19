@@ -110,20 +110,8 @@ PyDoll MCP Server is a pioneering project that provides innovative browser autom
 
 #### 🌍 Platform Expansion
 - **Cross-platform**: Full support for Windows, macOS, Linux
-- **IoT Integration**: Integration with smart devices
-- **VR/AR Support**: Automation in virtual/augmented reality environments
 
-### v2.1.0 - "Ecosystem Integration" (2027)
 
-#### 🔗 External System Integration
-- **ERP Integration**: Integration with enterprise systems like SAP, Oracle
-- **CRM Integration**: Integration with Salesforce, HubSpot, etc.
-- **Developer Tools**: IDE plugins for VS Code, IntelliJ, etc.
-
-#### 🎯 Specialized Solutions
-- **E-commerce Automation**: Specialized for online shopping mall management
-- **SNS Management**: Social media automation solutions
-- **Data Analysis**: Web crawling and analysis specialized features
 
 ---
 
