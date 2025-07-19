@@ -1,202 +1,202 @@
-# 📜 스크립트 예제
+# 📜 Script Examples
 
-PyDoll MCP Server를 활용한 실제 사용 예제들을 소개합니다. 이 예제들은 Claude와 같은 AI 어시스턴트가 자연어로 브라우저 자동화를 수행할 때 사용할 수 있는 패턴들을 보여줍니다.
+This guide introduces practical usage examples utilizing the PyDoll MCP Server. These examples demonstrate patterns that AI assistants like Claude can use to perform browser automation through natural language commands.
 
-## 🎯 기본 웹 자동화 예제
+## 🎯 Basic Web Automation Examples
 
-### 1. 웹사이트 네비게이션과 스크린샷
-
-```plaintext
-"브라우저를 시작하고 https://example.com으로 이동해줘"
-"현재 페이지의 스크린샷을 찍어줘"
-"페이지 제목을 확인해줘"
-```
-
-**실제 동작:**
-- 브라우저 인스턴스 생성 및 시작
-- 지정된 URL로 네비게이션
-- 페이지 로드 완료 대기
-- 전체 페이지 스크린샷 캡처
-- 페이지 메타데이터 추출
-
-### 2. 검색 기능 활용
+### 1. Website Navigation and Screenshots
 
 ```plaintext
-"Google에서 'browser automation'을 검색해줘"
-"검색 결과 첫 번째 링크를 클릭해줘"
-"검색 결과 페이지에서 관련 정보를 추출해줘"
+"Start a browser and navigate to https://example.com"
+"Take a screenshot of the current page"
+"Check the page title"
 ```
 
-**사용되는 도구:**
-- `navigate_to`: URL 이동
-- `find_element`: 검색 박스 찾기
-- `type_text`: 검색어 입력
-- `click_element`: 검색 버튼 클릭
-- `wait_for_page_load`: 결과 페이지 로드 대기
+**Actual Operations:**
+- Create and start browser instance
+- Navigate to specified URL
+- Wait for page load completion
+- Capture full page screenshot
+- Extract page metadata
 
-## 🔐 로그인 및 폼 자동화
-
-### 3. 웹사이트 로그인
+### 2. Search Functionality
 
 ```plaintext
-"로그인 페이지로 이동해서 사용자명 'test@example.com'과 비밀번호 'secure123'으로 로그인해줘"
-"로그인 성공 메시지가 나타날 때까지 기다려줘"
+"Search for 'browser automation' on Google"
+"Click the first result link"
+"Extract relevant information from the search results page"
 ```
 
-**고급 기능:**
-- 자연어 속성 기반 요소 찾기
-- 인간다운 타이핑 시뮬레이션
-- 조건부 대기 (성공 메시지 확인)
-- 에러 처리 (로그인 실패 감지)
+**Tools Used:**
+- `navigate_to`: URL navigation
+- `find_element`: Find search box
+- `type_text`: Enter search terms
+- `click_element`: Click search button
+- `wait_for_page_load`: Wait for results page to load
 
-### 4. 복잡한 폼 작성
+## 🔐 Login and Form Automation
+
+### 3. Website Login
 
 ```plaintext
-"연락처 폼을 찾아서 다음 정보로 채워줘:
-- 이름: 김철수
-- 이메일: kim@example.com
-- 메시지: 문의사항이 있습니다
-그리고 제출해줘"
+"Navigate to the login page and log in with username 'test@example.com' and password 'secure123'"
+"Wait until the login success message appears"
 ```
 
-**특징:**
-- 여러 입력 필드 동시 처리
-- 드롭다운 선택
-- 텍스트 영역 입력
-- 폼 검증 처리
+**Advanced Features:**
+- Natural language attribute-based element finding
+- Human-like typing simulation
+- Conditional waiting (success message verification)
+- Error handling (login failure detection)
 
-## 🛡️ 보안 우회 및 고급 기능
-
-### 5. Cloudflare 우회
+### 4. Complex Form Filling
 
 ```plaintext
-"Cloudflare 보호가 활성화된 사이트에 접속해줘"
-"자동으로 Turnstile 캡챠를 해결해줘"
-"보호된 콘텐츠에 접근한 후 데이터를 추출해줘"
+"Find the contact form and fill it with the following information:
+- Name: John Smith
+- Email: john@example.com
+- Message: I have an inquiry
+Then submit it"
 ```
 
-**혁신적 기능:**
-- 자동 Cloudflare Turnstile 해결
-- reCAPTCHA v3 우회
-- 인간다운 행동 패턴 시뮬레이션
-- 봇 탐지 시스템 회피
+**Features:**
+- Multiple input field handling simultaneously
+- Dropdown selection
+- Text area input
+- Form validation handling
 
-### 6. 은밀 모드 활성화
+## 🛡️ Security Bypass and Advanced Features
+
+### 5. Cloudflare Bypass
 
 ```plaintext
-"스텔스 모드를 활성화하고 보호된 사이트를 탐색해줘"
-"브라우저 지문을 무작위화해서 탐지를 피해줘"
-"사용자 에이전트를 회전시켜줘"
+"Access a site with Cloudflare protection enabled"
+"Automatically solve the Turnstile captcha"
+"Access protected content and extract data"
 ```
 
-## 📊 데이터 추출 및 모니터링
+**Innovative Features:**
+- Automatic Cloudflare Turnstile solving
+- reCAPTCHA v3 bypass
+- Human behavior pattern simulation
+- Bot detection system evasion
 
-### 7. 동적 콘텐츠 추출
+### 6. Stealth Mode Activation
 
 ```plaintext
-"이 전자상거래 사이트에서 모든 상품 정보를 추출해줘"
-"가격, 이름, 리뷰 점수를 포함해서 구조화된 데이터로 만들어줘"
-"AJAX 요청 완료를 기다렸다가 데이터를 수집해줘"
+"Activate stealth mode and browse protected sites"
+"Randomize browser fingerprint to avoid detection"
+"Rotate user agents"
 ```
 
-**고급 데이터 처리:**
-- 동적 로딩 콘텐츠 처리
-- JavaScript 렌더링 대기
-- 구조화된 데이터 추출
-- JSON/CSV 형태 내보내기
+## 📊 Data Extraction and Monitoring
 
-### 8. 네트워크 모니터링
+### 7. Dynamic Content Extraction
 
 ```plaintext
-"이 웹사이트를 탐색하면서 모든 네트워크 요청을 모니터링해줘"
-"API 호출을 캡처하고 응답 데이터를 분석해줘"
-"가격 정보가 포함된 API 응답을 찾아줘"
+"Extract all product information from this e-commerce site"
+"Include price, name, and review scores in structured data format"
+"Wait for AJAX requests to complete before collecting data"
 ```
 
-**네트워크 제어:**
-- 실시간 트래픽 분석
-- 요청/응답 인터셉션
-- API 엔드포인트 발견
-- 헤더 조작
+**Advanced Data Processing:**
+- Dynamic loading content handling
+- JavaScript rendering wait
+- Structured data extraction
+- JSON/CSV format export
 
-## 🎮 상호작용 및 이벤트 처리
-
-### 9. 고급 마우스 상호작용
+### 8. Network Monitoring
 
 ```plaintext
-"상품 이미지에 마우스를 올려서 확대 이미지를 표시해줘"
-"드래그 앤 드롭으로 파일을 업로드 영역에 올려줘"
-"우클릭 메뉴를 열고 '새 탭에서 열기'를 선택해줘"
+"Monitor all network requests while browsing this website"
+"Capture API calls and analyze response data"
+"Find API responses containing price information"
 ```
 
-**상호작용 기능:**
-- 자연스러운 마우스 움직임
-- 호버 효과 트리거
-- 드래그 앤 드롭 작업
-- 컨텍스트 메뉴 처리
+**Network Control:**
+- Real-time traffic analysis
+- Request/response interception
+- API endpoint discovery
+- Header manipulation
 
-### 10. 파일 업로드 및 다운로드
+## 🎮 Interactions and Event Handling
+
+### 9. Advanced Mouse Interactions
 
 ```plaintext
-"파일 입력 필드를 찾아서 'document.pdf' 파일을 업로드해줘"
-"업로드 진행률을 모니터링해줜"
-"업로드 완료 후 다운로드 링크를 클릭해줘"
+"Hover over the product image to display the enlarged image"
+"Drag and drop a file to the upload area"
+"Right-click to open context menu and select 'Open in new tab'"
 ```
 
-## 🧪 테스팅 및 품질 보증
+**Interaction Features:**
+- Natural mouse movement
+- Hover effect triggering
+- Drag and drop operations
+- Context menu handling
 
-### 11. 웹사이트 성능 테스트
+### 10. File Upload and Download
 
 ```plaintext
-"이 웹사이트의 성능을 분석해줘"
-"페이지 로드 시간, 리소스 크기, 네트워크 지연시간을 측정해줘"
-"성능 개선 제안사항을 제공해줘"
+"Find the file input field and upload 'document.pdf'"
+"Monitor upload progress"
+"Click the download link after upload completion"
 ```
 
-**성능 분석:**
-- 페이지 로드 메트릭
-- 리소스 분석
-- 네트워크 성능
-- Core Web Vitals 측정
+## 🧪 Testing and Quality Assurance
 
-### 12. 크로스 브라우저 테스팅
+### 11. Website Performance Testing
 
 ```plaintext
-"Chrome과 Edge에서 동일한 테스트를 실행해줘"
-"두 브라우저에서 렌더링 차이점을 비교해줘"
-"각 브라우저별 스크린샷을 캡처해줘"
+"Analyze this website's performance"
+"Measure page load time, resource size, and network latency"
+"Provide performance improvement suggestions"
 ```
 
-## 🤖 AI 기반 자동화
+**Performance Analysis:**
+- Page load metrics
+- Resource analysis
+- Network performance
+- Core Web Vitals measurement
 
-### 13. 지능형 콘텐츠 분석
+### 12. Cross-Browser Testing
 
 ```plaintext
-"이 뉴스 웹사이트에서 최신 기사들을 분석해줘"
-"AI를 활용해서 기사 내용을 요약해줘"
-"관련 키워드와 감정 분석을 수행해줘"
+"Run the same test in Chrome and Edge"
+"Compare rendering differences between the two browsers"
+"Capture screenshots for each browser"
 ```
 
-### 14. 적응형 요소 찾기
+## 🤖 AI-Based Automation
+
+### 13. Intelligent Content Analysis
 
 ```plaintext
-"페이지 레이아웃이 변경되어도 '로그인' 버튼을 찾아줘"
-"시각적 패턴 인식을 사용해서 유사한 요소들을 찾아줘"
-"텍스트 내용을 기반으로 동적으로 요소를 식별해줘"
+"Analyze the latest articles from this news website"
+"Summarize article content using AI"
+"Perform keyword and sentiment analysis"
 ```
 
-## 🔧 고급 설정 및 커스터마이징
-
-### 15. 브라우저 환경 커스터마이징
+### 14. Adaptive Element Finding
 
 ```plaintext
-"헤드리스 모드로 브라우저를 시작해줘"
-"특정 해상도(1920x1080)로 뷰포트를 설정해줘"
-"광고 차단 기능을 활성화해줘"
-"모든 이미지 로딩을 비활성화해서 속도를 높여줘"
+"Find the 'Login' button even if the page layout changes"
+"Use visual pattern recognition to find similar elements"
+"Dynamically identify elements based on text content"
 ```
 
-**환경 설정:**
+## 🔧 Advanced Configuration and Customization
+
+### 15. Browser Environment Customization
+
+```plaintext
+"Start browser in headless mode"
+"Set viewport to specific resolution (1920x1080)"
+"Enable ad blocking functionality"
+"Disable all image loading to increase speed"
+```
+
+**Environment Configuration:**
 ```json
 {
   "browser_config": {
@@ -208,125 +208,125 @@ PyDoll MCP Server를 활용한 실제 사용 예제들을 소개합니다. 이 �
 }
 ```
 
-### 16. 프록시 및 네트워크 설정
+### 16. Proxy and Network Settings
 
 ```plaintext
-"프록시 서버를 통해 연결해줘"
-"IP 주소를 회전시키면서 여러 요청을 보내줘"
-"요청 헤더를 커스터마이징해줘"
-"네트워크 속도를 제한해서 느린 연결을 시뮬레이션해줘"
+"Connect through proxy server"
+"Rotate IP addresses while sending multiple requests"
+"Customize request headers"
+"Limit network speed to simulate slow connections"
 ```
 
-## 📱 모바일 및 반응형 테스팅
+## 📱 Mobile and Responsive Testing
 
-### 17. 모바일 에뮬레이션
+### 17. Mobile Emulation
 
 ```plaintext
-"iPhone 14 화면 크기로 모바일 뷰를 에뮬레이션해줘"
-"터치 이벤트를 시뮬레이션해서 스와이프 동작을 해줘"
-"모바일 메뉴가 제대로 작동하는지 테스트해줘"
+"Emulate mobile view with iPhone 14 screen size"
+"Simulate touch events for swipe gestures"
+"Test if mobile menu works properly"
 ```
 
-### 18. 반응형 디자인 검증
+### 18. Responsive Design Validation
 
 ```plaintext
-"다양한 화면 크기에서 레이아웃을 테스트해줘"
-"브레이크포인트별로 스크린샷을 찍어줘"
-"요소들이 올바르게 재배치되는지 확인해줘"
+"Test layout across various screen sizes"
+"Take screenshots at different breakpoints"
+"Verify elements are properly repositioned"
 ```
 
-## 🔄 배치 작업 및 자동화 워크플로우
+## 🔄 Batch Operations and Automation Workflows
 
-### 19. 복수 탭 관리
+### 19. Multiple Tab Management
 
 ```plaintext
-"5개의 서로 다른 웹사이트를 동시에 열어줘"
-"각 탭에서 병렬로 데이터를 수집해줘"
-"모든 탭의 작업이 완료되면 결과를 통합해줘"
+"Open 5 different websites simultaneously"
+"Collect data in parallel from each tab"
+"Consolidate results when all tab operations complete"
 ```
 
-### 20. 스케줄링 및 모니터링
+### 20. Scheduling and Monitoring
 
 ```plaintext
-"매시간마다 이 웹사이트의 가격 변동을 체크해줘"
-"변경사항이 감지되면 스크린샷을 저장해줘"
-"특정 조건이 만족되면 알림을 보내줜"
+"Check price changes on this website every hour"
+"Save screenshots when changes are detected"
+"Send notifications when specific conditions are met"
 ```
 
-## 💡 실제 사용 시나리오
+## 💡 Real-World Use Case Scenarios
 
-### 21. 전자상거래 자동화
+### 21. E-commerce Automation
 
 ```plaintext
-"Amazon에서 'wireless headphones' 검색 결과를 분석해줘"
-"가격 범위 $50-$100으로 필터링해줘"
-"리뷰 점수 4.0 이상인 상품들만 추출해줘"
-"가격 비교를 위해 다른 사이트들도 체크해줘"
+"Analyze search results for 'wireless headphones' on Amazon"
+"Filter by price range $50-$100"
+"Extract only products with review scores above 4.0"
+"Check other sites for price comparison"
 ```
 
-### 22. 소셜 미디어 모니터링
+### 22. Social Media Monitoring
 
 ```plaintext
-"특정 해시태그로 최신 게시물들을 모니터링해줘"
-"참여도가 높은 게시물들을 식별해줜"
-"트렌드 분석을 위한 데이터를 수집해줘"
+"Monitor latest posts with specific hashtags"
+"Identify posts with high engagement"
+"Collect data for trend analysis"
 ```
 
-### 23. 부동산 정보 수집
+### 23. Real Estate Information Gathering
 
 ```plaintext
-"부동산 사이트에서 특정 지역의 매물 정보를 수집해줘"
-"가격, 면적, 위치 정보를 구조화해줜"
-"새로운 매물이 등록되면 자동으로 알려줘"
+"Collect property listings from real estate sites for specific areas"
+"Structure price, area, and location information"
+"Automatically notify when new listings are posted"
 ```
 
-## 🛠️ 디버깅 및 문제 해결
+## 🛠️ Debugging and Troubleshooting
 
-### 24. 상세 로깅 및 디버깅
+### 24. Detailed Logging and Debugging
 
 ```plaintext
-"디버그 모드를 활성화해서 상세한 로그를 기록해줘"
-"각 단계별 스크린샷을 저장해줘"
-"네트워크 활동을 모니터링하면서 문제를 진단해줘"
+"Enable debug mode to record detailed logs"
+"Save step-by-step screenshots"
+"Monitor network activity while diagnosing issues"
 ```
 
-### 25. 에러 복구 및 재시도
+### 25. Error Recovery and Retry
 
 ```plaintext
-"요소를 찾지 못하면 다른 방법으로 재시도해줘"
-"페이지 로드 실패 시 자동으로 새로고침해줘"
-"네트워크 오류 발생 시 백오프 전략으로 재시도해줘"
+"If element not found, retry with alternative methods"
+"Automatically refresh on page load failure"
+"Retry with backoff strategy on network errors"
 ```
 
-## 📋 모범 사례
+## 📋 Best Practices
 
-### 성능 최적화 팁
-- **병렬 처리**: 여러 탭에서 동시 작업 수행
-- **리소스 제한**: 불필요한 이미지/CSS 비활성화
-- **캐싱 활용**: 반복 요청 시 캐시 데이터 사용
-- **메모리 관리**: 사용하지 않는 탭/브라우저 정리
+### Performance Optimization Tips
+- **Parallel Processing**: Perform simultaneous operations across multiple tabs
+- **Resource Limitation**: Disable unnecessary images/CSS
+- **Cache Utilization**: Use cached data for repeated requests
+- **Memory Management**: Clean up unused tabs/browsers
 
-### 보안 및 윤리적 고려사항
-- **robots.txt 준수**: 웹사이트 크롤링 정책 확인
-- **요청 간격 조절**: 서버 부하 방지를 위한 지연
-- **이용약관 준수**: 웹사이트 서비스 약관 확인
-- **개인정보 보호**: 민감한 데이터 처리 시 주의
+### Security and Ethical Considerations
+- **robots.txt Compliance**: Check website crawling policies
+- **Request Interval Control**: Prevent server overload with delays
+- **Terms of Service Compliance**: Review website service terms
+- **Privacy Protection**: Handle sensitive data with care
 
-### 안정성 향상
-- **예외 처리**: 모든 작업에 대한 적절한 에러 핸들링
-- **타임아웃 설정**: 무한 대기 방지
-- **상태 검증**: 각 단계별 성공 여부 확인
-- **백업 전략**: 중요한 데이터의 백업 보관
+### Stability Improvements
+- **Exception Handling**: Proper error handling for all operations
+- **Timeout Settings**: Prevent infinite waiting
+- **State Validation**: Verify success at each step
+- **Backup Strategy**: Maintain backups of important data
 
-## 🚀 다음 단계
+## 🚀 Next Steps
 
-이 예제들을 참고하여 자신만의 브라우저 자동화 워크플로우를 구성해보세요. PyDoll MCP Server는 자연어 명령을 통해 복잡한 웹 자동화 작업을 간단하게 만들어줍니다.
+Use these examples as reference to build your own browser automation workflows. PyDoll MCP Server makes complex web automation tasks simple through natural language commands.
 
-더 많은 예제와 고급 기능에 대해서는:
-- [[PyDoll 공식 문서](https://autoscrape-labs.github.io/pydoll/)](https://autoscrape-labs.github.io/pydoll/)
+For more examples and advanced features:
+- [[PyDoll Official Documentation](https://autoscrape-labs.github.io/pydoll/)](https://autoscrape-labs.github.io/pydoll/)
 - [[PyDoll MCP Server Wiki](https://github.com/JinsongRoh/pydoll-mcp/wiki)](https://github.com/JinsongRoh/pydoll-mcp/wiki)
-- [[GitHub Issues](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)에서 질문하기
+- Ask questions in [[GitHub Issues](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)
 
 ---
 
-*이 예제들은 PyDoll MCP Server v1.1.3의 실제 기능을 바탕으로 작성되었습니다. AI 어시스턴트와 자연어로 소통하면서 강력한 브라우저 자동화를 경험해보세요!*
+*These examples are based on actual features of PyDoll MCP Server v1.1.3. Experience powerful browser automation while communicating with AI assistants in natural language!*
