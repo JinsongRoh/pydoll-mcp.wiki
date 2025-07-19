@@ -5,43 +5,43 @@ Find answers to frequently asked questions. For more questions, please ask in [[
 ## 📋 Table of Contents
 
 ### 🏗️ Installation & Setup
-- [[What is PyDoll MCP Server?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#what-is-pydoll-mcp-what-is-pydoll-mcp)](#what-is-pydoll-mcp)
+- [[What is PyDoll MCP Server?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#what-is-pydoll-mcp-server-what-is-pydoll-mcp)](#what-is-pydoll-mcp)
 - [[How to install?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#how-to-install-how-to-install)](#how-to-install)
-- [[How to integrate with Claude Desktop?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#claude-integration-claude-integration)](#claude-integration)
-- [[Auto setup doesn't work after installation](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#auto-setup-issues-auto-setup-issues)](#auto-setup-issues)
-- [[How to set up manually?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#manual-setup-manual-setup)](#manual-setup)
+- [[How to integrate with Claude Desktop?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#how-to-integrate-with-claude-desktop-claude-integration)](#claude-integration)
+- [[Auto setup doesn't work after installation](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#auto-setup-doesnt-work-after-installation-auto-setup-issues)](#auto-setup-issues)
+- [[How to set up manually?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#how-to-set-up-manually-manual-setup)](#manual-setup)
 
 ### 🚨 Troubleshooting
-- [[JSON parsing error occurs](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#json-parsing-error)](#json-parsing-error)
-- [[Encoding error on Korean Windows](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#korean-encoding-error)](#korean-encoding-error)
-- [[Browser doesn't start](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#browser-not-starting)](#browser-not-starting)
-- [[Captcha bypass doesn't work](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#captcha-bypass-not-working)](#captcha-bypass-not-working)
-- [[Network connection error occurs](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#network-connection-error)](#network-connection-error)
+- [[JSON parsing error occurs](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#json-parsing-error-occurs-json-parsing-error)](#json-parsing-error)
+- [[Encoding error on Korean Windows](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#encoding-error-on-korean-windows-korean-encoding-error)](#korean-encoding-error)
+- [[Browser doesn't start](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#browser-doesnt-start-browser-not-starting)](#browser-not-starting)
+- [[Captcha bypass doesn't work](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#captcha-bypass-doesnt-work-captcha-bypass-not-working)](#captcha-bypass-not-working)
+- [[Network connection error occurs](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#network-connection-error-occurs-network-connection-error)](#network-connection-error)
 
 ### 🔧 Features & Usage
-- [[Which browsers are supported?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#supported-browsers)](#supported-browsers)
-- [[What's the difference between headless and normal mode?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#headless-vs-normal)](#headless-vs-normal)
-- [[What types of captcha can be bypassed?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#captcha-types)](#captcha-types)
-- [[How does network monitoring work?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#network-monitoring)](#network-monitoring)
-- [[How to upload/download files?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#file-operations)](#file-operations)
+- [[Which browsers are supported?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#which-browsers-are-supported-supported-browsers)](#supported-browsers)
+- [[What's the difference between headless and normal mode?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#whats-the-difference-between-headless-and-normal-mode-headless-vs-normal)](#headless-vs-normal)
+- [[What types of captcha can be bypassed?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#what-types-of-captcha-can-be-bypassed-captcha-types)](#captcha-types)
+- [[How does network monitoring work?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#how-does-network-monitoring-work-network-monitoring)](#network-monitoring)
+- [[How to upload/download files?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#how-to-uploaddownload-files-file-operations)](#file-operations)
 
 ### ⚡ Performance & Optimization
-- [[How to reduce memory usage?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#reduce-memory-usage)](#reduce-memory-usage)
-- [[How to improve speed?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#improve-speed)](#improve-speed)
-- [[Can I run multiple browsers simultaneously?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#multiple-browsers)](#multiple-browsers)
-- [[How to improve stability?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#improve-stability)](#improve-stability)
+- [[How to reduce memory usage?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#how-to-reduce-memory-usage-reduce-memory-usage)](#reduce-memory-usage)
+- [[How to improve speed?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#how-to-improve-speed-improve-speed)](#improve-speed)
+- [[Can I run multiple browsers simultaneously?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#can-i-run-multiple-browsers-simultaneously-multiple-browsers)](#multiple-browsers)
+- [[How to improve stability?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#how-to-improve-stability-improve-stability)](#improve-stability)
 
 ### 🛡️ Security & Evasion
-- [[What is stealth mode?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#stealth-mode)](#stealth-mode)
-- [[How to bypass bot detection?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#bot-detection-bypass)](#bot-detection-bypass)
-- [[Can I use proxies?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#proxy-support)](#proxy-support)
-- [[Can I change user agents?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#user-agent-rotation)](#user-agent-rotation)
+- [[What is stealth mode?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#what-is-stealth-mode-stealth-mode)](#stealth-mode)
+- [[How to bypass bot detection?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#how-to-bypass-bot-detection-bot-detection-bypass)](#bot-detection-bypass)
+- [[Can I use proxies?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#can-i-use-proxies-proxy-support)](#proxy-support)
+- [[Can I change user agents?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#can-i-change-user-agents-user-agent-rotation)](#user-agent-rotation)
 
 ### 🔄 Updates & Compatibility
-- [[What are the major changes in v1.1.3?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#v113-changes)](#v113-changes)
-- [[How to upgrade from previous versions?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#upgrade-guide)](#upgrade-guide)
-- [[Is it compatible with other MCP clients?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#mcp-compatibility)](#mcp-compatibility)
-- [[What are the Python version requirements?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#python-requirements)](#python-requirements)
+- [[What are the major changes in v1.1.3?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#what-are-the-major-changes-in-v113-v113-changes)](#v113-changes)
+- [[How to upgrade from previous versions?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#how-to-upgrade-from-previous-versions-upgrade-guide)](#upgrade-guide)
+- [[Is it compatible with other MCP clients?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#is-it-compatible-with-other-mcp-clients-mcp-compatibility)](#mcp-compatibility)
+- [[What are the Python version requirements?](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ#what-are-the-python-version-requirements-python-requirements)](#python-requirements)
 
 ---
 
