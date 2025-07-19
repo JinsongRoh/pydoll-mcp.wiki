@@ -1,65 +1,65 @@
-# 🎨 사용자 정의 설정 (Customization)
+# 🎨 Customization
 
-PyDoll MCP Server는 다양한 사용 사례와 환경에 맞게 세밀하게 조정할 수 있는 포괄적인 사용자 정의 옵션을 제공합니다. 이 가이드는 서버를 최적화하고 특정 요구사항에 맞게 구성하는 방법을 설명합니다.
+PyDoll MCP Server provides comprehensive customization options that can be finely tuned for various use cases and environments. This guide explains how to optimize and configure the server to meet your specific requirements.
 
-## 📋 목차
+## 📋 Table of Contents
 
-- [[환경 변수 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EA%B8%B0%EB%B3%B8-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98)](#환경-변수-설정)
-- [[Claude Desktop 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EF%B8%8F-claude-desktop-%EC%84%A4%EC%A0%95)](#claude-desktop-설정)
-- [[브라우저 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EC%84%A4%EC%A0%95)](#브라우저-설정)
-- [[성능 최적화](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94)](#성능-최적화)
-- [[스텔스 모드 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EF%B8%8F-%EC%8A%A4%ED%85%94%EC%8A%A4-%EB%AA%A8%EB%93%9C-%EC%84%A4%EC%A0%95)](#스텔스-모드-설정)
-- [[캡차 우회 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EF%B8%8F-%EC%BA%A1%EC%B0%A8-%EC%9A%B0%ED%9A%8C-%EC%84%A4%EC%A0%95)](#캡차-우회-설정)
-- [[네트워크 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%84%A4%EC%A0%95)](#네트워크-설정)
-- [[로깅 및 디버깅](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-%EB%A1%9C%EA%B9%85-%EB%B0%8F-%EB%94%94%EB%B2%84%EA%B9%85)](#로깅-및-디버깅)
-- [[Docker 환경 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#-docker-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)](#docker-환경-설정)
-- [[개발 환경 설정](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#%EF%B8%8F-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)](#개발-환경-설정)
+- [[Environment Variables](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#environment-variables)](#environment-variables)
+- [[Claude Desktop Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#claude-desktop-configuration)](#claude-desktop-configuration)
+- [[Browser Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#browser-configuration)](#browser-configuration)
+- [[Performance Optimization](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#performance-optimization)](#performance-optimization)
+- [[Stealth Mode Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#stealth-mode-configuration)](#stealth-mode-configuration)
+- [[CAPTCHA Bypass Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#captcha-bypass-configuration)](#captcha-bypass-configuration)
+- [[Network Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#network-configuration)](#network-configuration)
+- [[Logging and Debugging](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#logging-and-debugging)](#logging-and-debugging)
+- [[Docker Environment Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#docker-environment-configuration)](#docker-environment-configuration)
+- [[Development Environment Setup](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#development-environment-setup)](#development-environment-setup)
 
-## 🌐 환경 변수 설정
+## 🌐 Environment Variables
 
-PyDoll MCP Server는 환경 변수를 통해 다양한 동작을 제어할 수 있습니다.
+PyDoll MCP Server can control various behaviors through environment variables.
 
-### 기본 환경 변수
+### Basic Environment Variables
 
 ```bash
-# 로그 레벨 설정 (DEBUG, INFO, WARNING, ERROR, CRITICAL)
+# Log level setting (DEBUG, INFO, WARNING, ERROR, CRITICAL)
 export PYDOLL_LOG_LEVEL=INFO
 
-# 디버그 모드 활성화 (0 또는 1)
+# Enable debug mode (0 or 1)
 export PYDOLL_DEBUG=0
 
-# 로그 파일 경로 지정
+# Specify log file path
 export PYDOLL_LOG_FILE=/path/to/logfile.log
 
-# 브라우저 타입 설정 (chrome, edge)
+# Browser type setting (chrome, edge)
 export PYDOLL_BROWSER_TYPE=chrome
 
-# 헤드리스 모드 설정 (true 또는 false)
+# Headless mode setting (true or false)
 export PYDOLL_HEADLESS=true
 
-# 스텔스 모드 활성화 (true 또는 false)
+# Enable stealth mode (true or false)
 export PYDOLL_STEALTH_MODE=true
 
-# 자동 캡차 우회 활성화 (true 또는 false)
+# Enable automatic CAPTCHA bypass (true or false)
 export PYDOLL_AUTO_CAPTCHA_BYPASS=true
 
-# 최대 브라우저 인스턴스 수
+# Maximum number of browser instances
 export PYDOLL_MAX_BROWSERS=3
 
-# 브라우저당 최대 탭 수
+# Maximum tabs per browser
 export PYDOLL_MAX_TABS_PER_BROWSER=10
 
-# 정리 간격 (초)
+# Cleanup interval (seconds)
 export PYDOLL_CLEANUP_INTERVAL=300
 
-# 유휴 타임아웃 (초)
+# Idle timeout (seconds)
 export PYDOLL_IDLE_TIMEOUT=1800
 
-# 문자 인코딩 설정 (한국어 시스템용)
+# Character encoding setting (for Korean systems)
 export PYTHONIOENCODING=utf-8
 ```
 
-### Windows 시스템 환경 변수 설정
+### Windows System Environment Variables
 
 ```batch
 # Windows Command Prompt
@@ -71,11 +71,11 @@ $env:PYDOLL_LOG_LEVEL="INFO"
 $env:PYTHONIOENCODING="utf-8"
 ```
 
-## ⚙️ Claude Desktop 설정
+## ⚙️ Claude Desktop Configuration
 
-### 기본 설정
+### Basic Configuration
 
-Claude Desktop 설정 파일 위치:
+Claude Desktop configuration file locations:
 - **Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
 - **macOS**: `~/Library/Application Support/Claude/claude_desktop_config.json`
 - **Linux**: `~/.config/Claude/claude_desktop_config.json`
@@ -96,7 +96,7 @@ Claude Desktop 설정 파일 위치:
 }
 ```
 
-### 고급 Claude Desktop 설정
+### Advanced Claude Desktop Configuration
 
 ```json
 {
@@ -121,9 +121,9 @@ Claude Desktop 설정 파일 위치:
 }
 ```
 
-## 🌐 브라우저 설정
+## 🌐 Browser Configuration
 
-### 성능 최적화 설정
+### Performance Optimization Settings
 
 ```json
 {
@@ -151,10 +151,10 @@ Claude Desktop 설정 파일 위치:
 }
 ```
 
-### 브라우저 인수 사용자 정의
+### Custom Browser Arguments
 
 ```python
-# 개발 환경에서 브라우저 인수 사용자 정의
+# Custom browser arguments in development environment
 browser_args = [
     "--no-sandbox",
     "--disable-dev-shm-usage",
@@ -169,9 +169,9 @@ browser_args = [
 ]
 ```
 
-## ⚡ 성능 최적화
+## ⚡ Performance Optimization
 
-### 메모리 최적화
+### Memory Optimization
 
 ```json
 {
@@ -192,7 +192,7 @@ browser_args = [
 }
 ```
 
-### 네트워크 최적화
+### Network Optimization
 
 ```json
 {
@@ -212,9 +212,9 @@ browser_args = [
 }
 ```
 
-## 🕵️ 스텔스 모드 설정
+## 🕵️ Stealth Mode Configuration
 
-### 고급 스텔스 설정
+### Advanced Stealth Settings
 
 ```json
 {
@@ -244,7 +244,7 @@ browser_args = [
 }
 ```
 
-### 사용자 에이전트 로테이션
+### User Agent Rotation
 
 ```json
 {
@@ -261,9 +261,9 @@ browser_args = [
 }
 ```
 
-## 🛡️ 캡차 우회 설정
+## 🛡️ CAPTCHA Bypass Configuration
 
-### Cloudflare 및 reCAPTCHA 설정
+### Cloudflare and reCAPTCHA Settings
 
 ```json
 {
@@ -288,7 +288,7 @@ browser_args = [
 }
 ```
 
-### 캡차 해결 전략
+### CAPTCHA Solving Strategies
 
 ```json
 {
@@ -305,9 +305,9 @@ browser_args = [
 }
 ```
 
-## 🌐 네트워크 설정
+## 🌐 Network Configuration
 
-### 프록시 및 네트워크 제어
+### Proxy and Network Control
 
 ```json
 {
@@ -350,9 +350,9 @@ browser_args = [
 }
 ```
 
-## 📊 로깅 및 디버깅
+## 📊 Logging and Debugging
 
-### 로깅 설정
+### Logging Configuration
 
 ```json
 {
@@ -389,20 +389,20 @@ browser_args = [
 }
 ```
 
-### 디버그 모드 활성화
+### Enable Debug Mode
 
 ```bash
-# 개발 환경에서 상세 디버깅
+# Detailed debugging in development environment
 export PYDOLL_DEBUG=1
 export PYDOLL_LOG_LEVEL=DEBUG
 
-# 서버 실행
+# Run server
 python -m pydoll_mcp.server --debug
 ```
 
-## 🐳 Docker 환경 설정
+## 🐳 Docker Environment Configuration
 
-### Docker Compose 사용자 정의
+### Custom Docker Compose
 
 ```yaml
 version: '3.8'
@@ -414,7 +414,7 @@ services:
     restart: unless-stopped
     
     environment:
-      # 사용자 정의 환경 변수
+      # Custom environment variables
       - PYDOLL_LOG_LEVEL=DEBUG
       - PYDOLL_BROWSER_TYPE=chrome
       - PYDOLL_HEADLESS=true
@@ -426,7 +426,7 @@ services:
       - PYDOLL_IDLE_TIMEOUT=3600
       
     volumes:
-      # 사용자 정의 볼륨 마운트
+      # Custom volume mounts
       - ./custom/logs:/app/logs
       - ./custom/screenshots:/app/screenshots
       - ./custom/downloads:/app/downloads
@@ -446,24 +446,24 @@ services:
           cpus: '1.0'
 ```
 
-## 🛠️ 개발 환경 설정
+## 🛠️ Development Environment Setup
 
-### 개발자 설정
+### Developer Configuration
 
 ```bash
-# 개발 환경 변수
+# Development environment variables
 export PYDOLL_DEBUG=1
 export PYDOLL_LOG_LEVEL=DEBUG
 export PYDOLL_BROWSER_TYPE=chrome
 export PYDOLL_HEADLESS=false
 
-# 추가 개발 옵션
+# Additional development options
 export PYDOLL_ENABLE_DEVTOOLS=true
 export PYDOLL_SLOW_MO=100
 export PYDOLL_TRACE_ENABLED=true
 ```
 
-### 테스트 환경 설정
+### Test Environment Configuration
 
 ```json
 {
@@ -479,40 +479,40 @@ export PYDOLL_TRACE_ENABLED=true
 }
 ```
 
-## 🔧 CLI를 통한 설정
+## 🔧 CLI Configuration
 
-### 설정 생성 및 관리
+### Configuration Generation and Management
 
 ```bash
-# 기본 설정 파일 생성
+# Generate default configuration file
 python -m pydoll_mcp.cli generate-config
 
-# YAML 형식으로 설정 생성
+# Generate configuration in YAML format
 python -m pydoll_mcp.cli generate-config --format yaml
 
-# 환경 변수 형식으로 설정 생성
+# Generate configuration in environment variable format
 python -m pydoll_mcp.cli generate-config --format env
 
-# 자동 설정 및 구성
+# Automatic setup and configuration
 python -m pydoll_mcp.cli auto-setup --advanced
 ```
 
-### 설정 검증
+### Configuration Validation
 
 ```bash
-# 설정 상태 확인
+# Check configuration status
 python -m pydoll_mcp.cli status --logs --stats
 
-# 브라우저 테스트
+# Test browser
 python -m pydoll_mcp.cli test-browser --browser chrome --headless
 
-# 설치 검증
+# Validate installation
 python -m pydoll_mcp.cli test-installation --verbose
 ```
 
-## 📋 설정 예제
+## 📋 Configuration Examples
 
-### 최소 설정 (경량 모드)
+### Minimal Configuration (Lightweight Mode)
 
 ```json
 {
@@ -535,7 +535,7 @@ python -m pydoll_mcp.cli test-installation --verbose
 }
 ```
 
-### 최대 성능 설정
+### Maximum Performance Configuration
 
 ```json
 {
@@ -558,7 +558,7 @@ python -m pydoll_mcp.cli test-installation --verbose
 }
 ```
 
-### 보안 중심 설정
+### Security-Focused Configuration
 
 ```json
 {
@@ -583,42 +583,42 @@ python -m pydoll_mcp.cli test-installation --verbose
 }
 ```
 
-## 🔍 문제 해결
+## 🔍 Troubleshooting
 
-### 일반적인 설정 문제
+### Common Configuration Issues
 
 ```bash
-# 설정 파일 검증
+# Validate configuration file
 python -m pydoll_mcp.cli validate-config
 
-# 권한 문제 해결
+# Fix permission issues
 sudo chown -R $USER:$USER ~/.config/Claude/
 
-# 인코딩 문제 해결 (한국어 Windows)
+# Fix encoding issues (Korean Windows)
 chcp 65001
 set PYTHONIOENCODING=utf-8
 ```
 
-### 성능 최적화 확인
+### Performance Optimization Verification
 
 ```bash
-# 메모리 사용량 모니터링
+# Monitor memory usage
 python -m pydoll_mcp.cli monitor --memory
 
-# 네트워크 성능 테스트
+# Test network performance
 python -m pydoll_mcp.cli test-network --verbose
 
-# 브라우저 성능 벤치마크
+# Browser performance benchmark
 python -m pydoll_mcp.cli benchmark --iterations 10
 ```
 
-## 📚 추가 리소스
+## 📚 Additional Resources
 
-- [[PyDoll 라이브러리 문서](https://autoscrape-labs.github.io/pydoll/)](https://autoscrape-labs.github.io/pydoll/)
-- [[MCP 프로토콜 사양](https://modelcontextprotocol.io/)](https://modelcontextprotocol.io/)
-- [[GitHub 저장소](https://github.com/JinsongRoh/pydoll-mcp)](https://github.com/JinsongRoh/pydoll-mcp)
-- [[이슈 및 버그 리포트](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)
+- [[PyDoll Library Documentation](https://autoscrape-labs.github.io/pydoll/)](https://autoscrape-labs.github.io/pydoll/)
+- [[MCP Protocol Specification](https://modelcontextprotocol.io/)](https://modelcontextprotocol.io/)
+- [[GitHub Repository](https://github.com/JinsongRoh/pydoll-mcp)](https://github.com/JinsongRoh/pydoll-mcp)
+- [[Issues and Bug Reports](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)
 
 ---
 
-이 설정 가이드를 통해 PyDoll MCP Server를 귀하의 특정 요구사항에 맞게 최적화할 수 있습니다. 추가 도움이 필요하거나 질문이 있으시면 [[GitHub Discussions](https://github.com/JinsongRoh/pydoll-mcp/discussions)](https://github.com/JinsongRoh/pydoll-mcp/discussions)에서 커뮤니티와 소통하세요.
+Through this configuration guide, you can optimize PyDoll MCP Server to meet your specific requirements. If you need additional help or have questions, communicate with the community at [[GitHub Discussions](https://github.com/JinsongRoh/pydoll-mcp/discussions)](https://github.com/JinsongRoh/pydoll-mcp/discussions).
