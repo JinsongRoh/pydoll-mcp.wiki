@@ -1,238 +1,238 @@
-# 🗺️ PyDoll MCP Server 로드맵
+# 🗺️ PyDoll MCP Server Roadmap
 
-> **PyDoll MCP Server의 향후 개발 계획과 비전**
-
----
-
-## 📋 개요
-
-PyDoll MCP Server는 혁신적인 브라우저 자동화 기술을 AI 어시스턴트에게 제공하는 선구적인 프로젝트입니다. 현재 v1.1.3에서 안정성과 호환성을 크게 개선했으며, 앞으로도 지속적인 혁신을 통해 브라우저 자동화의 새로운 표준을 제시할 계획입니다.
-
-## 🎯 현재 상태 (v1.1.3 - 2025년 6월)
-
-### ✅ 달성된 주요 마일스톤
-- **🐛 JSON 파싱 오류 해결**: MCP 클라이언트 통신 문제 완전 해결
-- **🌍 국제화 지원**: 한국어 Windows 시스템 완전 지원 (CP949/EUC-KR)
-- **🔧 원클릭 설정**: Claude Desktop 자동 설정 기능
-- **⚡ 70+ 고급 도구**: 포괄적인 브라우저 자동화 기능
-- **🛡️ 지능형 보호 우회**: Cloudflare Turnstile 및 reCAPTCHA v3 자동 해결
-- **🚫 Zero WebDriver**: Chrome DevTools Protocol 기반 직접 통신
-
-### 📊 성과 지표
-- **GitHub Stars**: 4개 (지속 증가 중)
-- **PyPI 다운로드**: 활발한 사용자 증가
-- **커뮤니티 반응**: PyDoll 팀으로부터 공식 문서 언급 요청 (Issue #4)
-- **안정성**: 99%+ 신뢰성 달성
-- **성능**: 기존 도구 대비 3배 향상
+> **Future Development Plans and Vision for PyDoll MCP Server**
 
 ---
 
-## 🚀 단기 계획 (2025년 Q3-Q4)
+## 📋 Overview
 
-### v1.2.0 - "다중 브라우저 지원" (2025년 8월 예정)
+PyDoll MCP Server is a pioneering project that provides innovative browser automation technology to AI assistants. Having significantly improved stability and compatibility in the current v1.1.3, we plan to continue setting new standards in browser automation through ongoing innovation.
 
-#### 🌐 브라우저 확장
-- **Firefox 지원**: Gecko 엔진 기반 자동화 추가
-- **Safari 지원**: macOS 환경에서 Safari 브라우저 자동화
-- **Edge 최적화**: Microsoft Edge 전용 기능 강화
+## 🎯 Current State (v1.1.3 - June 2025)
 
-#### 📱 모바일 디바이스 에뮬레이션
-- **반응형 테스트**: 다양한 디바이스 사이즈 시뮬레이션
-- **터치 제스처**: 모바일 특화 인터랙션 지원
-- **GPS 위치 시뮬레이션**: 위치 기반 서비스 테스트
+### ✅ Major Milestones Achieved
+- **🐛 JSON Parsing Error Resolution**: Complete resolution of MCP client communication issues
+- **🌍 Internationalization Support**: Full support for Korean Windows systems (CP949/EUC-KR)
+- **🔧 One-Click Setup**: Claude Desktop automatic configuration feature
+- **⚡ 70+ Advanced Tools**: Comprehensive browser automation capabilities
+- **🛡️ Intelligent Protection Bypass**: Automatic resolution of Cloudflare Turnstile and reCAPTCHA v3
+- **🚫 Zero WebDriver**: Direct communication based on Chrome DevTools Protocol
 
-#### 🎨 사용자 경험 개선
-- **GUI 설정 도구**: 그래픽 인터페이스 기반 설정 관리
-- **실시간 대시보드**: 자동화 진행 상황 모니터링
-- **향상된 오류 처리**: 더 직관적인 오류 메시지 및 복구
-
-### v1.2.1 - "지능형 폼 인식" (2025년 9월 예정)
-
-#### 🧠 AI 기반 폼 분석
-- **자동 폼 감지**: 페이지 내 폼 요소 자동 식별
-- **필드 타입 추론**: 입력 필드 유형 자동 판단
-- **스마트 데이터 입력**: 컨텍스트 기반 자동 데이터 입력
-
-#### 🔍 고급 요소 인식
-- **시맨틱 분석**: HTML 구조 기반 의미론적 요소 파악
-- **동적 콘텐츠 처리**: SPA 및 AJAX 기반 동적 요소 지원
-- **그림자 DOM 지원**: 웹 컴포넌트 내부 요소 접근
+### 📊 Performance Metrics
+- **GitHub Stars**: 4 (continuously growing)
+- **PyPI Downloads**: Active user growth
+- **Community Response**: Official documentation mention request from PyDoll team (Issue #4)
+- **Stability**: 99%+ reliability achieved
+- **Performance**: 3x improvement over existing tools
 
 ---
 
-## 🎯 중기 계획 (2025년 Q4 - 2026년 Q2)
+## 🚀 Short-term Plans (Q3-Q4 2025)
 
-### v1.3.0 - "비주얼 AI 통합" (2025년 11월 예정)
+### v1.2.0 - "Multi-Browser Support" (Scheduled for August 2025)
 
-#### 👁️ 컴퓨터 비전 기능
-- **비주얼 요소 인식**: 스크린샷 기반 요소 찾기
-- **OCR 통합**: 이미지 내 텍스트 추출 및 인식
-- **레이아웃 분석**: 페이지 구조 시각적 분석
+#### 🌐 Browser Expansion
+- **Firefox Support**: Addition of Gecko engine-based automation
+- **Safari Support**: Safari browser automation in macOS environment
+- **Edge Optimization**: Enhanced Microsoft Edge-specific features
 
-#### 🗣️ 자연어 처리
-- **자연어 → 자동화**: 일반 언어를 자동화 스크립트로 변환
-- **인텔리전트 명령어**: 모호한 지시사항 자동 해석
-- **다국어 지원**: 한국어, 영어, 일본어 등 다국어 명령어 처리
+#### 📱 Mobile Device Emulation
+- **Responsive Testing**: Simulation of various device sizes
+- **Touch Gestures**: Mobile-specific interaction support
+- **GPS Location Simulation**: Location-based service testing
 
-#### ☁️ 클라우드 브라우저 지원
-- **원격 브라우저**: 클라우드 기반 브라우저 인스턴스 지원
-- **확장성**: 대규모 병렬 자동화 작업 지원
-- **리소스 최적화**: 클라우드 리소스 효율적 활용
+#### 🎨 User Experience Improvements
+- **GUI Configuration Tool**: Graphical interface-based configuration management
+- **Real-time Dashboard**: Automation progress monitoring
+- **Enhanced Error Handling**: More intuitive error messages and recovery
 
-### v1.3.1 - "엔터프라이즈 기능" (2026년 1월 예정)
+### v1.2.1 - "Intelligent Form Recognition" (Scheduled for September 2025)
 
-#### 🏢 기업용 기능
-- **멀티 테넌트**: 다중 사용자 환경 지원
-- **권한 관리**: 세밀한 접근 권한 제어
-- **감사 로그**: 모든 작업 기록 및 추적
-- **API 확장**: 기업 시스템 통합용 REST API
+#### 🧠 AI-Based Form Analysis
+- **Automatic Form Detection**: Automatic identification of form elements within pages
+- **Field Type Inference**: Automatic determination of input field types
+- **Smart Data Entry**: Context-based automatic data input
 
-#### 📊 분석 및 모니터링
-- **성능 분석**: 자동화 작업 성능 메트릭
-- **사용량 통계**: 상세한 사용 패턴 분석
-- **알림 시스템**: 실시간 상태 알림 및 경고
-
----
-
-## 🌟 장기 비전 (2026년 Q3 이후)
-
-### v2.0.0 - "AI 파워드 자동화" (2026년 하반기)
-
-#### 🤖 완전 AI 기반 자동화
-- **자가 학습**: 사용 패턴 학습을 통한 자동 최적화
-- **자가 복구**: 실패한 스크립트 자동 수정 및 복구
-- **적응형 실행**: 웹사이트 변경에 자동 적응
-
-#### 🧠 고급 AI 기능
-- **의도 추론**: 사용자 의도 자동 파악
-- **최적 경로 탐색**: 목표 달성을 위한 최적 경로 자동 탐색
-- **예측적 자동화**: 사용자 행동 패턴 예측 및 선제적 실행
-
-#### 🌍 플랫폼 확장
-- **크로스 플랫폼**: Windows, macOS, Linux 완전 지원
-- **IoT 통합**: 스마트 디바이스와의 연동
-- **VR/AR 지원**: 가상/증강 현실 환경에서의 자동화
-
-### v2.1.0 - "생태계 통합" (2027년)
-
-#### 🔗 외부 시스템 통합
-- **ERP 연동**: SAP, Oracle 등 기업 시스템 통합
-- **CRM 통합**: Salesforce, HubSpot 등과의 연계
-- **개발자 도구**: VS Code, IntelliJ 등 IDE 플러그인
-
-#### 🎯 특화된 솔루션
-- **전자상거래 자동화**: 온라인 쇼핑몰 관리 특화
-- **SNS 관리**: 소셜 미디어 자동화 솔루션
-- **데이터 분석**: 웹 크롤링 및 분석 특화 기능
+#### 🔍 Advanced Element Recognition
+- **Semantic Analysis**: Semantic element identification based on HTML structure
+- **Dynamic Content Handling**: Support for SPA and AJAX-based dynamic elements
+- **Shadow DOM Support**: Access to elements within web components
 
 ---
 
-## 📈 개발 우선순위
+## 🎯 Medium-term Plans (Q4 2025 - Q2 2026)
 
-### 🔥 긴급 우선순위
-1. **브라우저 호환성 확대** (Firefox, Safari)
-2. **모바일 디바이스 지원** 강화
-3. **GUI 설정 도구** 개발
-4. **성능 최적화** 지속
+### v1.3.0 - "Visual AI Integration" (Scheduled for November 2025)
 
-### ⭐ 높은 우선순위
-1. **AI 기반 요소 인식** 기능
-2. **자연어 명령어** 처리
-3. **클라우드 브라우저** 지원
-4. **엔터프라이즈 기능** 개발
+#### 👁️ Computer Vision Features
+- **Visual Element Recognition**: Screenshot-based element finding
+- **OCR Integration**: Text extraction and recognition from images
+- **Layout Analysis**: Visual analysis of page structure
 
-### 📊 중간 우선순위
-1. **비주얼 자동화** 도구
-2. **고급 분석** 기능
-3. **API 확장**
-4. **써드파티 통합**
+#### 🗣️ Natural Language Processing
+- **Natural Language → Automation**: Converting natural language to automation scripts
+- **Intelligent Commands**: Automatic interpretation of ambiguous instructions
+- **Multi-language Support**: Multi-language command processing (Korean, English, Japanese, etc.)
 
-### 🔮 장기 우선순위
-1. **완전 AI 자동화**
-2. **크로스 플랫폼** 확장
-3. **VR/AR 지원**
-4. **생태계 통합**
+#### ☁️ Cloud Browser Support
+- **Remote Browsers**: Support for cloud-based browser instances
+- **Scalability**: Support for large-scale parallel automation tasks
+- **Resource Optimization**: Efficient utilization of cloud resources
 
----
+### v1.3.1 - "Enterprise Features" (Scheduled for January 2026)
 
-## 🤝 커뮤니티 기여 기회
+#### 🏢 Enterprise Functions
+- **Multi-tenant**: Multi-user environment support
+- **Permission Management**: Fine-grained access control
+- **Audit Logs**: Recording and tracking of all operations
+- **API Extensions**: REST API for enterprise system integration
 
-### 🛠️ 개발자 기여
-- **새로운 브라우저 엔진** 지원 개발
-- **AI 모델 통합** 및 최적화
-- **성능 개선** 및 버그 수정
-- **문서화** 및 튜토리얼 작성
-
-### 📝 문서 및 콘텐츠
-- **사용 사례** 수집 및 공유
-- **모범 사례** 가이드 작성
-- **커뮤니티 튜토리얼** 제작
-- **다국어 번역** 지원
-
-### 🧪 테스팅 및 피드백
-- **베타 테스팅** 참여
-- **버그 리포트** 제출
-- **기능 요청** 및 제안
-- **사용성 개선** 피드백
+#### 📊 Analytics and Monitoring
+- **Performance Analysis**: Automation task performance metrics
+- **Usage Statistics**: Detailed usage pattern analysis
+- **Notification System**: Real-time status notifications and alerts
 
 ---
 
-## 📊 성공 지표
+## 🌟 Long-term Vision (After Q3 2026)
 
-### 📈 기술적 목표
-- **브라우저 지원**: 5개 이상 주요 브라우저 완전 지원
-- **성능**: 현재 대비 5배 성능 향상
-- **안정성**: 99.9% 신뢰성 달성
-- **호환성**: 100% MCP 프로토콜 준수
+### v2.0.0 - "AI-Powered Automation" (Second Half of 2026)
 
-### 🌟 커뮤니티 목표
-- **GitHub Stars**: 1,000개 달성
-- **다운로드 수**: 월 10,000회 다운로드
-- **기여자**: 50명 이상 활성 기여자
-- **문서화**: 10개 언어 지원
+#### 🤖 Fully AI-Based Automation
+- **Self-learning**: Automatic optimization through usage pattern learning
+- **Self-recovery**: Automatic correction and recovery of failed scripts
+- **Adaptive Execution**: Automatic adaptation to website changes
 
-### 🏆 산업 영향
-- **표준화**: 브라우저 자동화 업계 표준 확립
-- **채택률**: 주요 AI 플랫폼에서의 광범위한 채택
-- **생태계**: 100개 이상 확장 프로젝트 생성
-- **인정**: 오픈소스 커뮤니티에서의 공식 인정
+#### 🧠 Advanced AI Features
+- **Intent Inference**: Automatic understanding of user intent
+- **Optimal Path Discovery**: Automatic exploration of optimal paths to achieve goals
+- **Predictive Automation**: Prediction of user behavior patterns and proactive execution
 
----
+#### 🌍 Platform Expansion
+- **Cross-platform**: Full support for Windows, macOS, Linux
+- **IoT Integration**: Integration with smart devices
+- **VR/AR Support**: Automation in virtual/augmented reality environments
 
-## 💡 혁신 방향
+### v2.1.0 - "Ecosystem Integration" (2027)
 
-### 🔬 연구 개발
-- **양자 컴퓨팅**: 미래 양자 브라우저 환경 대비
-- **블록체인**: 분산형 자동화 네트워크
-- **Edge AI**: 엣지 디바이스에서의 AI 자동화
+#### 🔗 External System Integration
+- **ERP Integration**: Integration with enterprise systems like SAP, Oracle
+- **CRM Integration**: Integration with Salesforce, HubSpot, etc.
+- **Developer Tools**: IDE plugins for VS Code, IntelliJ, etc.
 
-### 🌱 지속가능성
-- **그린 컴퓨팅**: 에너지 효율적인 자동화
-- **최적화**: 리소스 사용량 최소화
-- **접근성**: 모든 사용자를 위한 접근 가능한 도구
-- **윤리적 사용**: 책임감 있는 자동화 가이드라인
+#### 🎯 Specialized Solutions
+- **E-commerce Automation**: Specialized for online shopping mall management
+- **SNS Management**: Social media automation solutions
+- **Data Analysis**: Web crawling and analysis specialized features
 
 ---
 
-## 📞 피드백 및 참여
+## 📈 Development Priorities
 
-프로젝트의 발전 방향에 대한 여러분의 의견을 기다립니다!
+### 🔥 Urgent Priorities
+1. **Browser Compatibility Expansion** (Firefox, Safari)
+2. **Mobile Device Support** Enhancement
+3. **GUI Configuration Tool** Development
+4. **Performance Optimization** Continuation
 
-### 💬 소통 채널
-- **GitHub Issues**: [[기능 요청 및 버그 리포트](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)
-- **GitHub Discussions**: [[커뮤니티 토론](https://github.com/JinsongRoh/pydoll-mcp/discussions)](https://github.com/JinsongRoh/pydoll-mcp/discussions)
-- **Wiki**: [[문서 기여](https://github.com/JinsongRoh/pydoll-mcp/wiki)](https://github.com/JinsongRoh/pydoll-mcp/wiki)
+### ⭐ High Priorities
+1. **AI-based Element Recognition** Features
+2. **Natural Language Command** Processing
+3. **Cloud Browser** Support
+4. **Enterprise Features** Development
 
-### 🎯 기여 방법
-1. **⭐ 프로젝트 스타**: 프로젝트 응원하기
-2. **🐛 이슈 리포트**: 문제점 및 개선사항 제안
-3. **💻 코드 기여**: Pull Request 제출
-4. **📖 문서 개선**: 문서 번역 및 업데이트
-5. **🗣️ 커뮤니티 참여**: 다른 사용자 도움 및 경험 공유
+### 📊 Medium Priorities
+1. **Visual Automation** Tools
+2. **Advanced Analytics** Features
+3. **API Extensions**
+4. **Third-party Integration**
+
+### 🔮 Long-term Priorities
+1. **Fully AI Automation**
+2. **Cross-platform** Expansion
+3. **VR/AR Support**
+4. **Ecosystem Integration**
+
+---
+
+## 🤝 Community Contribution Opportunities
+
+### 🛠️ Developer Contributions
+- **New Browser Engine** Support Development
+- **AI Model Integration** and Optimization
+- **Performance Improvements** and Bug Fixes
+- **Documentation** and Tutorial Writing
+
+### 📝 Documentation and Content
+- **Use Case** Collection and Sharing
+- **Best Practices** Guide Writing
+- **Community Tutorial** Creation
+- **Multi-language Translation** Support
+
+### 🧪 Testing and Feedback
+- **Beta Testing** Participation
+- **Bug Report** Submission
+- **Feature Requests** and Suggestions
+- **Usability Improvement** Feedback
+
+---
+
+## 📊 Success Metrics
+
+### 📈 Technical Goals
+- **Browser Support**: Full support for 5+ major browsers
+- **Performance**: 5x performance improvement over current
+- **Stability**: 99.9% reliability achievement
+- **Compatibility**: 100% MCP protocol compliance
+
+### 🌟 Community Goals
+- **GitHub Stars**: Achieve 1,000 stars
+- **Download Count**: 10,000 monthly downloads
+- **Contributors**: 50+ active contributors
+- **Documentation**: Support for 10 languages
+
+### 🏆 Industry Impact
+- **Standardization**: Establish industry standards for browser automation
+- **Adoption Rate**: Widespread adoption on major AI platforms
+- **Ecosystem**: Creation of 100+ extension projects
+- **Recognition**: Official recognition from open source community
+
+---
+
+## 💡 Innovation Directions
+
+### 🔬 Research and Development
+- **Quantum Computing**: Preparation for future quantum browser environments
+- **Blockchain**: Decentralized automation networks
+- **Edge AI**: AI automation on edge devices
+
+### 🌱 Sustainability
+- **Green Computing**: Energy-efficient automation
+- **Optimization**: Minimizing resource usage
+- **Accessibility**: Accessible tools for all users
+- **Ethical Use**: Responsible automation guidelines
+
+---
+
+## 📞 Feedback and Participation
+
+We look forward to your opinions on the project's development direction!
+
+### 💬 Communication Channels
+- **GitHub Issues**: [[Feature Requests and Bug Reports](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)
+- **GitHub Discussions**: [[Community Discussions](https://github.com/JinsongRoh/pydoll-mcp/discussions)](https://github.com/JinsongRoh/pydoll-mcp/discussions)
+- **Wiki**: [[Documentation Contributions](https://github.com/JinsongRoh/pydoll-mcp/wiki)](https://github.com/JinsongRoh/pydoll-mcp/wiki)
+
+### 🎯 How to Contribute
+1. **⭐ Star the Project**: Show your support
+2. **🐛 Report Issues**: Suggest problems and improvements
+3. **💻 Code Contributions**: Submit Pull Requests
+4. **📖 Documentation Improvement**: Translation and updates
+5. **🗣️ Community Participation**: Help other users and share experiences
 
 ---
 
 <p align="center">
-  <strong>🚀 함께 만들어가는 브라우저 자동화의 미래!</strong><br>
-  <em>PyDoll MCP Server - 혁신은 계속됩니다 🤖✨</em>
+  <strong>🚀 Building the Future of Browser Automation Together!</strong><br>
+  <em>PyDoll MCP Server - Innovation Continues 🤖✨</em>
 </p>
