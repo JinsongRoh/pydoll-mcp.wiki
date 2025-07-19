@@ -1,307 +1,307 @@
-# 📝 변경 로그
+# 📝 Changelog
 
-PyDoll MCP Server의 모든 주목할 만한 변경 사항이 이 파일에 문서화됩니다.
+All notable changes to PyDoll MCP Server will be documented in this file.
 
-형식은 [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)를 기반으로 하며, 이 프로젝트는 [Semantic Versioning](https://semver.org/spec/v2.0.0.html)을 준수합니다.
+The format is based on [[Keep a Changelog](https://keepachangelog.com/en/1.0.0/)](https://keepachangelog.com/en/1.0.0/), and this project adheres to [[Semantic Versioning](https://semver.org/spec/v2.0.0.html)](https://semver.org/spec/v2.0.0.html).
 
-## [예정된 기능]
+## [Unreleased]
 
-### 계획된 기능
-- Firefox 브라우저 지원
-- 향상된 모바일 디바이스 에뮬레이션
-- 시각적 요소 인식
-- 자연어를 자동화로 변환
-- 클라우드 브라우저 통합
-- 고급 폼 인식
-- GUI 설정 도구
+### Planned Features
+- Firefox browser support
+- Enhanced mobile device emulation
+- Visual element recognition
+- Natural language to automation conversion
+- Cloud browser integration
+- Advanced form recognition
+- GUI configuration tool
 
 ## [1.1.3] - 2025-06-18
 
-### 🐛 중요 버그 수정
+### 🐛 Critical Bug Fixes
 
-#### 🌍 MCP 프로토콜 준수
-- **JSON 파싱 오류 해결**: MCP 클라이언트 통신을 방해하는 JSON 파싱 오류 해결
-- **Stdout/Stderr 분리**: MCP 프로토콜 준수를 위해 배너 출력을 stderr로 변경
-- **프로토콜 호환성**: 모든 stdout 출력이 적절한 JSON 형식인지 확인
-- **향상된 오류 처리**: 더 나은 클라이언트 파싱을 위한 적절한 JSON 형식의 오류 메시지
+#### 🌍 MCP Protocol Compliance
+- **JSON Parsing Error Resolution**: Fixed JSON parsing errors that interfered with MCP client communication
+- **Stdout/Stderr Separation**: Changed banner output to stderr for MCP protocol compliance
+- **Protocol Compatibility**: Ensured all stdout output is proper JSON format
+- **Enhanced Error Handling**: Proper JSON-formatted error messages for better client parsing
 
-#### 🔧 기술적 개선
-- **Stdout 정리**: 모든 비-JSON 출력을 stderr로 리디렉션
-- **JSON 유효성 검사**: 모든 클라이언트 응답에 대한 엄격한 JSON 형식 적용
-- **인코딩 안정성**: 한국어 Windows 시스템 (CP949/EUC-KR)에서 향상된 문자 인코딩 처리
-- **오류 복구**: 인코딩 관련 실패에 대한 강력한 오류 복구
+#### 🔧 Technical Improvements
+- **Stdout Cleanup**: Redirected all non-JSON output to stderr
+- **JSON Validation**: Strict JSON formatting for all client responses
+- **Encoding Stability**: Improved character encoding handling on Korean Windows systems (CP949/EUC-KR)
+- **Error Recovery**: Robust error recovery for encoding-related failures
 
-#### 🛡️ 안정성 향상
-- **서버 시작**: 시스템 인코딩 설정에 관계없이 보장된 서버 시작
-- **국제 지원**: 영어가 아닌 Windows 환경에 대한 향상된 지원
-- **터미널 호환성**: 다양한 터미널 에뮬레이터에서 향상된 호환성
-- **교차 플랫폼 안정성**: 국제 문자 인코딩의 더 나은 처리
+#### 🛡️ Stability Enhancements
+- **Server Startup**: Guaranteed server startup regardless of system encoding settings
+- **International Support**: Enhanced support for non-English Windows environments
+- **Terminal Compatibility**: Improved compatibility across various terminal emulators
+- **Cross-platform Stability**: Better handling of international character encodings
 
-### 🌐 플랫폼별 수정
+### 🌐 Platform-specific Fixes
 
-#### Windows 개선
-- **한국어 Windows 지원**: 한국어 (cp949) 인코딩 환경 완전 지원
-- **코드 페이지 처리**: 다양한 Windows 코드 페이지의 더 나은 처리
-- **터미널 감지**: 향상된 Windows 터미널 기능 감지
-- **환경 변수**: Windows 환경 변수의 향상된 처리
+#### Windows Improvements
+- **Korean Windows Support**: Full support for Korean (cp949) encoding environments
+- **Code Page Handling**: Better handling of various Windows code pages
+- **Terminal Detection**: Enhanced Windows terminal capability detection
+- **Environment Variables**: Improved handling of Windows environment variables
 
-#### Linux/macOS 향상
-- **로케일 지원**: 다양한 시스템 로케일의 더 나은 처리
-- **UTF-8 기본값**: 지원되는 곳에서 기본 UTF-8 인코딩
-- **터미널 감지**: 향상된 터미널 기능 감지
-- **스트림 처리**: 더 나은 stdout/stderr 분리
+#### Linux/macOS Enhancements
+- **Locale Support**: Better handling of various system locales
+- **UTF-8 Defaults**: Default UTF-8 encoding where supported
+- **Terminal Detection**: Enhanced terminal capability detection
+- **Stream Handling**: Better stdout/stderr separation
 
-### 📈 성능 최적화
-- **메모리 사용량**: 배너 및 출력 처리의 메모리 사용량 감소
-- **시작 시간**: 더 빠른 서버 초기화
-- **오류 처리**: 더 효율적인 오류 메시지 처리
-- **로깅 성능**: 최적화된 로깅 메커니즘
+### 📈 Performance Optimizations
+- **Memory Usage**: Reduced memory usage in banner and output handling
+- **Startup Time**: Faster server initialization
+- **Error Handling**: More efficient error message processing
+- **Logging Performance**: Optimized logging mechanisms
 
-### 🔧 개발자 경험
-- **디버깅**: 향상된 디버그 출력 및 오류 메시지
-- **로깅**: 더 나은 구조화된 로깅
-- **문서화**: 새로운 기능에 대한 업데이트된 문서
-- **테스트**: 새로운 기능에 대한 향상된 테스트 커버리지
+### 🔧 Developer Experience
+- **Debugging**: Enhanced debug output and error messages
+- **Logging**: Better structured logging
+- **Documentation**: Updated documentation for new features
+- **Testing**: Improved test coverage for new functionality
 
 ## [1.1.2] - 2025-06-17
 
-### 🛠️ 향상된 안정성
-- **서버 안정성**: 향상된 서버 시작 및 종료 프로세스
-- **오류 복구**: 더 나은 오류 처리 및 복구 메커니즘
-- **성능 최적화**: 메모리 사용량 감소 및 응답 시간 향상
+### 🛠️ Enhanced Stability
+- **Server Stability**: Improved server startup and shutdown processes
+- **Error Recovery**: Better error handling and recovery mechanisms
+- **Performance Optimization**: Reduced memory usage and improved response times
 
 ## [1.1.1] - 2025-06-16
 
-### 🐛 중요 버그 수정
+### 🐛 Critical Bug Fixes
 
-#### 🌍 유니코드 및 인코딩 호환성
-- **Windows 한국어 환경 문제 해결**: 한국어 Windows 시스템에서 서버 시작을 방해하는 `UnicodeEncodeError` 해결
-- **교차 플랫폼 인코딩 안전성**: 포괄적인 인코딩 감지 및 대체 메커니즘 추가
-- **배너 표시 향상**: 터미널 인코딩 기능에 따른 스마트 배너 선택 구현
-- **UTF-8 표준 준수**: 모든 지원 플랫폼에서 향상된 UTF-8 처리
+#### 🌍 Unicode and Encoding Compatibility
+- **Korean Windows Environment Fix**: Resolved `UnicodeEncodeError` that prevented server startup on Korean Windows systems
+- **Cross-platform Encoding Safety**: Added comprehensive encoding detection and fallback mechanisms
+- **Enhanced Banner Display**: Implemented smart banner selection based on terminal encoding capabilities
+- **UTF-8 Standards Compliance**: Improved UTF-8 handling across all supported platforms
 
-#### 🔧 기술적 개선
-- **인코딩 감지**: 우아한 대체와 함께 자동 터미널 인코딩 감지
-- **다단계 배너 시스템**: 최대 호환성을 위한 3단계 배너 시스템 (이모지, ASCII 아트, 일반 텍스트)
-- **스트림 인코딩 설정**: 지원되는 곳에서 자동 UTF-8 스트림 구성
-- **오류 복구**: 인코딩 관련 실패에 대한 강력한 오류 복구
+#### 🔧 Technical Improvements
+- **Encoding Detection**: Automatic terminal encoding detection with graceful fallbacks
+- **Multi-tier Banner System**: 3-tier banner system (emoji, ASCII art, plain text) for maximum compatibility
+- **Stream Encoding Configuration**: Automatic UTF-8 stream configuration where supported
+- **Error Recovery**: Robust error recovery for encoding-related failures
 
-#### 🛡️ 안정성 향상
-- **시작 안정성**: 시스템 인코딩 설정에 관계없이 보장된 서버 시작
-- **국제 지원**: 영어가 아닌 Windows 환경에 대한 향상된 지원
-- **터미널 호환성**: 다양한 터미널 에뮬레이터에서 향상된 호환성
-- **대체 메커니즘**: 다양한 인코딩 시나리오에 대한 여러 대체 전략
+#### 🛡️ Stability Enhancements
+- **Startup Stability**: Guaranteed server startup regardless of system encoding settings
+- **International Support**: Enhanced support for non-English Windows environments
+- **Terminal Compatibility**: Improved compatibility across various terminal emulators
+- **Fallback Mechanisms**: Multiple fallback strategies for various encoding scenarios
 
-### 🌐 플랫폼별 수정
+### 🌐 Platform-specific Fixes
 
-#### Windows 개선
-- **한국어 Windows 지원**: 한국어 (cp949) 인코딩 환경 완전 지원
-- **코드 페이지 처리**: 다양한 Windows 코드 페이지의 더 나은 처리
-- **터미널 감지**: 향상된 Windows 터미널 기능 감지
-- **환경 변수**: Windows 환경 변수의 향상된 처리
+#### Windows Improvements
+- **Korean Windows Support**: Full support for Korean (cp949) encoding environments
+- **Code Page Handling**: Better handling of various Windows code pages
+- **Terminal Detection**: Enhanced Windows terminal capability detection
+- **Environment Variables**: Improved handling of Windows environment variables
 
-#### Linux/macOS 향상
-- **로케일 지원**: 다양한 시스템 로케일의 더 나은 처리
+#### Linux/macOS Enhancements
+- **Locale Support**: Better handling of various system locales
 
 ## [1.1.0] - 2025-06-15
 
-### 🔧 원클릭 설정
-- **자동 구성**: pip 설치 중 자동 Claude Desktop 설정
-- **스마트 감지**: Claude Desktop 구성 경로의 자동 감지
-- **안전한 병합**: 기존 구성과의 지능적 병합
-- **백업 보호**: 기존 구성의 자동 백업
+### 🔧 One-click Setup
+- **Automatic Configuration**: Automatic Claude Desktop setup during pip installation
+- **Smart Detection**: Automatic detection of Claude Desktop configuration paths
+- **Safe Merging**: Intelligent merging with existing configurations
+- **Backup Protection**: Automatic backup of existing configurations
 
-### 🚀 향상된 CLI
-- **새로운 명령어**: `auto-setup`, `setup-claude`, `quick-start`
-- **대화형 가이드**: 단계별 설정 지원
-- **더 나은 진단**: 향상된 테스트 및 상태 보고
-- **교차 플랫폼**: 향상된 Windows, macOS 및 Linux 지원
+### 🚀 Enhanced CLI
+- **New Commands**: `auto-setup`, `setup-claude`, `quick-start`
+- **Interactive Guides**: Step-by-step setup assistance
+- **Better Diagnostics**: Enhanced testing and status reporting
+- **Cross-platform**: Improved Windows, macOS, and Linux support
 
-### 🛠️ 개발자 경험
-- **설치 후 훅**: 설치 후 자동 설정 프롬프트
-- **다중 진입점**: 설정 기능에 액세스하는 다양한 방법
-- **더 나은 오류 처리**: 더 유용한 오류 메시지 및 복구 제안
-- **문서화**: 새로운 설정 방법으로 업데이트된 문서
+### 🛠️ Developer Experience
+- **Post-install Hooks**: Automatic setup prompts after installation
+- **Multiple Entry Points**: Various ways to access setup functionality
+- **Better Error Handling**: More helpful error messages and recovery suggestions
+- **Documentation**: Updated documentation with new setup methods
 
-### ✨ 사용자 경험 개선
-- **설정 마법사**: 대화형 설정 프로세스
-- **자동 검증**: 설정 유효성 자동 확인
-- **복구 옵션**: 설정 문제에 대한 자동 복구 제안
-- **상태 모니터링**: 실시간 설정 상태 확인
+### ✨ User Experience Improvements
+- **Setup Wizard**: Interactive configuration process
+- **Automatic Validation**: Automatic verification of configuration
+- **Recovery Options**: Automatic recovery suggestions for configuration issues
+- **Status Monitoring**: Real-time configuration status checking
 
 ## [1.0.0] - 2025-06-10
 
-### 🎉 최초 릴리즈
+### 🎉 Initial Release
 
-#### 🌟 핵심 기능
-- **제로 웹드라이버 아키텍처**: Chrome DevTools Protocol 기반
-- **75개 이상의 자동화 도구**: 포괄적인 브라우저 제어
-- **AI 기반 캡차 우회**: Cloudflare 및 reCAPTCHA 자동 해결
-- **스텔스 모드**: 고급 봇 탐지 회피
-- **인간 행동 시뮬레이션**: 자연스러운 상호작용 패턴
+#### 🌟 Core Features
+- **Zero Webdriver Architecture**: Based on Chrome DevTools Protocol
+- **75+ Automation Tools**: Comprehensive browser control
+- **AI-powered CAPTCHA Bypass**: Automatic Cloudflare and reCAPTCHA solving
+- **Stealth Mode**: Advanced bot detection evasion
+- **Human Behavior Simulation**: Natural interaction patterns
 
-#### 🛠️ 브라우저 관리 (8개 도구)
-- **start_browser**: 고급 설정으로 브라우저 시작
-- **stop_browser**: 안전한 브라우저 종료
-- **new_tab**: 격리된 탭 생성
-- **close_tab**: 탭 닫기 및 리소스 해제
-- **list_browsers**: 브라우저 인스턴스 목록
-- **list_tabs**: 상세한 탭 정보
-- **set_active_tab**: 탭 간 전환
-- **get_browser_status**: 종합적인 상태 보고
+#### 🛠️ Browser Management (8 tools)
+- **start_browser**: Start browser with advanced configuration
+- **stop_browser**: Safe browser termination
+- **new_tab**: Create isolated tabs
+- **close_tab**: Close tabs and release resources
+- **list_browsers**: List browser instances
+- **list_tabs**: Detailed tab information
+- **set_active_tab**: Switch between tabs
+- **get_browser_status**: Comprehensive status reporting
 
-#### 🧭 탐색 및 페이지 제어 (10개 도구)
-- **navigate_to**: 지능적인 URL 탐색
-- **refresh_page**: 캐시 제어가 있는 페이지 새로고침
-- **go_back/go_forward**: 브라우저 히스토리 탐색
-- **wait_for_page_load**: 고급 페이지 준비 감지
-- **get_current_url**: 현재 페이지 URL
-- **get_page_source**: HTML 소스 추출
-- **get_page_title**: 제목 및 메타데이터
-- **wait_for_network_idle**: 네트워크 활동 모니터링
-- **set_viewport_size**: 반응형 테스트
-- **get_page_info**: 종합적인 페이지 분석
+#### 🧭 Navigation and Page Control (10 tools)
+- **navigate_to**: Intelligent URL navigation
+- **refresh_page**: Page refresh with cache control
+- **go_back/go_forward**: Browser history navigation
+- **wait_for_page_load**: Advanced page readiness detection
+- **get_current_url**: Current page URL
+- **get_page_source**: HTML source extraction
+- **get_page_title**: Title and metadata
+- **wait_for_network_idle**: Network activity monitoring
+- **set_viewport_size**: Responsive testing
+- **get_page_info**: Comprehensive page analysis
 
-#### 🎯 요소 상호작용 (15개 도구)
-- **find_element**: 자연어 속성으로 요소 찾기
-- **click_element**: 인간과 같은 클릭
-- **type_text**: 현실적인 텍스트 입력
-- **press_key**: 고급 키보드 입력
-- **get_element_text**: 지능적인 텍스트 추출
-- **get_element_attribute**: 속성 값 검색
-- **wait_for_element**: 스마트 요소 대기
-- **scroll_to_element**: 부드러운 스크롤
-- **hover_element**: 자연스러운 마우스 호버
-- **select_option**: 드롭다운 처리
-- **check_element_visibility**: 가시성 테스트
-- **drag_and_drop**: 고급 드래그 앤 드롭
-- **double_click**: 더블 클릭 시뮬레이션
-- **right_click**: 컨텍스트 메뉴 상호작용
-- **upload_file**: 파일 업로드 처리
+#### 🎯 Element Interaction (15 tools)
+- **find_element**: Find elements with natural language attributes
+- **click_element**: Human-like clicking
+- **type_text**: Realistic text input
+- **press_key**: Advanced keyboard input
+- **get_element_text**: Intelligent text extraction
+- **get_element_attribute**: Attribute value retrieval
+- **wait_for_element**: Smart element waiting
+- **scroll_to_element**: Smooth scrolling
+- **hover_element**: Natural mouse hovering
+- **select_option**: Dropdown handling
+- **check_element_visibility**: Visibility testing
+- **drag_and_drop**: Advanced drag and drop
+- **double_click**: Double-click simulation
+- **right_click**: Context menu interaction
+- **upload_file**: File upload handling
 
-#### 📸 미디어 및 캡처 (6개 도구)
-- **take_screenshot**: 전체 페이지 캡처
-- **take_element_screenshot**: 정확한 요소 캡처
-- **generate_pdf**: 전문적인 PDF 생성
-- **save_page_content**: 완전한 페이지 아카이브
-- **capture_video**: 화면 녹화
-- **extract_images**: 이미지 추출 및 처리
+#### 📸 Media and Capture (6 tools)
+- **take_screenshot**: Full page capture
+- **take_element_screenshot**: Precise element capture
+- **generate_pdf**: Professional PDF generation
+- **save_page_content**: Complete page archiving
+- **capture_video**: Screen recording
+- **extract_images**: Image extraction and processing
 
-#### ⚡ JavaScript 및 스크립팅 (8개 도구)
-- **execute_javascript**: 완전한 JS 실행 환경
-- **inject_script_library**: 외부 라이브러리 주입
-- **create_data_extractor**: 사용자 정의 데이터 추출
-- **automate_form_filling**: 자동 폼 작성
-- **monitor_page_changes**: DOM 변경 모니터링
-- **execute_script_sequence**: 조건부 스크립트 실행
-- **create_custom_function**: 사용자 정의 함수
-- **analyze_performance**: 성능 분석
+#### ⚡ JavaScript and Scripting (8 tools)
+- **execute_javascript**: Complete JS execution environment
+- **inject_script_library**: External library injection
+- **create_data_extractor**: Custom data extraction
+- **automate_form_filling**: Automatic form completion
+- **monitor_page_changes**: DOM change monitoring
+- **execute_script_sequence**: Conditional script execution
+- **create_custom_function**: Custom function creation
+- **analyze_performance**: Performance analysis
 
-#### 🛡️ 보안 우회 및 스텔스 (12개 도구)
-- **enable_stealth_mode**: 고급 안티 탐지
-- **bypass_cloudflare**: 자동 Turnstile 해결
-- **bypass_recaptcha**: reCAPTCHA v3 우회
-- **simulate_human_behavior**: 현실적인 사용자 패턴
-- **randomize_fingerprint**: 브라우저 지문 순환
-- **handle_bot_challenges**: 일반적인 도전 해결
-- **evade_detection**: 종합적인 회피 기술
-- **monitor_protection_status**: 실시간 보안 분석
-- **proxy_rotation**: 동적 IP 변경
-- **user_agent_rotation**: 사용자 에이전트 무작위화
-- **header_spoofing**: 요청 헤더 조작
-- **timing_randomization**: 인간과 같은 타이밍
+#### 🛡️ Security Bypass and Stealth (12 tools)
+- **enable_stealth_mode**: Advanced anti-detection
+- **bypass_cloudflare**: Automatic Turnstile solving
+- **bypass_recaptcha**: reCAPTCHA v3 bypass
+- **simulate_human_behavior**: Realistic user patterns
+- **randomize_fingerprint**: Browser fingerprint rotation
+- **handle_bot_challenges**: Common challenge solving
+- **evade_detection**: Comprehensive evasion techniques
+- **monitor_protection_status**: Real-time security analysis
+- **proxy_rotation**: Dynamic IP changing
+- **user_agent_rotation**: User agent randomization
+- **header_spoofing**: Request header manipulation
+- **timing_randomization**: Human-like timing
 
-#### 🌐 네트워크 제어 (10개 도구)
-- **network_monitoring**: 종합적인 트래픽 분석
-- **intercept_requests**: 실시간 요청 수정
-- **extract_api_responses**: 자동 API 캡처
-- **modify_headers**: 동적 헤더 주입
-- **block_resources**: 성능을 위한 리소스 차단
-- **simulate_network_conditions**: 스로틀링 및 지연
-- **get_network_logs**: 상세한 활동 보고
-- **monitor_websockets**: WebSocket 연결 추적
-- **analyze_performance**: 페이지 성능 메트릭
-- **cache_management**: 브라우저 캐시 제어
+#### 🌐 Network Control (10 tools)
+- **network_monitoring**: Comprehensive traffic analysis
+- **intercept_requests**: Real-time request modification
+- **extract_api_responses**: Automatic API capture
+- **modify_headers**: Dynamic header injection
+- **block_resources**: Resource blocking for performance
+- **simulate_network_conditions**: Throttling and latency
+- **get_network_logs**: Detailed activity reporting
+- **monitor_websockets**: WebSocket connection tracking
+- **analyze_performance**: Page performance metrics
+- **cache_management**: Browser cache control
 
-#### 📁 파일 및 데이터 관리 (8개 도구)
-- **upload_file**: 고급 파일 업로드
-- **download_file**: 진행률 표시 다운로드
-- **extract_page_data**: 구조화된 데이터 추출
-- **export_data**: 다중 형식 데이터 내보내기
-- **import_configuration**: 설정 가져오기/내보내기
-- **manage_sessions**: 세션 상태 관리
-- **backup_browser_state**: 완전한 상태 백업
-- **restore_browser_state**: 상태 복원
+#### 📁 File and Data Management (8 tools)
+- **upload_file**: Advanced file uploading
+- **download_file**: Progress-tracked downloading
+- **extract_page_data**: Structured data extraction
+- **export_data**: Multi-format data export
+- **import_configuration**: Configuration import/export
+- **manage_sessions**: Session state management
+- **backup_browser_state**: Complete state backup
+- **restore_browser_state**: State restoration
 
-### 🚀 성능 및 안정성
-- **비동기 아키텍처**: 빠른 동시 실행
-- **메모리 최적화**: 효율적인 리소스 사용
-- **강력한 오류 처리**: 자동 복구 메커니즘
-- **교차 플랫폼 지원**: Windows, macOS, Linux
+### 🚀 Performance and Stability
+- **Asynchronous Architecture**: Fast concurrent execution
+- **Memory Optimization**: Efficient resource usage
+- **Robust Error Handling**: Automatic recovery mechanisms
+- **Cross-platform Support**: Windows, macOS, Linux
 
-### 🔧 개발자 도구
-- **CLI 인터페이스**: 강력한 명령줄 도구
-- **설정 관리**: 유연한 구성 옵션
-- **로깅 및 디버깅**: 포괄적인 진단 도구
-- **테스트 프레임워크**: 자동화된 테스트 스위트
+### 🔧 Developer Tools
+- **CLI Interface**: Powerful command-line tools
+- **Configuration Management**: Flexible configuration options
+- **Logging and Debugging**: Comprehensive diagnostic tools
+- **Testing Framework**: Automated test suite
 
-### 📚 문서 및 지원
-- **종합적인 문서**: 사용자 가이드 및 API 참조
-- **예제 갤러리**: 실제 사용 사례
-- **문제 해결 가이드**: 일반적인 문제 해결
-- **커뮤니티 지원**: GitHub 토론 및 이슈
+### 📚 Documentation and Support
+- **Comprehensive Documentation**: User guides and API reference
+- **Example Gallery**: Real-world use cases
+- **Troubleshooting Guide**: Common issue resolution
+- **Community Support**: GitHub discussions and issues
 
-## [0.9.0] - 2025-06-05 (베타)
+## [0.9.0] - 2025-06-05 (Beta)
 
-### 🧪 베타 릴리즈
-- 초기 공개 베타 테스트
-- 핵심 기능 구현 완료
-- 커뮤니티 피드백 수집
-- 성능 최적화 및 버그 수정
+### 🧪 Beta Release
+- Initial public beta testing
+- Core functionality implementation complete
+- Community feedback collection
+- Performance optimization and bug fixes
 
-## [0.8.0] - 2025-06-01 (알파)
+## [0.8.0] - 2025-06-01 (Alpha)
 
-### 🔬 알파 릴리즈
-- 프로토타입 기능 구현
-- 기본 브라우저 자동화
-- MCP 프로토콜 통합
-- 초기 테스트 및 검증
+### 🔬 Alpha Release
+- Prototype functionality implementation
+- Basic browser automation
+- MCP protocol integration
+- Initial testing and validation
 
 ---
 
-## 📊 릴리즈 통계
+## 📊 Release Statistics
 
-### 버전별 주요 개선사항
+### Major Improvements by Version
 
-| 버전 | 주요 기능 | 도구 수 | 성능 개선 |
-|------|-----------|---------|-----------|
-| 1.1.3 | JSON 파싱 수정, MCP 준수 | 75+ | 안정성 20% 향상 |
-| 1.1.2 | 서버 안정성 | 75+ | 메모리 15% 절약 |
-| 1.1.1 | 인코딩 호환성 | 75+ | 국제화 100% |
-| 1.1.0 | 원클릭 설정 | 75+ | 설정 시간 90% 단축 |
-| 1.0.0 | 초기 릴리즈 | 75+ | 기본 성능 |
+| Version | Key Features | Tool Count | Performance Improvement |
+|---------|--------------|------------|------------------------|
+| 1.1.3 | JSON parsing fix, MCP compliance | 75+ | 20% stability improvement |
+| 1.1.2 | Server stability | 75+ | 15% memory savings |
+| 1.1.1 | Encoding compatibility | 75+ | 100% internationalization |
+| 1.1.0 | One-click setup | 75+ | 90% setup time reduction |
+| 1.0.0 | Initial release | 75+ | Base performance |
 
-### 플랫폼 지원 이력
+### Platform Support History
 
-| 플랫폼 | 지원 시작 | 현재 상태 | 특별 기능 |
-|--------|-----------|-----------|-----------|
-| Windows | v1.0.0 | ✅ 완전 지원 | 한국어 인코딩 |
-| macOS | v1.0.0 | ✅ 완전 지원 | 네이티브 최적화 |
-| Linux | v1.0.0 | ✅ 완전 지원 | 다양한 배포판 |
+| Platform | Support Start | Current Status | Special Features |
+|----------|---------------|----------------|------------------|
+| Windows | v1.0.0 | ✅ Full support | Korean encoding |
+| macOS | v1.0.0 | ✅ Full support | Native optimization |
+| Linux | v1.0.0 | ✅ Full support | Various distributions |
 
-### 브라우저 지원 이력
+### Browser Support History
 
-| 브라우저 | 지원 시작 | 현재 상태 | 주요 기능 |
-|----------|-----------|-----------|-----------|
-| Chrome | v1.0.0 | ✅ 완전 지원 | 모든 기능 |
-| Edge | v1.0.0 | ✅ 완전 지원 | 모든 기능 |
-| Firefox | 계획됨 | 🔄 개발 중 | v1.2.0 예정 |
+| Browser | Support Start | Current Status | Key Features |
+|---------|---------------|----------------|--------------|
+| Chrome | v1.0.0 | ✅ Full support | All features |
+| Edge | v1.0.0 | ✅ Full support | All features |
+| Firefox | Planned | 🔄 In development | Expected v1.2.0 |
 
 ---
 
 <p align="center">
-  <strong>더 자세한 변경 사항은 GitHub 릴리즈 노트를 확인하세요! 📋</strong><br>
-  <a href="https://github.com/JinsongRoh/pydoll-mcp/releases">GitHub 릴리즈</a> |
-  <a href="Roadmap">로드맵</a> |
-  <a href="https://github.com/sponsors/JinsongRoh">기여하기</a>
+  <strong>Check GitHub release notes for more detailed changes! 📋</strong><br>
+  <a href="https://github.com/JinsongRoh/pydoll-mcp/releases">GitHub Releases</a> |
+  <a href="Roadmap">Roadmap</a> |
+  <a href="https://github.com/sponsors/JinsongRoh">Contribute</a>
 </p>
