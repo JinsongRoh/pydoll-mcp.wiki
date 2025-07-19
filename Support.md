@@ -1,58 +1,58 @@
-# 📞 지원 - 도움받는 방법
+# 📞 Support - How to Get Help
 
-PyDoll MCP Server v1.1.3 사용 중 문제가 발생했거나 도움이 필요하신가요? 이 페이지에서 다양한 지원 방법을 제공합니다.
+Having issues with PyDoll MCP Server v1.1.3 or need assistance? This page provides various support methods.
 
-## 🔍 문제 해결 순서
+## 🔍 Troubleshooting Order
 
-### 1. 📚 먼저 확인해야 할 것들
+### 1. 📚 Things to Check First
 
-문제를 보고하기 전에 다음 사항들을 먼저 확인해주세요:
+Before reporting an issue, please check the following:
 
-- **최신 버전 사용**: 현재 최신 버전은 v1.1.3입니다
-- **설치 요구사항**: Python 3.8+ 버전이 필요합니다
-- **브라우저 호환성**: Chrome 또는 Edge 브라우저가 설치되어 있는지 확인
+- **Use Latest Version**: Current latest version is v1.1.3
+- **Installation Requirements**: Python 3.8+ version required
+- **Browser Compatibility**: Check if Chrome or Edge browser is installed
 
-### 2. 🛠️ 자가 진단 도구
+### 2. 🛠️ Self-Diagnostic Tools
 
-PyDoll MCP Server는 다양한 진단 도구를 제공합니다:
+PyDoll MCP Server provides various diagnostic tools:
 
 ```bash
-# 설치 상태 확인
+# Check installation status
 python -m pydoll_mcp.cli test-installation --verbose
 
-# 브라우저 테스트
+# Browser test
 python -m pydoll_mcp.cli test-browser --browser chrome
 
-# 서버 상태 확인
+# Check server status
 python -m pydoll_mcp.cli status --logs --stats
 
-# MCP 서버 연결 테스트
+# MCP server connection test
 python -m pydoll_mcp.server --test
 ```
 
-## 🐛 자주 발생하는 문제들
+## 🐛 Common Issues
 
-### 설치 관련 문제
+### Installation Issues
 
-**문제**: 설치가 실패하는 경우
+**Issue**: Installation failures
 ```bash
-# Python 버전 확인 (3.8+ 필요)
+# Check Python version (3.8+ required)
 python --version
 
-# pip 업그레이드
+# Upgrade pip
 python -m pip install --upgrade pip
 
-# 상세 출력과 함께 재설치
+# Reinstall with verbose output
 pip install pydoll-mcp -v
 ```
 
-**문제**: 한국어 Windows 환경에서 인코딩 오류 (v1.1.3에서 해결됨!)
+**Issue**: Encoding errors in Korean Windows environment (Fixed in v1.1.3!)
 ```bash
-# 환경 변수 설정
+# Set environment variable
 set PYTHONIOENCODING=utf-8
 python -m pydoll_mcp.server
 
-# 또는 Claude Desktop 설정에서:
+# Or in Claude Desktop configuration:
 {
   "mcpServers": {
     "pydoll": {
@@ -67,198 +67,198 @@ python -m pydoll_mcp.server
 }
 ```
 
-### 브라우저 관련 문제
+### Browser Issues
 
-**문제**: 브라우저가 시작되지 않는 경우
+**Issue**: Browser fails to start
 ```bash
-# 브라우저 설치 확인
-python -c "from pydoll.browser import Chrome; print('브라우저 확인 완료')"
+# Check browser installation
+python -c "from pydoll.browser import Chrome; print('Browser check complete')"
 
-# 기본 기능 테스트
+# Test basic functionality
 python -m pydoll_mcp.cli test-browser
 
-# 권한 확인 (Linux)
+# Check permissions (Linux)
 ls -la /usr/bin/google-chrome
 ```
 
-### MCP 연결 문제 (v1.1.3에서 수정됨!)
+### MCP Connection Issues (Fixed in v1.1.3!)
 
-**문제**: JSON 파싱 오류가 발생하는 경우
+**Issue**: JSON parsing errors
 ```bash
-# v1.1.3으로 업그레이드 (문제 해결됨)
+# Upgrade to v1.1.3 (issue resolved)
 pip install --upgrade pydoll-mcp
 
-# 수정 확인
+# Verify fix
 python -m pydoll_mcp.server --test
 
-# 서버 출력 확인 (깔끔한 JSON이어야 함)
+# Check server output (should be clean JSON)
 python -m pydoll_mcp.cli status
 ```
 
-### Claude Desktop 설정 문제
+### Claude Desktop Configuration Issues
 
-**문제**: Claude Desktop과 연결되지 않는 경우
+**Issue**: Not connecting with Claude Desktop
 ```bash
-# 자동 설정 재실행
+# Re-run automatic setup
 python -m pydoll_mcp.cli auto-setup --force
 
-# 설정 상태 확인
+# Check configuration status
 python -m pydoll_mcp.cli status
 
-# 수동 설정 파일 생성
+# Generate manual configuration file
 python -m pydoll_mcp.cli generate-config --auto-setup
 ```
 
-## 🆘 도움 요청 방법
+## 🆘 How to Request Help
 
-### 1. [GitHub Issues](https://github.com/JinsongRoh/pydoll-mcp/issues) (공식 지원 채널)
+### 1. [[GitHub Issues](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues) (Official Support Channel)
 
-가장 효과적인 지원 방법입니다:
+The most effective support method:
 
-**🔗 링크**: [GitHub Issues](https://github.com/JinsongRoh/pydoll-mcp/issues)
+**🔗 Link**: [[GitHub Issues](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)
 
-**버그 신고 시 포함할 정보**:
-- 운영 체제 및 버전
-- Python 버전
-- PyDoll MCP Server 버전
-- 오류 메시지 전문
-- 재현 가능한 단계
-- 기대했던 동작과 실제 동작
+**Information to include when reporting bugs**:
+- Operating system and version
+- Python version
+- PyDoll MCP Server version
+- Complete error message
+- Reproducible steps
+- Expected behavior vs actual behavior
 
-**버그 리포트 템플릿**:
+**Bug Report Template**:
 ```markdown
-## 🐛 버그 리포트
+## 🐛 Bug Report
 
-### 환경 정보
-- OS: [예: Windows 11, macOS 14.0, Ubuntu 22.04]
-- Python 버전: [예: Python 3.9.7]
-- PyDoll MCP Server 버전: [예: v1.1.3]
-- 브라우저: [예: Chrome 115.0]
+### Environment Information
+- OS: [e.g., Windows 11, macOS 14.0, Ubuntu 22.04]
+- Python Version: [e.g., Python 3.9.7]
+- PyDoll MCP Server Version: [e.g., v1.1.3]
+- Browser: [e.g., Chrome 115.0]
 
-### 문제 설명
-[문제에 대한 명확하고 간결한 설명]
+### Issue Description
+[Clear and concise description of the issue]
 
-### 재현 단계
-1. [첫 번째 단계]
-2. [두 번째 단계]
-3. [세 번째 단계]
+### Steps to Reproduce
+1. [First step]
+2. [Second step]
+3. [Third step]
 
-### 기대 동작
-[예상했던 결과]
+### Expected Behavior
+[Expected result]
 
-### 실제 동작
-[실제 발생한 결과]
+### Actual Behavior
+[Actual result]
 
-### 스크린샷
-[가능하다면 스크린샷 첨부]
+### Screenshots
+[If possible, attach screenshots]
 
-### 추가 정보
-[기타 관련 정보]
+### Additional Information
+[Any other relevant information]
 ```
 
-### 2. 커뮤니티 지원
+### 2. Community Support
 
-**GitHub Discussions**: [[토론 게시판](https://github.com/JinsongRoh/pydoll-mcp/discussions)](https://github.com/JinsongRoh/pydoll-mcp/discussions)
-- 질문과 답변
-- 사용 팁 공유
-- 기능 제안
-- 일반적인 토론
+**GitHub Discussions**: [[Discussion Board](https://github.com/JinsongRoh/pydoll-mcp/discussions)](https://github.com/JinsongRoh/pydoll-mcp/discussions)
+- Questions and answers
+- Sharing usage tips
+- Feature suggestions
+- General discussions
 
-### 3. 문서 및 자료
+### 3. Documentation and Resources
 
-**Wiki 문서**: [[PyDoll MCP Wiki](https://github.com/JinsongRoh/pydoll-mcp/wiki)](https://github.com/JinsongRoh/pydoll-mcp/wiki)
-- 상세한 사용법 가이드
-- 문제 해결 가이드
-- 모범 사례
-- 예제 코드
+**Wiki Documentation**: [[PyDoll MCP Wiki](https://github.com/JinsongRoh/pydoll-mcp/wiki)](https://github.com/JinsongRoh/pydoll-mcp/wiki)
+- Detailed usage guides
+- Troubleshooting guides
+- Best practices
+- Example codes
 
-**참고 자료**:
-- [[PyDoll 라이브러리 문서](https://autoscrape-labs.github.io/pydoll/)](https://autoscrape-labs.github.io/pydoll/)
-- [[MCP 프로토콜 명세](https://modelcontextprotocol.io/)](https://modelcontextprotocol.io/)
-- [[예제 저장소](https://github.com/JinsongRoh/pydoll-mcp/tree/main/examples)](https://github.com/JinsongRoh/pydoll-mcp/tree/main/examples)
+**Reference Materials**:
+- [[PyDoll Library Documentation](https://autoscrape-labs.github.io/pydoll/)](https://autoscrape-labs.github.io/pydoll/)
+- [[MCP Protocol Specification](https://modelcontextprotocol.io/)](https://modelcontextprotocol.io/)
+- [[Example Repository](https://github.com/JinsongRoh/pydoll-mcp/tree/main/examples)](https://github.com/JinsongRoh/pydoll-mcp/tree/main/examples)
 
-## 🤝 프로젝트 기여하기
+## 🤝 Contributing to the Project
 
-PyDoll MCP Server는 오픈소스 프로젝트입니다. 다음과 같은 방법으로 기여할 수 있습니다:
+PyDoll MCP Server is an open-source project. You can contribute in the following ways:
 
-### 코드 기여
+### Code Contribution
 ```bash
-# 저장소 포크 및 클론
+# Fork and clone repository
 git clone https://github.com/JinsongRoh/pydoll-mcp.git
 cd pydoll-mcp
 
-# 개발 환경 설정
+# Set up development environment
 python -m venv venv
 source venv/bin/activate  # Linux/macOS
-# 또는 venv\Scripts\activate  # Windows
+# or venv\Scripts\activate  # Windows
 
-# 개발 의존성 설치
+# Install development dependencies
 pip install -e ".[dev]"
 
-# 테스트 실행
+# Run tests
 python -m pytest tests/ -v
 
-# pre-commit 훅 설정
+# Set up pre-commit hooks
 pre-commit install
 ```
 
-### 기여 유형
-- **🐛 버그 수정**: 문제점 발견 및 수정
-- **✨ 새 기능**: 유용한 기능 추가
-- **📚 문서 개선**: 가이드, 예제, API 문서 개선
-- **🧪 테스트 추가**: 테스트 커버리지 향상
-- **🌍 번역**: 다국어 지원
+### Types of Contributions
+- **🐛 Bug Fixes**: Finding and fixing issues
+- **✨ New Features**: Adding useful features
+- **📚 Documentation Improvement**: Improving guides, examples, API documentation
+- **🧪 Test Addition**: Improving test coverage
+- **🌍 Translation**: Multi-language support
 
-**기여 가이드**: [[CONTRIBUTING.md](https://github.com/JinsongRoh/pydoll-mcp/blob/main/CONTRIBUTING.md)](https://github.com/JinsongRoh/pydoll-mcp/blob/main/CONTRIBUTING.md)
+**Contributing Guide**: [[CONTRIBUTING.md](https://github.com/JinsongRoh/pydoll-mcp/blob/main/CONTRIBUTING.md)](https://github.com/JinsongRoh/pydoll-mcp/blob/main/CONTRIBUTING.md)
 
-## 📋 지원 우선순위
+## 📋 Support Priority
 
-### 즉시 대응 (Critical)
-- 서버 시작 실패
-- 보안 관련 문제
-- 데이터 손실 위험
+### Immediate Response (Critical)
+- Server startup failure
+- Security-related issues
+- Data loss risk
 
-### 신속 대응 (High)
-- 주요 기능 오작동
-- 성능 저하 문제
-- 브라우저 호환성 문제
+### Rapid Response (High)
+- Major feature malfunctions
+- Performance degradation issues
+- Browser compatibility issues
 
-### 일반 대응 (Medium)
-- 기능 개선 요청
-- 사용성 문제
-- 문서 개선
+### Standard Response (Medium)
+- Feature improvement requests
+- Usability issues
+- Documentation improvements
 
-### 장기 계획 (Low)
-- 새로운 플랫폼 지원
-- 고급 기능 추가
-- UI/UX 개선
+### Long-term Planning (Low)
+- New platform support
+- Advanced feature additions
+- UI/UX improvements
 
-## 🔒 보안 관련 문제
+## 🔒 Security Issues
 
-보안과 관련된 취약점을 발견한 경우:
+If you discover security-related vulnerabilities:
 
-1. **공개하지 마세요**: 즉시 공개하지 말고 비공개로 신고해주세요
-2. **이메일 연락**: 저장소 소유자에게 직접 연락
-3. **상세 정보 제공**: 취약점에 대한 자세한 정보와 재현 방법 제공
+1. **Do not disclose publicly**: Report privately instead of immediate public disclosure
+2. **Email contact**: Contact repository owner directly
+3. **Provide detailed information**: Detailed information about the vulnerability and reproduction method
 
-## 💝 프로젝트 지원
+## 💝 Supporting the Project
 
-PyDoll MCP Server가 유용하다고 생각하신다면:
+If you find PyDoll MCP Server useful:
 
-- ⭐ **GitHub 스타**: [[저장소에 스타 주기](https://github.com/JinsongRoh/pydoll-mcp)](https://github.com/JinsongRoh/pydoll-mcp)
-- 🐛 **문제 신고**: 발견한 문제점이나 개선사항 제안
-- 💰 **후원**: [[GitHub 스폰서](https://github.com/sponsors/JinsongRoh)] (https://github.com/sponsors/JinsongRoh) 를 통한 프로젝트 후원
-- 📢 **홍보**: 네트워크에 프로젝트 공유
-- 📝 **콘텐츠 작성**: 튜토리얼, 블로그 포스트 작성
+- ⭐ **GitHub Star**: [[Star the repository](https://github.com/JinsongRoh/pydoll-mcp)](https://github.com/JinsongRoh/pydoll-mcp)
+- 🐛 **Report Issues**: Suggest problems found or improvements
+- 💰 **Sponsorship**: Support the project through [[GitHub Sponsors](https://github.com/sponsors/JinsongRoh)](https://github.com/sponsors/JinsongRoh)
+- 📢 **Promotion**: Share the project in your network
+- 📝 **Content Creation**: Write tutorials and blog posts
 
-## 📞 연락처
+## 📞 Contact Information
 
-- **GitHub Issues**: [[문제 신고 및 기능 요청](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)
-- **GitHub Discussions**: [[커뮤니티 토론](https://github.com/JinsongRoh/pydoll-mcp/discussions)](https://github.com/JinsongRoh/pydoll-mcp/discussions)
-- **프로젝트 페이지**: [[PyDoll MCP Server](https://github.com/JinsongRoh/pydoll-mcp)](https://github.com/JinsongRoh/pydoll-mcp)
+- **GitHub Issues**: [[Issue reporting and feature requests](https://github.com/JinsongRoh/pydoll-mcp/issues)](https://github.com/JinsongRoh/pydoll-mcp/issues)
+- **GitHub Discussions**: [[Community discussions](https://github.com/JinsongRoh/pydoll-mcp/discussions)](https://github.com/JinsongRoh/pydoll-mcp/discussions)
+- **Project Page**: [[PyDoll MCP Server](https://github.com/JinsongRoh/pydoll-mcp)](https://github.com/JinsongRoh/pydoll-mcp)
 
 ---
 
-**💡 팁**: 문제를 신고하기 전에 [[FAQ](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ)] (https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ) 와 [[문제 해결 가이드](https://github.com/JinsongRoh/pydoll-mcp/wiki/Troubleshooting)] (https://github.com/JinsongRoh/pydoll-mcp/wiki/Troubleshooting) 를 먼저 확인해보세요. 대부분의 일반적인 문제들에 대한 해결책을 찾을 수 있습니다.
+**💡 Tip**: Before reporting an issue, please check the [[FAQ](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ)](https://github.com/JinsongRoh/pydoll-mcp/wiki/FAQ) and [[Troubleshooting Guide](https://github.com/JinsongRoh/pydoll-mcp/wiki/Troubleshooting)](https://github.com/JinsongRoh/pydoll-mcp/wiki/Troubleshooting) first. You can find solutions to most common issues.
 
-*이 문서는 지속적으로 업데이트됩니다. 최신 정보는 [[GitHub Wiki] (https://github.com/JinsongRoh/pydoll-mcp/wiki)](https://github.com/JinsongRoh/pydoll-mcp/wiki) 에서 확인하세요.*
+*This document is continuously updated. Check the [[GitHub Wiki](https://github.com/JinsongRoh/pydoll-mcp/wiki)](https://github.com/JinsongRoh/pydoll-mcp/wiki) for the latest information.*
