@@ -4,7 +4,7 @@ PyDoll MCP Server provides comprehensive customization options that can be finel
 
 ## 📋 Table of Contents
 
-- [[Environment Variables](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#environment-variables)](#environment-variables)
+- [[Environment Variables](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization#environment-variables)](#environment-variables)
 - [[Claude Desktop Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#claude-desktop-configuration)](#claude-desktop-configuration)
 - [[Browser Configuration](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#browser-configuration)](#browser-configuration)
 - [[Performance Optimization](https://github.com/JinsongRoh/pydoll-mcp/wiki/Customization/#performance-optimization)](#performance-optimization)
