@@ -10,11 +10,11 @@ Complete API reference documentation for PyDoll MCP Server v1.1.3. A total of **
 - [[📸 Screenshots and Media (6 tools)](https://github.com/JinsongRoh/pydoll-mcp/wiki/API-Reference#-screenshots-and-media-6-tools)](#-screenshots-and-media-6-tools)
 - [[⚡ JavaScript and Advanced Scripting (8 tools)](https://github.com/JinsongRoh/pydoll-mcp/wiki/API-Reference#-javascript-and-advanced-scripting-8-tools)](#-javascript-and-advanced-scripting-8-tools)
 - [[🔧 Advanced Tools (30 tools)](https://github.com/JinsongRoh/pydoll-mcp/wiki/API-Reference#-advanced-tools-30-tools)](#-advanced-tools-30-tools)
-- [[🔄 Common Response Format](https://github.com/JinsongRoh/pydoll-mcp/wiki/API-Reference#-Common Response Format)](#-Common Response Format)
-- [[🚨 Error Handling](https://github.com/JinsongRoh/pydoll-mcp/wiki/API-Reference#-Error Handling)](#-Error Handling)
-- [[📊 Usage Statistics](https://github.com/JinsongRoh/pydoll-mcp/wiki/API-Reference#-Usage Statistics)](#-Usage Statistics)
-- [[🔧 Configuration Options](https://github.com/JinsongRoh/pydoll-mcp/wiki/API-Reference#-Configuration Options)](#-Configuration Options)
-- [[📚 Usage Examples](https://github.com/JinsongRoh/pydoll-mcp/wiki/API-Reference#-Usage Examples)](#-Usage Examples)
+- [[🔄 Common Response Format](https://github.com/JinsongRoh/pydoll-mcp/wiki/API-Reference#-common-response-format)](#-common-response-format)
+- [[🚨 Error Handling](https://github.com/JinsongRoh/pydoll-mcp/wiki/API-Reference#-error-handling)](#-error-handling)
+- [[📊 Usage Statistics](https://github.com/JinsongRoh/pydoll-mcp/wiki/API-Reference#-usage-statistics)](#-usage-statistics)
+- [[🔧 Configuration Options](https://github.com/JinsongRoh/pydoll-mcp/wiki/API-Reference#-configuration-options)](#-configuration-options)
+- [[📚 Usage Examples](https://github.com/JinsongRoh/pydoll-mcp/wiki/API-Reference#-usage-examples)](#-usage-examples)
 
 
 ---
